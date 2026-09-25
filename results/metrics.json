@@ -1,0 +1,427 @@
+{
+  "n_test": 1181,
+  "class_counts": {
+    "Normal": 772,
+    "TB": 209,
+    "Non-TB": 200
+  },
+  "confusion_matrix_rows_true_cols_pred": {
+    "order": [
+      "Normal",
+      "TB",
+      "Non-TB"
+    ],
+    "matrix": [
+      [
+        753,
+        16,
+        3
+      ],
+      [
+        40,
+        167,
+        2
+      ],
+      [
+        13,
+        5,
+        182
+      ]
+    ]
+  },
+  "accuracy": [
+    0.9331075359864521,
+    0.9178662150719729,
+    0.9466553767993227
+  ],
+  "kappa": [
+    0.8659183113286588,
+    0.8348754039292566,
+    0.8941878511646356
+  ],
+  "macro_f1": [
+    0.9120836409013077,
+    0.8925934886440713,
+    0.9309096444782431
+  ],
+  "per_class": {
+    "Normal": {
+      "sensitivity": [
+        0.9753886010362695,
+        0.9618809767975312,
+        0.9841884270601635
+      ],
+      "specificity": [
+        0.8704156479217604,
+        0.8343890511807799,
+        0.8995486140157507
+      ],
+      "ppv": [
+        0.93424317617866,
+        0.9149885499661643,
+        0.9493780125813758
+      ],
+      "f1": 0.9543726235741445
+    },
+    "TB": {
+      "sensitivity": [
+        0.7990430622009569,
+        0.7395407450414662,
+        0.8477504611888949
+      ],
+      "specificity": [
+        0.9783950617283951,
+        0.9671971749384373,
+        0.9858263485514408
+      ],
+      "ppv": [
+        0.8882978723404256,
+        0.8352738228491927,
+        0.9257707055534061
+      ],
+      "f1": 0.8413098236775819
+    },
+    "Non-TB": {
+      "sensitivity": [
+        0.91,
+        0.8622332538615105,
+        0.9423130212854665
+      ],
+      "specificity": [
+        0.9949031600407747,
+        0.988124293497259,
+        0.9978210605576469
+      ],
+      "ppv": [
+        0.9732620320855615,
+        0.938944330980215,
+        0.9885264091519155
+      ],
+      "f1": 0.9405684754521964
+    }
+  },
+  "ece_10bins": 0.036973527002540155,
+  "auroc_confidence_correct_vs_error": 0.8728319051666705,
+  "median_conf_correct": 0.9655819999999999,
+  "median_conf_error": 0.6658685,
+  "referral": {
+    "0.6": {
+      "All": {
+        "n": 1181,
+        "referred_frac": 0.06265876375952584,
+        "errors_all": 79,
+        "errors_retained": 49,
+        "acc_retained": 0.955736224028907,
+        "tb_sens_retained": [
+          153,
+          183
+        ]
+      },
+      "TB Chest X-ray Database": {
+        "n": 834,
+        "referred_frac": 0.031175059952038398,
+        "errors_all": 21,
+        "errors_retained": 11,
+        "acc_retained": 0.9863861386138614,
+        "tb_sens_retained": [
+          120,
+          125
+        ]
+      },
+      "Shenzhen": {
+        "n": 122,
+        "referred_frac": 0.2213114754098361,
+        "errors_all": 35,
+        "errors_retained": 23,
+        "acc_retained": 0.7578947368421053,
+        "tb_sens_retained": [
+          29,
+          50
+        ]
+      },
+      "Montgomery": {
+        "n": 25,
+        "referred_frac": 0.040000000000000036,
+        "errors_all": 5,
+        "errors_retained": 5,
+        "acc_retained": 0.7916666666666666,
+        "tb_sens_retained": [
+          4,
+          8
+        ]
+      },
+      "Darwin": {
+        "n": 200,
+        "referred_frac": 0.09999999999999998,
+        "errors_all": 18,
+        "errors_retained": 10,
+        "acc_retained": 0.9444444444444444,
+        "tb_sens_retained": [
+          0,
+          0
+        ]
+      }
+    },
+    "0.7": {
+      "All": {
+        "n": 1181,
+        "referred_frac": 0.11430990685859443,
+        "errors_all": 79,
+        "errors_retained": 38,
+        "acc_retained": 0.9636711281070746,
+        "tb_sens_retained": [
+          136,
+          159
+        ]
+      },
+      "TB Chest X-ray Database": {
+        "n": 834,
+        "referred_frac": 0.07793764988009588,
+        "errors_all": 21,
+        "errors_retained": 5,
+        "acc_retained": 0.9934980494148244,
+        "tb_sens_retained": [
+          112,
+          114
+        ]
+      },
+      "Shenzhen": {
+        "n": 122,
+        "referred_frac": 0.3278688524590164,
+        "errors_all": 35,
+        "errors_retained": 21,
+        "acc_retained": 0.7439024390243902,
+        "tb_sens_retained": [
+          21,
+          40
+        ]
+      },
+      "Montgomery": {
+        "n": 25,
+        "referred_frac": 0.16000000000000003,
+        "errors_all": 5,
+        "errors_retained": 3,
+        "acc_retained": 0.8571428571428571,
+        "tb_sens_retained": [
+          3,
+          5
+        ]
+      },
+      "Darwin": {
+        "n": 200,
+        "referred_frac": 0.13,
+        "errors_all": 18,
+        "errors_retained": 9,
+        "acc_retained": 0.9482758620689655,
+        "tb_sens_retained": [
+          0,
+          0
+        ]
+      }
+    },
+    "0.8": {
+      "All": {
+        "n": 1181,
+        "referred_frac": 0.18966977138018626,
+        "errors_all": 79,
+        "errors_retained": 23,
+        "acc_retained": 0.9759665621734587,
+        "tb_sens_retained": [
+          117,
+          132
+        ]
+      },
+      "TB Chest X-ray Database": {
+        "n": 834,
+        "referred_frac": 0.12709832134292565,
+        "errors_all": 21,
+        "errors_retained": 3,
+        "acc_retained": 0.9958791208791209,
+        "tb_sens_retained": [
+          102,
+          103
+        ]
+      },
+      "Shenzhen": {
+        "n": 122,
+        "referred_frac": 0.5655737704918034,
+        "errors_all": 35,
+        "errors_retained": 12,
+        "acc_retained": 0.7735849056603774,
+        "tb_sens_retained": [
+          14,
+          26
+        ]
+      },
+      "Montgomery": {
+        "n": 25,
+        "referred_frac": 0.4,
+        "errors_all": 5,
+        "errors_retained": 2,
+        "acc_retained": 0.8666666666666667,
+        "tb_sens_retained": [
+          1,
+          3
+        ]
+      },
+      "Darwin": {
+        "n": 200,
+        "referred_frac": 0.19499999999999995,
+        "errors_all": 18,
+        "errors_retained": 6,
+        "acc_retained": 0.9627329192546584,
+        "tb_sens_retained": [
+          0,
+          0
+        ]
+      }
+    },
+    "0.9": {
+      "All": {
+        "n": 1181,
+        "referred_frac": 0.3175275190516511,
+        "errors_all": 79,
+        "errors_retained": 11,
+        "acc_retained": 0.9863523573200993,
+        "tb_sens_retained": [
+          87,
+          95
+        ]
+      },
+      "TB Chest X-ray Database": {
+        "n": 834,
+        "referred_frac": 0.2458033573141487,
+        "errors_all": 21,
+        "errors_retained": 2,
+        "acc_retained": 0.9968203497615262,
+        "tb_sens_retained": [
+          82,
+          83
+        ]
+      },
+      "Shenzhen": {
+        "n": 122,
+        "referred_frac": 0.7950819672131147,
+        "errors_all": 35,
+        "errors_retained": 6,
+        "acc_retained": 0.76,
+        "tb_sens_retained": [
+          5,
+          11
+        ]
+      },
+      "Montgomery": {
+        "n": 25,
+        "referred_frac": 0.52,
+        "errors_all": 5,
+        "errors_retained": 1,
+        "acc_retained": 0.9166666666666666,
+        "tb_sens_retained": [
+          0,
+          1
+        ]
+      },
+      "Darwin": {
+        "n": 200,
+        "referred_frac": 0.30000000000000004,
+        "errors_all": 18,
+        "errors_retained": 2,
+        "acc_retained": 0.9857142857142858,
+        "tb_sens_retained": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "by_source": {
+    "TB Chest X-ray Database": {
+      "n": 834,
+      "class_counts": {
+        "Normal": 698,
+        "TB": 136,
+        "Non-TB": 0
+      },
+      "accuracy": [
+        0.9748201438848921,
+        0.9618132079025224,
+        0.9834728700387018
+      ],
+      "tb_sensitivity": [
+        0.9191176470588235,
+        0.8609695547552825,
+        0.9542385092256787
+      ],
+      "normal_to_tb_fp": [
+        7,
+        698
+      ]
+    },
+    "Shenzhen": {
+      "n": 122,
+      "class_counts": {
+        "Normal": 57,
+        "TB": 65,
+        "Non-TB": 0
+      },
+      "accuracy": [
+        0.7131147540983607,
+        0.6273141905622519,
+        0.7859036960507599
+      ],
+      "tb_sensitivity": [
+        0.5846153846153846,
+        0.4633876602091337,
+        0.696399445261977
+      ],
+      "normal_to_tb_fp": [
+        8,
+        57
+      ]
+    },
+    "Montgomery": {
+      "n": 25,
+      "class_counts": {
+        "Normal": 17,
+        "TB": 8,
+        "Non-TB": 0
+      },
+      "accuracy": [
+        0.8,
+        0.6086866446346177,
+        0.9113954589934752
+      ],
+      "tb_sensitivity": [
+        0.5,
+        0.21521252682444186,
+        0.7847874731755582
+      ],
+      "normal_to_tb_fp": [
+        1,
+        17
+      ]
+    },
+    "Darwin": {
+      "n": 200,
+      "class_counts": {
+        "Normal": 0,
+        "TB": 0,
+        "Non-TB": 200
+      },
+      "accuracy": [
+        0.91,
+        0.8622332538615105,
+        0.9423130212854665
+      ],
+      "tb_sensitivity": [
+        null,
+        null,
+        null
+      ],
+      "normal_to_tb_fp": [
+        0,
+        0
+      ]
+    }
+  }
+}

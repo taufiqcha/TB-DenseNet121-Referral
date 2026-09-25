@@ -1,0 +1,63 @@
+{
+  "T1_tb_error_direction": {
+    "test": "exact binomial, two-sided",
+    "to_normal": 40,
+    "to_nonTB": 2,
+    "p": 4.1109160520136356e-10,
+    "p_holm": 4.1109160520136356e-10
+  },
+  "T2_accuracy_by_source": {
+    "test": "chi-square test of independence",
+    "sources": [
+      "TB Chest X-ray Database",
+      "Shenzhen",
+      "Montgomery",
+      "Darwin"
+    ],
+    "correct_incorrect": [
+      [
+        813,
+        21
+      ],
+      [
+        87,
+        35
+      ],
+      [
+        20,
+        5
+      ],
+      [
+        182,
+        18
+      ]
+    ],
+    "chi2": 126.65053944795214,
+    "df": 3,
+    "p": 2.849822011169283e-27,
+    "cramers_v": 0.32747531846929173,
+    "p_holm": 8.549466033507849e-27
+  },
+  "T3_nonTB_prediction_by_origin": {
+    "test": "Fisher exact, two-sided",
+    "kermany_yes_no": [
+      153,
+      0
+    ],
+    "other_yes_no": [
+      29,
+      18
+    ],
+    "p": 2.4544911929665327e-13,
+    "p_holm": 4.908982385933065e-13
+  },
+  "T4_confidence_correct_vs_incorrect": {
+    "test": "Mann-Whitney U, two-sided",
+    "n_correct": 1102,
+    "n_incorrect": 79,
+    "U": 75987.0,
+    "auc": 0.8728319051666705,
+    "p": 1.5018460955175737e-28,
+    "p_holm": 6.007384382070295e-28
+  }
+}

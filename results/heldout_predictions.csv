@@ -1,0 +1,1182 @@
+filename,reference_label,predicted_label,confidence,source
+Normal-2065.png,Normal,Normal,0.85500795,TB Chest X-ray Database
+Normal-907.png,Normal,Normal,0.9962857,TB Chest X-ray Database
+Tuberculosis-166.png,Tuberculosis,Tuberculosis,0.6556572,TB Chest X-ray Database
+00006039_person1954_bacteria_4886.png,NonTuberculosis,NonTuberculosis,0.9992361,Darwin
+Normal-2761.png,Normal,Normal,0.9948454,TB Chest X-ray Database
+Normal-1748.png,Normal,Normal,0.9579593,TB Chest X-ray Database
+Normal-3243.png,Normal,Normal,0.956795,TB Chest X-ray Database
+00007039_post-intubuation-pneumomediastium-and-pneumothorax-background-covid-19-pneumonia-day6-1.png,NonTuberculosis,NonTuberculosis,0.71347636,Darwin
+Normal-3200.png,Normal,Normal,0.98448896,TB Chest X-ray Database
+Normal-1856.png,Normal,Normal,0.57800287,TB Chest X-ray Database
+Normal-2980.png,Normal,Normal,0.9937453,TB Chest X-ray Database
+Normal-659.png,Normal,Normal,0.9961591,TB Chest X-ray Database
+00006871_covid-19-pneumonia-15-PA.png,NonTuberculosis,NonTuberculosis,0.56264204,Darwin
+Normal-765.png,Normal,Normal,0.9389797,TB Chest X-ray Database
+Normal-1197.png,Normal,Normal,0.98757696,TB Chest X-ray Database
+Tuberculosis-267.png,Tuberculosis,Tuberculosis,0.99912435,TB Chest X-ray Database
+Normal-873.png,Normal,Normal,0.98256576,TB Chest X-ray Database
+Normal-3056.png,Normal,Normal,0.88419384,TB Chest X-ray Database
+Normal-1424.png,Normal,Normal,0.9825346,TB Chest X-ray Database
+00006862_covid-19-infection-exclusive-gastrointestinal-symptoms-pa.png,NonTuberculosis,Normal,0.76886374,Darwin
+00006213_person138_bacteria_657.png,NonTuberculosis,NonTuberculosis,0.9187291,Darwin
+Normal-1104.png,Normal,Normal,0.98862106,TB Chest X-ray Database
+MCUCXR_0375_1.png,Tuberculosis,Normal,0.65996116,Montgomery
+00006911_covid-19-pneumonia-101.png,NonTuberculosis,NonTuberculosis,0.68671536,Darwin
+Normal-3202.png,Normal,Normal,0.9816865,TB Chest X-ray Database
+Normal-1545.png,Normal,NonTuberculosis,0.4307334,TB Chest X-ray Database
+Normal-2156.png,Normal,Normal,0.9849572,TB Chest X-ray Database
+Normal-1325.png,Normal,Normal,0.9869343,TB Chest X-ray Database
+Normal-3344.png,Normal,Normal,0.97435147,TB Chest X-ray Database
+Normal-1804.png,Normal,Normal,0.9867371,TB Chest X-ray Database
+Normal-911.png,Normal,Normal,0.96930414,TB Chest X-ray Database
+Normal-2449.png,Normal,Normal,0.9876068,TB Chest X-ray Database
+00006374_person1619_virus_2806.png,NonTuberculosis,NonTuberculosis,0.9696932,Darwin
+CHNCXR_0433_1.png,Tuberculosis,Tuberculosis,0.6267315,Shenzhen
+00004432_person1000_bacteria_2931.png,NonTuberculosis,NonTuberculosis,0.9980545,Darwin
+00006907_covid-19-pneumonia-58-day-10.png,NonTuberculosis,NonTuberculosis,0.5617202,Darwin
+Normal-3138.png,Normal,Normal,0.5206325,TB Chest X-ray Database
+Normal-222.png,Normal,Normal,0.9837811,TB Chest X-ray Database
+CHNCXR_0134_0.png,Normal,Normal,0.57331765,Shenzhen
+CHNCXR_0431_1.png,Tuberculosis,Tuberculosis,0.50091434,Shenzhen
+MCUCXR_0074_0.png,Normal,Normal,0.8163989,Montgomery
+Normal-1228.png,Normal,Normal,0.99069023,TB Chest X-ray Database
+Normal-104.png,Normal,Normal,0.98660314,TB Chest X-ray Database
+Normal-925.png,Normal,Normal,0.9770084,TB Chest X-ray Database
+Normal-144.png,Normal,Normal,0.880796,TB Chest X-ray Database
+00006915_covid-19-pneumonia-evolution-over-a-week-1-day3.png,NonTuberculosis,NonTuberculosis,0.5615444,Darwin
+Normal-1346.png,Normal,Normal,0.9794982,TB Chest X-ray Database
+00005785_IM-0119-0001.png,NonTuberculosis,NonTuberculosis,0.9940094,Darwin
+00000314_person97_virus_180.png,NonTuberculosis,NonTuberculosis,0.9530527,Darwin
+Normal-1760.png,Normal,Normal,0.9890588,TB Chest X-ray Database
+MCUCXR_0062_0.png,Normal,Normal,0.9635673,Montgomery
+Tuberculosis-97.png,Tuberculosis,Tuberculosis,0.83646125,TB Chest X-ray Database
+Normal-1083.png,Normal,Normal,0.85536444,TB Chest X-ray Database
+Normal-1634.png,Normal,Normal,0.9787006,TB Chest X-ray Database
+Normal-3250.png,Normal,Normal,0.91694397,TB Chest X-ray Database
+Normal-2474.png,Normal,Tuberculosis,0.61715174,TB Chest X-ray Database
+Tuberculosis-549.png,Tuberculosis,Tuberculosis,0.9935894,TB Chest X-ray Database
+Normal-1847.png,Normal,Normal,0.98580164,TB Chest X-ray Database
+CHNCXR_0412_1.png,Tuberculosis,Normal,0.9026863,Shenzhen
+CHNCXR_0567_1.png,Tuberculosis,Normal,0.9412806,Shenzhen
+Normal-1853.png,Normal,Normal,0.7893133,TB Chest X-ray Database
+Normal-3160.png,Normal,Normal,0.90106577,TB Chest X-ray Database
+Normal-1143.png,Normal,Normal,0.9737579,TB Chest X-ray Database
+Normal-1863.png,Normal,Normal,0.9975197,TB Chest X-ray Database
+CHNCXR_0407_1.png,Tuberculosis,Tuberculosis,0.5173382,Shenzhen
+Normal-2168.png,Normal,Normal,0.9977709,TB Chest X-ray Database
+CHNCXR_0457_1.png,Tuberculosis,Normal,0.5493874,Shenzhen
+MCUCXR_0399_1.png,Tuberculosis,Tuberculosis,0.8278958,Montgomery
+00005624_IM-0348-0001.png,NonTuberculosis,NonTuberculosis,0.9973369,Darwin
+Normal-281.png,Normal,Tuberculosis,0.65692884,TB Chest X-ray Database
+Normal-2687.png,Normal,Normal,0.99795914,TB Chest X-ray Database
+Tuberculosis-517.png,Tuberculosis,Tuberculosis,0.99782926,TB Chest X-ray Database
+Normal-2556.png,Normal,Normal,0.9954342,TB Chest X-ray Database
+Normal-1996.png,Normal,Normal,0.8025358,TB Chest X-ray Database
+Normal-3252.png,Normal,Normal,0.99464166,TB Chest X-ray Database
+Normal-3371.png,Normal,Normal,0.7799479,TB Chest X-ray Database
+MCUCXR_0087_0.png,Normal,Normal,0.96740603,Montgomery
+CHNCXR_0598_1.png,Tuberculosis,Tuberculosis,0.5822473,Shenzhen
+Tuberculosis-87.png,Tuberculosis,Tuberculosis,0.725761,TB Chest X-ray Database
+Normal-272.png,Normal,Normal,0.6244237,TB Chest X-ray Database
+Normal-470.png,Normal,Normal,0.79599005,TB Chest X-ray Database
+Normal-3025.png,Normal,Normal,0.9794607,TB Chest X-ray Database
+Normal-753.png,Normal,Normal,0.9232476,TB Chest X-ray Database
+00006943_e1a4f870.png,NonTuberculosis,NonTuberculosis,0.66461706,Darwin
+00007070_SARS-10.1148rg.242035193-g04mr34g05x-Fig5-day9.png,NonTuberculosis,Tuberculosis,0.53283644,Darwin
+Normal-2966.png,Normal,Normal,0.99145716,TB Chest X-ray Database
+Normal-1203.png,Normal,Normal,0.98773426,TB Chest X-ray Database
+00006216_person139_bacteria_661.png,NonTuberculosis,NonTuberculosis,0.96390533,Darwin
+CHNCXR_0230_0.png,Normal,Normal,0.9694639,Shenzhen
+Normal-3413.png,Normal,Normal,0.9828516,TB Chest X-ray Database
+Normal-646.png,Normal,Normal,0.976081,TB Chest X-ray Database
+Normal-1001.png,Normal,Normal,0.9975688,TB Chest X-ray Database
+Normal-316.png,Normal,Normal,0.8705013,TB Chest X-ray Database
+Normal-2367.png,Normal,Normal,0.96201575,TB Chest X-ray Database
+00001192_person1512_virus_2631.png,NonTuberculosis,NonTuberculosis,0.9861768,Darwin
+CHNCXR_0137_0.png,Normal,Normal,0.9428163,Shenzhen
+Normal-3019.png,Normal,Normal,0.9591563,TB Chest X-ray Database
+Normal-1058.png,Normal,Normal,0.981977,TB Chest X-ray Database
+00002120_person827_bacteria_2738.png,NonTuberculosis,NonTuberculosis,0.9348285,Darwin
+MCUCXR_0218_1.png,Tuberculosis,Normal,0.96780103,Montgomery
+Normal-3426.png,Normal,Normal,0.88407767,TB Chest X-ray Database
+CHNCXR_0548_1.png,Tuberculosis,Normal,0.88722146,Shenzhen
+Normal-490.png,Normal,Normal,0.9425439,TB Chest X-ray Database
+Normal-479.png,Normal,Normal,0.9837177,TB Chest X-ray Database
+Normal-1176.png,Normal,Normal,0.9787496,TB Chest X-ray Database
+Normal-1610.png,Normal,Normal,0.9979091,TB Chest X-ray Database
+Tuberculosis-425.png,Tuberculosis,Tuberculosis,0.9623308,TB Chest X-ray Database
+Normal-2012.png,Normal,Normal,0.46112344,TB Chest X-ray Database
+Normal-1099.png,Normal,Normal,0.8780231,TB Chest X-ray Database
+00000432_person747_virus_1370.png,NonTuberculosis,NonTuberculosis,0.9936659,Darwin
+Tuberculosis-179.png,Tuberculosis,Tuberculosis,0.5540167,TB Chest X-ray Database
+Normal-2512.png,Normal,Normal,0.97760904,TB Chest X-ray Database
+Normal-1611.png,Normal,Normal,0.9801989,TB Chest X-ray Database
+Normal-703.png,Normal,Normal,0.9959364,TB Chest X-ray Database
+MCUCXR_0008_0.png,Normal,Normal,0.714642,Montgomery
+Tuberculosis-318.png,Tuberculosis,Tuberculosis,0.9888487,TB Chest X-ray Database
+Normal-3260.png,Normal,Normal,0.990638,TB Chest X-ray Database
+Normal-2416.png,Normal,Normal,0.9865378,TB Chest X-ray Database
+00006229_person142_bacteria_682.png,NonTuberculosis,NonTuberculosis,0.97439235,Darwin
+CHNCXR_0453_1.png,Tuberculosis,Normal,0.76403356,Shenzhen
+Normal-2448.png,Normal,Normal,0.9712334,TB Chest X-ray Database
+Normal-420.png,Normal,Normal,0.9843566,TB Chest X-ray Database
+00006941_db96a050.png,NonTuberculosis,NonTuberculosis,0.8458247,Darwin
+00006005_NORMAL2-IM-0347-0001.png,NonTuberculosis,NonTuberculosis,0.9767845,Darwin
+Normal-550.png,Normal,Normal,0.98709536,TB Chest X-ray Database
+00005650_IM-0292-0001.png,NonTuberculosis,NonTuberculosis,0.79048294,Darwin
+CHNCXR_0365_1.png,Tuberculosis,Normal,0.7670183,Shenzhen
+Normal-617.png,Normal,Normal,0.9320832,TB Chest X-ray Database
+Normal-1499.png,Normal,Normal,0.96157914,TB Chest X-ray Database
+00006528_03BF7561-A9BA-4C3C-B8A0-D3E585F73F3C.png,NonTuberculosis,Normal,0.47497246,Darwin
+00000320_person894_virus_1546.png,NonTuberculosis,NonTuberculosis,0.42646915,Darwin
+00005195_NORMAL2-IM-0393-0001.png,NonTuberculosis,NonTuberculosis,0.9950742,Darwin
+Normal-1229.png,Normal,Normal,0.9958443,TB Chest X-ray Database
+00005781_IM-0187-0001.png,NonTuberculosis,NonTuberculosis,0.9767851,Darwin
+Normal-2279.png,Normal,Normal,0.9919843,TB Chest X-ray Database
+Normal-2785.png,Normal,Normal,0.9839459,TB Chest X-ray Database
+MCUCXR_0313_1.png,Tuberculosis,Tuberculosis,0.7920732,Montgomery
+Normal-576.png,Normal,Normal,0.976149,TB Chest X-ray Database
+Normal-2375.png,Normal,Normal,0.6869388,TB Chest X-ray Database
+Normal-2043.png,Normal,Normal,0.89242274,TB Chest X-ray Database
+Normal-678.png,Normal,Normal,0.96213526,TB Chest X-ray Database
+Tuberculosis-260.png,Tuberculosis,Tuberculosis,0.82006294,TB Chest X-ray Database
+Normal-2376.png,Normal,Normal,0.9814496,TB Chest X-ray Database
+Normal-2261.png,Normal,Normal,0.9562517,TB Chest X-ray Database
+Normal-526.png,Normal,Normal,0.9715527,TB Chest X-ray Database
+Normal-504.png,Normal,Normal,0.9791605,TB Chest X-ray Database
+Normal-936.png,Normal,Normal,0.75575876,TB Chest X-ray Database
+Tuberculosis-473.png,Tuberculosis,Tuberculosis,0.7681649,TB Chest X-ray Database
+Normal-366.png,Normal,Normal,0.94766825,TB Chest X-ray Database
+00000301_person88_virus_164.png,NonTuberculosis,NonTuberculosis,0.959607,Darwin
+00006897_covid-19-pneumonia-43-day0.png,NonTuberculosis,NonTuberculosis,0.82708,Darwin
+Tuberculosis-147.png,Tuberculosis,Normal,0.5141566,TB Chest X-ray Database
+00006889_covid-19-pneumonia-35-1.png,NonTuberculosis,Normal,0.8747247,Darwin
+00005664_IM-0307-0001.png,NonTuberculosis,NonTuberculosis,0.95005536,Darwin
+Normal-442.png,Normal,Normal,0.54240704,TB Chest X-ray Database
+Tuberculosis-175.png,Tuberculosis,Tuberculosis,0.92274475,TB Chest X-ray Database
+Normal-2403.png,Normal,Normal,0.97264534,TB Chest X-ray Database
+Normal-790.png,Normal,Normal,0.9893612,TB Chest X-ray Database
+Normal-142.png,Normal,Normal,0.90549296,TB Chest X-ray Database
+Normal-1063.png,Normal,Normal,0.9830686,TB Chest X-ray Database
+Normal-1569.png,Normal,Normal,0.9940745,TB Chest X-ray Database
+00005663_IM-0306-0001.png,NonTuberculosis,NonTuberculosis,0.99569404,Darwin
+00004747_NORMAL2-IM-0992-0001.png,NonTuberculosis,NonTuberculosis,0.99487007,Darwin
+Normal-2025.png,Normal,Normal,0.99611557,TB Chest X-ray Database
+Normal-1413.png,Normal,Normal,0.6790722,TB Chest X-ray Database
+00006933_D5ACAA93-C779-4E22-ADFA-6A220489F840.png,NonTuberculosis,NonTuberculosis,0.7286878,Darwin
+Normal-2215.png,Normal,Normal,0.9366931,TB Chest X-ray Database
+Normal-3089.png,Normal,Normal,0.9845308,TB Chest X-ray Database
+Normal-2688.png,Normal,Normal,0.48267308,TB Chest X-ray Database
+Normal-1617.png,Normal,Normal,0.97453034,TB Chest X-ray Database
+Normal-1460.png,Normal,Normal,0.9953643,TB Chest X-ray Database
+Normal-1304.png,Normal,Normal,0.8772399,TB Chest X-ray Database
+00006232_person143_bacteria_687.png,NonTuberculosis,NonTuberculosis,0.94821256,Darwin
+CHNCXR_0392_1.png,Tuberculosis,Tuberculosis,0.64248836,Shenzhen
+Normal-3372.png,Normal,Normal,0.99556655,TB Chest X-ray Database
+CHNCXR_0135_0.png,Normal,Normal,0.791788,Shenzhen
+Normal-2544.png,Normal,Normal,0.9734535,TB Chest X-ray Database
+Normal-251.png,Normal,Normal,0.95012987,TB Chest X-ray Database
+Normal-398.png,Normal,Normal,0.6158399,TB Chest X-ray Database
+Normal-2377.png,Normal,Normal,0.98362076,TB Chest X-ray Database
+00006027_NORMAL2-IM-0374-0001.png,NonTuberculosis,NonTuberculosis,0.95343584,Darwin
+Normal-3297.png,Normal,Normal,0.9656424,TB Chest X-ray Database
+CHNCXR_0297_0.png,Normal,Normal,0.9778114,Shenzhen
+Tuberculosis-377.png,Tuberculosis,Tuberculosis,0.98824674,TB Chest X-ray Database
+00007016_nejmoa2004500_f1-b.png,NonTuberculosis,NonTuberculosis,0.9534055,Darwin
+00003251_person308_bacteria_1443.png,NonTuberculosis,NonTuberculosis,0.98547924,Darwin
+Normal-975.png,Normal,Normal,0.9575147,TB Chest X-ray Database
+Normal-739.png,Normal,Normal,0.90552205,TB Chest X-ray Database
+00005801_IM-0006-0001.png,NonTuberculosis,NonTuberculosis,0.73342174,Darwin
+00000511_person863_virus_1508.png,NonTuberculosis,NonTuberculosis,0.9026357,Darwin
+Normal-3284.png,Normal,Normal,0.77936995,TB Chest X-ray Database
+Normal-3402.png,Normal,Normal,0.9877416,TB Chest X-ray Database
+00006504_1d435a4b.png,NonTuberculosis,NonTuberculosis,0.50600684,Darwin
+Normal-2481.png,Normal,Normal,0.97907054,TB Chest X-ray Database
+00005222_IM-0715-0001.png,NonTuberculosis,NonTuberculosis,0.9986865,Darwin
+Normal-3031.png,Normal,Normal,0.9770064,TB Chest X-ray Database
+Normal-2814.png,Normal,Normal,0.86940813,TB Chest X-ray Database
+Normal-614.png,Normal,Normal,0.9836738,TB Chest X-ray Database
+00006029_NORMAL2-IM-0378-0001.png,NonTuberculosis,NonTuberculosis,0.98074496,Darwin
+Normal-3425.png,Normal,Normal,0.9964651,TB Chest X-ray Database
+Normal-593.png,Normal,Normal,0.9844067,TB Chest X-ray Database
+Normal-1741.png,Normal,Normal,0.9900113,TB Chest X-ray Database
+Normal-2289.png,Normal,Normal,0.9943658,TB Chest X-ray Database
+Normal-2047.png,Normal,Normal,0.831193,TB Chest X-ray Database
+MCUCXR_0056_0.png,Normal,Normal,0.9405818,Montgomery
+Normal-2274.png,Normal,Normal,0.9953075,TB Chest X-ray Database
+CHNCXR_0631_1.png,Tuberculosis,Normal,0.7810949,Shenzhen
+Normal-1295.png,Normal,Normal,0.94635487,TB Chest X-ray Database
+Tuberculosis-265.png,Tuberculosis,Tuberculosis,0.9974795,TB Chest X-ray Database
+Normal-2571.png,Normal,Normal,0.92118275,TB Chest X-ray Database
+Normal-850.png,Normal,Normal,0.91342294,TB Chest X-ray Database
+Normal-877.png,Normal,Normal,0.9591035,TB Chest X-ray Database
+Normal-886.png,Normal,Normal,0.9773111,TB Chest X-ray Database
+Normal-1989.png,Normal,Normal,0.9195358,TB Chest X-ray Database
+Normal-2664.png,Normal,Normal,0.9121255,TB Chest X-ray Database
+Normal-2586.png,Normal,Normal,0.9329871,TB Chest X-ray Database
+Normal-871.png,Normal,Normal,0.9974903,TB Chest X-ray Database
+Tuberculosis-611.png,Tuberculosis,Tuberculosis,0.7069694,TB Chest X-ray Database
+Normal-3424.png,Normal,Normal,0.99415696,TB Chest X-ray Database
+CHNCXR_0068_0.png,Normal,Normal,0.7371113,Shenzhen
+CHNCXR_0599_1.png,Tuberculosis,Tuberculosis,0.48397842,Shenzhen
+CHNCXR_0418_1.png,Tuberculosis,Normal,0.763131,Shenzhen
+CHNCXR_0298_0.png,Normal,Normal,0.9626948,Shenzhen
+Normal-3139.png,Normal,Normal,0.6941279,TB Chest X-ray Database
+Normal-1578.png,Normal,Normal,0.98058045,TB Chest X-ray Database
+Normal-415.png,Normal,Normal,0.98921084,TB Chest X-ray Database
+00006020_NORMAL2-IM-0368-0001.png,NonTuberculosis,NonTuberculosis,0.9864754,Darwin
+CHNCXR_0397_1.png,Tuberculosis,Normal,0.80423397,Shenzhen
+00006854_covid-19-caso-94-1-14.png,NonTuberculosis,NonTuberculosis,0.9386987,Darwin
+Normal-2150.png,Normal,Normal,0.99838483,TB Chest X-ray Database
+00006487_1-s2.0-S2214250920300834-gr1_lrg-c.png,NonTuberculosis,Normal,0.76796925,Darwin
+00006950_ee2d1bf6.png,NonTuberculosis,NonTuberculosis,0.52309245,Darwin
+Normal-2597.png,Normal,Normal,0.9890933,TB Chest X-ray Database
+00005648_IM-0290-0001.png,NonTuberculosis,NonTuberculosis,0.94773185,Darwin
+Normal-137.png,Normal,Normal,0.945448,TB Chest X-ray Database
+Normal-2711.png,Normal,Normal,0.93318063,TB Chest X-ray Database
+CHNCXR_0043_0.png,Normal,Tuberculosis,0.52536,Shenzhen
+00006164_person121_bacteria_580.png,NonTuberculosis,NonTuberculosis,0.996055,Darwin
+Normal-1676.png,Normal,Normal,0.99418664,TB Chest X-ray Database
+Normal-804.png,Normal,Normal,0.85498965,TB Chest X-ray Database
+Normal-1588.png,Normal,Normal,0.92708,TB Chest X-ray Database
+CHNCXR_0553_1.png,Tuberculosis,Tuberculosis,0.7573859,Shenzhen
+00000387_person975_virus_1650.png,NonTuberculosis,NonTuberculosis,0.95460767,Darwin
+00006028_NORMAL2-IM-0376-0001.png,NonTuberculosis,NonTuberculosis,0.9927214,Darwin
+Normal-835.png,Normal,Normal,0.99186945,TB Chest X-ray Database
+Normal-3079.png,Normal,Normal,0.9652745,TB Chest X-ray Database
+Normal-2396.png,Normal,Normal,0.9393665,TB Chest X-ray Database
+Normal-1348.png,Normal,Normal,0.9979493,TB Chest X-ray Database
+Normal-1299.png,Normal,Normal,0.85311604,TB Chest X-ray Database
+Normal-2354.png,Normal,Normal,0.9842073,TB Chest X-ray Database
+Normal-2990.png,Normal,Normal,0.98977566,TB Chest X-ray Database
+CHNCXR_0241_0.png,Normal,Tuberculosis,0.7671538,Shenzhen
+CHNCXR_0109_0.png,Normal,Normal,0.96762854,Shenzhen
+Tuberculosis-512.png,Tuberculosis,Tuberculosis,0.98635536,TB Chest X-ray Database
+Normal-1515.png,Normal,Normal,0.86136156,TB Chest X-ray Database
+Normal-2804.png,Normal,Normal,0.9165509,TB Chest X-ray Database
+Normal-1306.png,Normal,Normal,0.972212,TB Chest X-ray Database
+Normal-349.png,Normal,Normal,0.9923516,TB Chest X-ray Database
+CHNCXR_0435_1.png,Tuberculosis,NonTuberculosis,0.45143652,Shenzhen
+Normal-2386.png,Normal,Normal,0.97063756,TB Chest X-ray Database
+Normal-478.png,Normal,Normal,0.9905715,TB Chest X-ray Database
+CHNCXR_0420_1.png,Tuberculosis,Tuberculosis,0.7695538,Shenzhen
+00006077_person88_bacteria_437.png,NonTuberculosis,NonTuberculosis,0.9452041,Darwin
+Normal-1240.png,Normal,Normal,0.9970829,TB Chest X-ray Database
+Normal-2751.png,Normal,Normal,0.90697545,TB Chest X-ray Database
+Normal-37.png,Normal,Normal,0.63024193,TB Chest X-ray Database
+Normal-2599.png,Normal,Normal,0.7597203,TB Chest X-ray Database
+Tuberculosis-71.png,Tuberculosis,Tuberculosis,0.8563831,TB Chest X-ray Database
+Tuberculosis-594.png,Tuberculosis,Tuberculosis,0.8367367,TB Chest X-ray Database
+Tuberculosis-493.png,Tuberculosis,Normal,0.7009369,TB Chest X-ray Database
+Normal-1624.png,Normal,Normal,0.96784914,TB Chest X-ray Database
+Normal-680.png,Normal,Normal,0.96169174,TB Chest X-ray Database
+00006193_person131_bacteria_629.png,NonTuberculosis,NonTuberculosis,0.97491306,Darwin
+Normal-883.png,Normal,Normal,0.9822755,TB Chest X-ray Database
+Tuberculosis-125.png,Tuberculosis,Tuberculosis,0.95042866,TB Chest X-ray Database
+Normal-2212.png,Normal,Normal,0.99440706,TB Chest X-ray Database
+Normal-3447.png,Normal,Normal,0.8355074,TB Chest X-ray Database
+00005205_NORMAL2-IM-0403-0001.png,NonTuberculosis,NonTuberculosis,0.9993573,Darwin
+00005768_IM-0162-0001.png,NonTuberculosis,NonTuberculosis,0.97954524,Darwin
+00000815_person432_virus_881.png,NonTuberculosis,NonTuberculosis,0.9950578,Darwin
+Normal-1084.png,Normal,Normal,0.89933217,TB Chest X-ray Database
+Normal-654.png,Normal,Normal,0.9493288,TB Chest X-ray Database
+00005787_IM-0125-0001.png,NonTuberculosis,NonTuberculosis,0.9978721,Darwin
+00005643_IM-0370-0001.png,NonTuberculosis,NonTuberculosis,0.9895202,Darwin
+00000327_person905_virus_1561.png,NonTuberculosis,NonTuberculosis,0.9707676,Darwin
+Normal-172.png,Normal,Normal,0.9882758,TB Chest X-ray Database
+Normal-2190.png,Normal,Normal,0.8670887,TB Chest X-ray Database
+CHNCXR_0429_1.png,Tuberculosis,Normal,0.7651257,Shenzhen
+Normal-1503.png,Normal,Normal,0.7358375,TB Chest X-ray Database
+CHNCXR_0070_0.png,Normal,Normal,0.7083141,Shenzhen
+Normal-945.png,Normal,Normal,0.9532637,TB Chest X-ray Database
+Normal-854.png,Normal,Normal,0.9880867,TB Chest X-ray Database
+Normal-1518.png,Normal,Normal,0.9568294,TB Chest X-ray Database
+Normal-2858.png,Normal,Normal,0.9951131,TB Chest X-ray Database
+Normal-2398.png,Normal,Normal,0.997759,TB Chest X-ray Database
+Normal-3312.png,Normal,Normal,0.9603,TB Chest X-ray Database
+Normal-1358.png,Normal,Normal,0.9921697,TB Chest X-ray Database
+Normal-1218.png,Normal,Normal,0.99073154,TB Chest X-ray Database
+Normal-422.png,Normal,Normal,0.99597013,TB Chest X-ray Database
+Normal-3022.png,Normal,Normal,0.99642867,TB Chest X-ray Database
+00000480_person810_virus_1446.png,NonTuberculosis,NonTuberculosis,0.5693212,Darwin
+Normal-1208.png,Normal,Normal,0.99748284,TB Chest X-ray Database
+Normal-3137.png,Normal,Normal,0.93254054,TB Chest X-ray Database
+Normal-1166.png,Normal,Normal,0.9939983,TB Chest X-ray Database
+Normal-1842.png,Normal,Normal,0.6821861,TB Chest X-ray Database
+Tuberculosis-64.png,Tuberculosis,Tuberculosis,0.97385085,TB Chest X-ray Database
+CHNCXR_0643_1.png,Tuberculosis,Tuberculosis,0.8606649,Shenzhen
+Normal-865.png,Normal,Normal,0.9840883,TB Chest X-ray Database
+Normal-1926.png,Normal,Normal,0.98763883,TB Chest X-ray Database
+Tuberculosis-577.png,Tuberculosis,Tuberculosis,0.75893235,TB Chest X-ray Database
+Normal-3348.png,Normal,Normal,0.9904529,TB Chest X-ray Database
+Tuberculosis-685.png,Tuberculosis,Tuberculosis,0.9951806,TB Chest X-ray Database
+Normal-3401.png,Normal,Normal,0.98279566,TB Chest X-ray Database
+Normal-447.png,Normal,Normal,0.97916967,TB Chest X-ray Database
+Normal-2199.png,Normal,Normal,0.9547165,TB Chest X-ray Database
+Normal-725.png,Normal,Normal,0.89822,TB Chest X-ray Database
+00002121_person829_bacteria_2740.png,NonTuberculosis,NonTuberculosis,0.97010046,Darwin
+CHNCXR_0396_1.png,Tuberculosis,Tuberculosis,0.65362537,Shenzhen
+Normal-2032.png,Normal,Normal,0.6088116,TB Chest X-ray Database
+Normal-1400.png,Normal,Normal,0.9711811,TB Chest X-ray Database
+Normal-2316.png,Normal,Normal,0.9913891,TB Chest X-ray Database
+Normal-1755.png,Normal,Normal,0.99636555,TB Chest X-ray Database
+Normal-630.png,Normal,Normal,0.954277,TB Chest X-ray Database
+Normal-3298.png,Normal,Normal,0.98901635,TB Chest X-ray Database
+Normal-2992.png,Normal,Normal,0.95115274,TB Chest X-ray Database
+Normal-6.png,Normal,Normal,0.98953795,TB Chest X-ray Database
+Normal-3224.png,Normal,Normal,0.9956397,TB Chest X-ray Database
+Normal-1944.png,Normal,Normal,0.8085078,TB Chest X-ray Database
+Tuberculosis-667.png,Tuberculosis,Tuberculosis,0.65525156,TB Chest X-ray Database
+Normal-3351.png,Normal,Normal,0.7858479,TB Chest X-ray Database
+00002105_person809_bacteria_2717.png,NonTuberculosis,NonTuberculosis,0.9448958,Darwin
+Normal-3453.png,Normal,Normal,0.999435,TB Chest X-ray Database
+Normal-524.png,Normal,Normal,0.97615415,TB Chest X-ray Database
+Normal-434.png,Normal,Normal,0.98702186,TB Chest X-ray Database
+Normal-1868.png,Normal,Normal,0.9888104,TB Chest X-ray Database
+Normal-1395.png,Normal,Normal,0.91762906,TB Chest X-ray Database
+Normal-1800.png,Normal,Normal,0.76422304,TB Chest X-ray Database
+Tuberculosis-623.png,Tuberculosis,Normal,0.5609357,TB Chest X-ray Database
+Normal-1024.png,Normal,Normal,0.9798876,TB Chest X-ray Database
+Normal-802.png,Normal,Normal,0.9774187,TB Chest X-ray Database
+Normal-2647.png,Normal,Normal,0.99517953,TB Chest X-ray Database
+Normal-1822.png,Normal,Normal,0.7188687,TB Chest X-ray Database
+CHNCXR_0292_0.png,Normal,Normal,0.7322573,Shenzhen
+Normal-581.png,Normal,Normal,0.9935056,TB Chest X-ray Database
+Normal-3168.png,Normal,Normal,0.90202385,TB Chest X-ray Database
+Normal-3287.png,Normal,Normal,0.92834806,TB Chest X-ray Database
+Tuberculosis-601.png,Tuberculosis,Tuberculosis,0.9054542,TB Chest X-ray Database
+Normal-209.png,Normal,Normal,0.96503556,TB Chest X-ray Database
+Normal-2157.png,Normal,Normal,0.86087507,TB Chest X-ray Database
+Tuberculosis-626.png,Tuberculosis,Tuberculosis,0.96658015,TB Chest X-ray Database
+Normal-1192.png,Normal,Normal,0.62958086,TB Chest X-ray Database
+Normal-3236.png,Normal,Normal,0.93941724,TB Chest X-ray Database
+Normal-3039.png,Normal,Normal,0.8844008,TB Chest X-ray Database
+Normal-3037.png,Normal,Normal,0.98787504,TB Chest X-ray Database
+Normal-1337.png,Normal,Normal,0.97022575,TB Chest X-ray Database
+Normal-2790.png,Normal,Normal,0.97176015,TB Chest X-ray Database
+00006177_person125_bacteria_595.png,NonTuberculosis,NonTuberculosis,0.816518,Darwin
+Tuberculosis-9.png,Tuberculosis,Tuberculosis,0.8679771,TB Chest X-ray Database
+Normal-2352.png,Normal,Normal,0.98975426,TB Chest X-ray Database
+Normal-2111.png,Normal,Normal,0.86771077,TB Chest X-ray Database
+Normal-2779.png,Normal,Normal,0.6957345,TB Chest X-ray Database
+Normal-74.png,Normal,Normal,0.9853742,TB Chest X-ray Database
+00000801_person419_virus_857.png,NonTuberculosis,NonTuberculosis,0.96446633,Darwin
+Normal-1372.png,Normal,Normal,0.99446917,TB Chest X-ray Database
+Normal-2947.png,Normal,Normal,0.985271,TB Chest X-ray Database
+Normal-856.png,Normal,Normal,0.64983964,TB Chest X-ray Database
+Normal-3148.png,Normal,Normal,0.97540027,TB Chest X-ray Database
+Normal-632.png,Normal,Normal,0.9644986,TB Chest X-ray Database
+Tuberculosis-274.png,Tuberculosis,Tuberculosis,0.98182285,TB Chest X-ray Database
+Tuberculosis-51.png,Tuberculosis,Tuberculosis,0.95828146,TB Chest X-ray Database
+CHNCXR_0124_0.png,Normal,Tuberculosis,0.5903684,Shenzhen
+Normal-1417.png,Normal,Normal,0.99101967,TB Chest X-ray Database
+CHNCXR_0613_1.png,Tuberculosis,Tuberculosis,0.59428245,Shenzhen
+Normal-548.png,Normal,Normal,0.978454,TB Chest X-ray Database
+Normal-2721.png,Normal,Normal,0.9933745,TB Chest X-ray Database
+Normal-2896.png,Normal,Normal,0.9904231,TB Chest X-ray Database
+00000375_person962_virus_1635.png,NonTuberculosis,NonTuberculosis,0.9781805,Darwin
+CHNCXR_0340_1.png,Tuberculosis,Tuberculosis,0.6953859,Shenzhen
+Normal-1315.png,Normal,Normal,0.96916145,TB Chest X-ray Database
+Normal-63.png,Normal,Normal,0.9916324,TB Chest X-ray Database
+Normal-2753.png,Normal,Normal,0.9645827,TB Chest X-ray Database
+00000423_person739_virus_1361.png,NonTuberculosis,NonTuberculosis,0.9956142,Darwin
+CHNCXR_0513_1.png,Tuberculosis,Tuberculosis,0.9770135,Shenzhen
+Normal-2121.png,Normal,Normal,0.9834086,TB Chest X-ray Database
+Normal-291.png,Normal,Normal,0.9925453,TB Chest X-ray Database
+Normal-14.png,Normal,Normal,0.7631616,TB Chest X-ray Database
+00004754_NORMAL2-IM-0998-0001.png,NonTuberculosis,NonTuberculosis,0.99356705,Darwin
+Normal-702.png,Normal,Normal,0.95919675,TB Chest X-ray Database
+CHNCXR_0445_1.png,Tuberculosis,Tuberculosis,0.8754892,Shenzhen
+Normal-1849.png,Normal,Normal,0.90425235,TB Chest X-ray Database
+Normal-66.png,Normal,Normal,0.9629109,TB Chest X-ray Database
+Tuberculosis-407.png,Tuberculosis,Tuberculosis,0.99771,TB Chest X-ray Database
+Normal-1561.png,Normal,Normal,0.9750268,TB Chest X-ray Database
+Normal-879.png,Normal,Normal,0.94026023,TB Chest X-ray Database
+Normal-2539.png,Normal,Normal,0.9262674,TB Chest X-ray Database
+Normal-2287.png,Normal,Normal,0.9871122,TB Chest X-ray Database
+00004428_person1156_bacteria_3101.png,NonTuberculosis,NonTuberculosis,0.8340638,Darwin
+Normal-393.png,Normal,Normal,0.8905602,TB Chest X-ray Database
+Normal-1980.png,Normal,Normal,0.9509472,TB Chest X-ray Database
+00006026_NORMAL2-IM-0374-0001-0002.png,NonTuberculosis,NonTuberculosis,0.9833508,Darwin
+Normal-552.png,Normal,Normal,0.9973966,TB Chest X-ray Database
+CHNCXR_0524_1.png,Tuberculosis,Normal,0.5130201,Shenzhen
+CHNCXR_0003_0.png,Normal,Normal,0.80805933,Shenzhen
+Tuberculosis-603.png,Tuberculosis,Tuberculosis,0.9276905,TB Chest X-ray Database
+00001184_person1502_virus_2612.png,NonTuberculosis,NonTuberculosis,0.88403255,Darwin
+CHNCXR_0175_0.png,Normal,Tuberculosis,0.58820134,Shenzhen
+Normal-1993.png,Normal,Normal,0.9109224,TB Chest X-ray Database
+Normal-819.png,Normal,Normal,0.9240553,TB Chest X-ray Database
+CHNCXR_0319_0.png,Normal,Tuberculosis,0.5441103,Shenzhen
+Normal-667.png,Normal,Normal,0.9714016,TB Chest X-ray Database
+Normal-733.png,Normal,Normal,0.97920245,TB Chest X-ray Database
+Normal-2467.png,Normal,Normal,0.9550356,TB Chest X-ray Database
+00006924_covid-19-pneumonia-progression-and-regression-day24.png,NonTuberculosis,NonTuberculosis,0.9515566,Darwin
+00001178_person1496_virus_2605.png,NonTuberculosis,NonTuberculosis,0.96025795,Darwin
+00003224_person298_bacteria_1408.png,NonTuberculosis,NonTuberculosis,0.88050884,Darwin
+Normal-2600.png,Normal,Normal,0.9954797,TB Chest X-ray Database
+Normal-388.png,Normal,Normal,0.8114878,TB Chest X-ray Database
+Normal-740.png,Normal,Normal,0.9885815,TB Chest X-ray Database
+Normal-2712.png,Normal,Normal,0.89511913,TB Chest X-ray Database
+Normal-757.png,Normal,Normal,0.99338406,TB Chest X-ray Database
+Normal-1699.png,Normal,Normal,0.99266195,TB Chest X-ray Database
+CHNCXR_0550_1.png,Tuberculosis,NonTuberculosis,0.42989555,Shenzhen
+Normal-2148.png,Normal,Normal,0.9996923,TB Chest X-ray Database
+00000513_person866_virus_1511.png,NonTuberculosis,NonTuberculosis,0.97568476,Darwin
+Normal-2649.png,Normal,Normal,0.86179084,TB Chest X-ray Database
+Normal-1837.png,Normal,Normal,0.83710253,TB Chest X-ray Database
+Normal-2399.png,Normal,Normal,0.996748,TB Chest X-ray Database
+00007037_pneumonia-7.png,NonTuberculosis,Normal,0.54817027,Darwin
+Normal-1802.png,Normal,Normal,0.7786462,TB Chest X-ray Database
+Tuberculosis-68.png,Tuberculosis,Tuberculosis,0.69672215,TB Chest X-ray Database
+00001195_person135_virus_270.png,NonTuberculosis,NonTuberculosis,0.9989567,Darwin
+CHNCXR_0611_1.png,Tuberculosis,Tuberculosis,0.653936,Shenzhen
+00005644_IM-0371-0001.png,NonTuberculosis,NonTuberculosis,0.74163306,Darwin
+CHNCXR_0154_0.png,Normal,Normal,0.8187513,Shenzhen
+Tuberculosis-533.png,Tuberculosis,Tuberculosis,0.99926776,TB Chest X-ray Database
+Normal-134.png,Normal,Normal,0.9855526,TB Chest X-ray Database
+Tuberculosis-173.png,Tuberculosis,Tuberculosis,0.8205211,TB Chest X-ray Database
+00005210_IM-0702-0001.png,NonTuberculosis,NonTuberculosis,0.98752,Darwin
+Tuberculosis-80.png,Tuberculosis,Tuberculosis,0.5534656,TB Chest X-ray Database
+Normal-1103.png,Normal,Normal,0.98184603,TB Chest X-ray Database
+00004434_person1002_bacteria_2933.png,NonTuberculosis,NonTuberculosis,0.9814,Darwin
+Tuberculosis-548.png,Tuberculosis,Tuberculosis,0.988384,TB Chest X-ray Database
+Normal-2766.png,Normal,Normal,0.97762316,TB Chest X-ray Database
+CHNCXR_0263_0.png,Normal,Normal,0.95126307,Shenzhen
+CHNCXR_0411_1.png,Tuberculosis,Tuberculosis,0.9109767,Shenzhen
+CHNCXR_0387_1.png,Tuberculosis,Tuberculosis,0.63236654,Shenzhen
+Normal-3359.png,Normal,Normal,0.41875738,TB Chest X-ray Database
+00005647_IM-0289-0001.png,NonTuberculosis,NonTuberculosis,0.71960247,Darwin
+Normal-2524.png,Normal,Normal,0.984446,TB Chest X-ray Database
+Normal-1694.png,Normal,Normal,0.9612711,TB Chest X-ray Database
+Normal-921.png,Normal,Normal,0.99639434,TB Chest X-ray Database
+Normal-3322.png,Normal,Normal,0.97502124,TB Chest X-ray Database
+CHNCXR_0045_0.png,Normal,Normal,0.9796963,Shenzhen
+00000488_person832_virus_1468.png,NonTuberculosis,NonTuberculosis,0.9662742,Darwin
+Normal-114.png,Normal,Normal,0.99049324,TB Chest X-ray Database
+00002119_person826_bacteria_2737.png,NonTuberculosis,NonTuberculosis,0.9289719,Darwin
+Normal-1875.png,Normal,Normal,0.7744159,TB Chest X-ray Database
+Normal-1270.png,Normal,Normal,0.94335806,TB Chest X-ray Database
+CHNCXR_0057_0.png,Normal,Normal,0.89477587,Shenzhen
+Normal-1702.png,Normal,Normal,0.96745616,TB Chest X-ray Database
+Normal-1030.png,Normal,Normal,0.96653974,TB Chest X-ray Database
+CHNCXR_0443_1.png,Tuberculosis,Normal,0.7015927,Shenzhen
+Normal-1884.png,Normal,Normal,0.9745256,TB Chest X-ray Database
+Tuberculosis-693.png,Tuberculosis,Tuberculosis,0.96764565,TB Chest X-ray Database
+00006031_NORMAL2-IM-0381-0001.png,NonTuberculosis,NonTuberculosis,0.9131006,Darwin
+Normal-2852.png,Normal,Normal,0.99442446,TB Chest X-ray Database
+Tuberculosis-17.png,Tuberculosis,Tuberculosis,0.96286577,TB Chest X-ray Database
+MCUCXR_0072_0.png,Normal,Normal,0.9576279,Montgomery
+Tuberculosis-638.png,Tuberculosis,Tuberculosis,0.8046713,TB Chest X-ray Database
+Normal-2604.png,Normal,Normal,0.9975326,TB Chest X-ray Database
+Normal-500.png,Normal,Normal,0.99656904,TB Chest X-ray Database
+Tuberculosis-585.png,Tuberculosis,Tuberculosis,0.99990153,TB Chest X-ray Database
+Normal-1072.png,Normal,Normal,0.6934841,TB Chest X-ray Database
+Normal-2348.png,Normal,Normal,0.981244,TB Chest X-ray Database
+Normal-2295.png,Normal,Normal,0.948186,TB Chest X-ray Database
+00000430_person745_virus_1368.png,NonTuberculosis,NonTuberculosis,0.96385443,Darwin
+CHNCXR_0639_1.png,Tuberculosis,Tuberculosis,0.5380384,Shenzhen
+Normal-845.png,Normal,Normal,0.99485105,TB Chest X-ray Database
+Tuberculosis-255.png,Tuberculosis,Tuberculosis,0.6140577,TB Chest X-ray Database
+Normal-1917.png,Normal,Normal,0.9937581,TB Chest X-ray Database
+Normal-1327.png,Normal,Normal,0.9768043,TB Chest X-ray Database
+00007086_wong-0002.png,NonTuberculosis,Tuberculosis,0.8506951,Darwin
+Tuberculosis-464.png,Tuberculosis,Tuberculosis,0.9986584,TB Chest X-ray Database
+Normal-3238.png,Normal,Normal,0.97329086,TB Chest X-ray Database
+Normal-2209.png,Normal,Normal,0.9888631,TB Chest X-ray Database
+Tuberculosis-334.png,Tuberculosis,Tuberculosis,0.93663514,TB Chest X-ray Database
+Normal-1910.png,Normal,Normal,0.9927239,TB Chest X-ray Database
+Normal-746.png,Normal,Normal,0.9243698,TB Chest X-ray Database
+CHNCXR_0161_0.png,Normal,Normal,0.67282677,Shenzhen
+MCUCXR_0080_0.png,Normal,Normal,0.7953435,Montgomery
+Normal-2470.png,Normal,Normal,0.94537294,TB Chest X-ray Database
+CHNCXR_0030_0.png,Normal,Normal,0.85482013,Shenzhen
+Normal-658.png,Normal,Normal,0.9891237,TB Chest X-ray Database
+Tuberculosis-645.png,Tuberculosis,Tuberculosis,0.6051199,TB Chest X-ray Database
+Normal-1021.png,Normal,Normal,0.6428141,TB Chest X-ray Database
+00006481_1-s2.0-S2213716520301168-gr1_lrg-b.png,NonTuberculosis,NonTuberculosis,0.82088053,Darwin
+Normal-2891.png,Normal,Normal,0.96378255,TB Chest X-ray Database
+Normal-1036.png,Normal,Normal,0.99924445,TB Chest X-ray Database
+Normal-2415.png,Normal,Normal,0.9766625,TB Chest X-ray Database
+00006489_1-s2.0-S2387020620301959-gr3_lrg-a.png,NonTuberculosis,NonTuberculosis,0.46689203,Darwin
+Normal-682.png,Normal,Normal,0.97269654,TB Chest X-ray Database
+Normal-1471.png,Normal,Normal,0.99498427,TB Chest X-ray Database
+Normal-557.png,Normal,Normal,0.9131546,TB Chest X-ray Database
+Normal-416.png,Normal,Normal,0.9951663,TB Chest X-ray Database
+00007064_ryct.2020200034.fig5-day7.png,NonTuberculosis,NonTuberculosis,0.8106317,Darwin
+00004399_person1114_bacteria_3055.png,NonTuberculosis,NonTuberculosis,0.9997565,Darwin
+00006067_person85_bacteria_417.png,NonTuberculosis,NonTuberculosis,0.88554204,Darwin
+CHNCXR_0614_1.png,Tuberculosis,Tuberculosis,0.6471392,Shenzhen
+Normal-774.png,Normal,Normal,0.99288046,TB Chest X-ray Database
+Normal-2502.png,Normal,NonTuberculosis,0.41933134,TB Chest X-ray Database
+Normal-3421.png,Normal,Normal,0.9653244,TB Chest X-ray Database
+Normal-963.png,Normal,Normal,0.9833173,TB Chest X-ray Database
+Normal-518.png,Normal,Normal,0.9985397,TB Chest X-ray Database
+Tuberculosis-362.png,Tuberculosis,Tuberculosis,0.9712045,TB Chest X-ray Database
+Tuberculosis-356.png,Tuberculosis,Tuberculosis,0.9936114,TB Chest X-ray Database
+Tuberculosis-229.png,Tuberculosis,Tuberculosis,0.98119557,TB Chest X-ray Database
+Normal-211.png,Normal,Normal,0.7994269,TB Chest X-ray Database
+Normal-2387.png,Normal,Normal,0.99758935,TB Chest X-ray Database
+Normal-3253.png,Normal,Normal,0.9912128,TB Chest X-ray Database
+CHNCXR_0646_1.png,Tuberculosis,Tuberculosis,0.79679686,Shenzhen
+Normal-1685.png,Normal,Normal,0.98447835,TB Chest X-ray Database
+Normal-1033.png,Normal,Normal,0.98356885,TB Chest X-ray Database
+Tuberculosis-457.png,Tuberculosis,Tuberculosis,0.98984504,TB Chest X-ray Database
+Normal-1256.png,Normal,Normal,0.98051137,TB Chest X-ray Database
+Normal-1724.png,Normal,Normal,0.9787204,TB Chest X-ray Database
+Normal-532.png,Normal,Normal,0.9938148,TB Chest X-ray Database
+Normal-1060.png,Normal,Normal,0.99284536,TB Chest X-ray Database
+Normal-636.png,Normal,Normal,0.9814626,TB Chest X-ray Database
+Normal-432.png,Normal,Normal,0.9708138,TB Chest X-ray Database
+Normal-3338.png,Normal,Normal,0.82298034,TB Chest X-ray Database
+00000407_person81_virus_153.png,NonTuberculosis,NonTuberculosis,0.9926351,Darwin
+00000778_person400_virus_794.png,NonTuberculosis,NonTuberculosis,0.9652089,Darwin
+Normal-824.png,Normal,Normal,0.93578,TB Chest X-ray Database
+00005797_NORMAL2-IM-1442-0001.png,NonTuberculosis,NonTuberculosis,0.98468876,Darwin
+Normal-2320.png,Normal,Normal,0.99255496,TB Chest X-ray Database
+Normal-666.png,Normal,Normal,0.9835998,TB Chest X-ray Database
+00006373_person1618_virus_2805.png,NonTuberculosis,NonTuberculosis,0.99082524,Darwin
+Tuberculosis-564.png,Tuberculosis,Tuberculosis,0.9615603,TB Chest X-ray Database
+Tuberculosis-604.png,Tuberculosis,Tuberculosis,0.9715019,TB Chest X-ray Database
+Normal-3182.png,Normal,Normal,0.9982809,TB Chest X-ray Database
+Tuberculosis-190.png,Tuberculosis,Tuberculosis,0.99244666,TB Chest X-ray Database
+Normal-97.png,Normal,Normal,0.9213941,TB Chest X-ray Database
+00006371_person1615_virus_2801.png,NonTuberculosis,NonTuberculosis,0.9410144,Darwin
+00006372_person1616_virus_2802.png,NonTuberculosis,NonTuberculosis,0.89109606,Darwin
+CHNCXR_0395_1.png,Tuberculosis,Normal,0.98796624,Shenzhen
+CHNCXR_0586_1.png,Tuberculosis,Normal,0.8005632,Shenzhen
+00006888_covid-19-pneumonia-34.png,NonTuberculosis,NonTuberculosis,0.94478434,Darwin
+Normal-227.png,Normal,Normal,0.9596841,TB Chest X-ray Database
+CHNCXR_0153_0.png,Normal,Normal,0.8562716,Shenzhen
+00005761_IM-0149-0001.png,NonTuberculosis,NonTuberculosis,0.92049813,Darwin
+Normal-2511.png,Normal,Normal,0.9790749,TB Chest X-ray Database
+00005779_IM-0183-0001.png,NonTuberculosis,NonTuberculosis,0.64270854,Darwin
+Normal-2250.png,Normal,Normal,0.9633031,TB Chest X-ray Database
+Tuberculosis-639.png,Tuberculosis,Tuberculosis,0.58399785,TB Chest X-ray Database
+Normal-3251.png,Normal,Normal,0.98349136,TB Chest X-ray Database
+Normal-3437.png,Normal,Normal,0.95205975,TB Chest X-ray Database
+Normal-2336.png,Normal,Normal,0.9948939,TB Chest X-ray Database
+00006191_person130_bacteria_627.png,NonTuberculosis,NonTuberculosis,0.9017387,Darwin
+Normal-547.png,Normal,Normal,0.9441777,TB Chest X-ray Database
+Tuberculosis-61.png,Tuberculosis,Tuberculosis,0.85073483,TB Chest X-ray Database
+Normal-1530.png,Normal,Normal,0.6514401,TB Chest X-ray Database
+Normal-1527.png,Normal,Normal,0.93861365,TB Chest X-ray Database
+Normal-1081.png,Normal,Normal,0.9924621,TB Chest X-ray Database
+00004401_person1118_bacteria_3059.png,NonTuberculosis,NonTuberculosis,0.7803506,Darwin
+Tuberculosis-248.png,Tuberculosis,Tuberculosis,0.9855138,TB Chest X-ray Database
+CHNCXR_0601_1.png,Tuberculosis,Normal,0.9221238,Shenzhen
+Normal-866.png,Normal,Normal,0.99604344,TB Chest X-ray Database
+Normal-69.png,Normal,Normal,0.994144,TB Chest X-ray Database
+00006484_1-s2.0-S2214250920300706-gr2_lrg.png,NonTuberculosis,Tuberculosis,0.54099077,Darwin
+Tuberculosis-436.png,Tuberculosis,Tuberculosis,0.975833,TB Chest X-ray Database
+Normal-2507.png,Normal,Normal,0.991096,TB Chest X-ray Database
+Normal-1137.png,Normal,Normal,0.95366913,TB Chest X-ray Database
+Tuberculosis-475.png,Tuberculosis,Tuberculosis,0.98893017,TB Chest X-ray Database
+00000304_person88_virus_167.png,NonTuberculosis,NonTuberculosis,0.9937903,Darwin
+Normal-2554.png,Normal,Normal,0.6037509,TB Chest X-ray Database
+00003243_person303_bacteria_1431.png,NonTuberculosis,NonTuberculosis,0.97695094,Darwin
+Normal-2549.png,Normal,Normal,0.97876084,TB Chest X-ray Database
+CHNCXR_0156_0.png,Normal,Normal,0.946156,Shenzhen
+Tuberculosis-132.png,Tuberculosis,Normal,0.65994644,TB Chest X-ray Database
+CHNCXR_0514_1.png,Tuberculosis,Normal,0.86931056,Shenzhen
+Normal-1052.png,Normal,Normal,0.9655216,TB Chest X-ray Database
+00006136_person111_bacteria_536.png,NonTuberculosis,NonTuberculosis,0.9919425,Darwin
+Normal-1883.png,Normal,Normal,0.98100096,TB Chest X-ray Database
+CHNCXR_0177_0.png,Normal,Normal,0.48563018,Shenzhen
+00000819_person435_virus_885.png,NonTuberculosis,NonTuberculosis,0.98590535,Darwin
+Normal-3400.png,Normal,Normal,0.7264748,TB Chest X-ray Database
+00005769_IM-0164-0001.png,NonTuberculosis,NonTuberculosis,0.9635122,Darwin
+Normal-2138.png,Normal,Normal,0.78107065,TB Chest X-ray Database
+Tuberculosis-648.png,Tuberculosis,Tuberculosis,0.65501624,TB Chest X-ray Database
+CHNCXR_0587_1.png,Tuberculosis,Normal,0.61952674,Shenzhen
+Normal-1494.png,Normal,Normal,0.99462515,TB Chest X-ray Database
+Normal-2282.png,Normal,Normal,0.9754496,TB Chest X-ray Database
+Normal-412.png,Normal,Normal,0.9232611,TB Chest X-ray Database
+Tuberculosis-45.png,Tuberculosis,Tuberculosis,0.9321732,TB Chest X-ray Database
+00006169_person122_bacteria_585.png,NonTuberculosis,NonTuberculosis,0.97482955,Darwin
+Tuberculosis-81.png,Tuberculosis,Tuberculosis,0.848973,TB Chest X-ray Database
+00005231_IM-0728-0001.png,NonTuberculosis,NonTuberculosis,0.98719364,Darwin
+Normal-2410.png,Normal,Normal,0.9311152,TB Chest X-ray Database
+00006025_NORMAL2-IM-0374-0001-0001.png,NonTuberculosis,NonTuberculosis,0.9988028,Darwin
+Normal-2345.png,Normal,Normal,0.92873,TB Chest X-ray Database
+Normal-2504.png,Normal,Normal,0.98790306,TB Chest X-ray Database
+CHNCXR_0576_1.png,Tuberculosis,Tuberculosis,0.69842345,Shenzhen
+00006881_covid-19-pneumonia-23-day9.png,NonTuberculosis,NonTuberculosis,0.4869906,Darwin
+Normal-1759.png,Normal,Normal,0.99471927,TB Chest X-ray Database
+CHNCXR_0556_1.png,Tuberculosis,Normal,0.6157812,Shenzhen
+00002117_person820_bacteria_2731.png,NonTuberculosis,NonTuberculosis,0.9496414,Darwin
+CHNCXR_0622_1.png,Tuberculosis,Normal,0.5465747,Shenzhen
+Normal-2897.png,Normal,Normal,0.98920524,TB Chest X-ray Database
+Normal-3466.png,Normal,Normal,0.98413485,TB Chest X-ray Database
+00000483_person819_virus_1455.png,NonTuberculosis,NonTuberculosis,0.97954947,Darwin
+Tuberculosis-92.png,Tuberculosis,Normal,0.5190631,TB Chest X-ray Database
+00000472_person799_virus_1431.png,NonTuberculosis,NonTuberculosis,0.7018384,Darwin
+Normal-2832.png,Normal,Normal,0.9932187,TB Chest X-ray Database
+Normal-991.png,Normal,Normal,0.9912827,TB Chest X-ray Database
+Normal-149.png,Normal,Normal,0.9980122,TB Chest X-ray Database
+Normal-3126.png,Normal,Normal,0.98335487,TB Chest X-ray Database
+00000393_person981_virus_1657.png,NonTuberculosis,NonTuberculosis,0.99778616,Darwin
+Normal-36.png,Normal,Normal,0.75880957,TB Chest X-ray Database
+Normal-990.png,Normal,Normal,0.9932927,TB Chest X-ray Database
+Normal-1531.png,Normal,Normal,0.9862816,TB Chest X-ray Database
+Normal-1479.png,Normal,Normal,0.90213174,TB Chest X-ray Database
+Normal-2046.png,Normal,Normal,0.9988838,TB Chest X-ray Database
+Tuberculosis-673.png,Tuberculosis,Normal,0.52377814,TB Chest X-ray Database
+Normal-1918.png,Normal,Normal,0.6889879,TB Chest X-ray Database
+Normal-2482.png,Normal,Normal,0.6957885,TB Chest X-ray Database
+CHNCXR_0138_0.png,Normal,Normal,0.99167645,Shenzhen
+Normal-843.png,Normal,Normal,0.9826682,TB Chest X-ray Database
+CHNCXR_0105_0.png,Normal,Normal,0.91531813,Shenzhen
+Tuberculosis-74.png,Tuberculosis,Tuberculosis,0.9162068,TB Chest X-ray Database
+00000489_person833_virus_1469.png,NonTuberculosis,NonTuberculosis,0.9799427,Darwin
+Normal-1838.png,Normal,Normal,0.9783708,TB Chest X-ray Database
+CHNCXR_0559_1.png,Tuberculosis,Tuberculosis,0.95105636,Shenzhen
+Normal-1108.png,Normal,Normal,0.99301094,TB Chest X-ray Database
+00006230_person142_bacteria_683.png,NonTuberculosis,NonTuberculosis,0.97430927,Darwin
+Normal-3255.png,Normal,Normal,0.98078454,TB Chest X-ray Database
+Tuberculosis-586.png,Tuberculosis,Tuberculosis,0.9941789,TB Chest X-ray Database
+Tuberculosis-85.png,Tuberculosis,Tuberculosis,0.93677247,TB Chest X-ray Database
+Normal-3427.png,Normal,Normal,0.9935355,TB Chest X-ray Database
+Normal-3380.png,Normal,Normal,0.9716647,TB Chest X-ray Database
+MCUCXR_0047_0.png,Normal,Normal,0.96237177,Montgomery
+00004753_NORMAL2-IM-0997-0001.png,NonTuberculosis,NonTuberculosis,0.9985586,Darwin
+CHNCXR_0437_1.png,Tuberculosis,Tuberculosis,0.5148089,Shenzhen
+CHNCXR_0593_1.png,Tuberculosis,Tuberculosis,0.70148236,Shenzhen
+Normal-3360.png,Normal,Normal,0.9133045,TB Chest X-ray Database
+Normal-1825.png,Normal,Normal,0.8789207,TB Chest X-ray Database
+Normal-3117.png,Normal,Normal,0.98530376,TB Chest X-ray Database
+Normal-3455.png,Normal,Normal,0.99422073,TB Chest X-ray Database
+00000807_person423_virus_869.png,NonTuberculosis,NonTuberculosis,0.98617154,Darwin
+Normal-756.png,Normal,Normal,0.9691371,TB Chest X-ray Database
+00006397_person1649_virus_2850.png,NonTuberculosis,NonTuberculosis,0.9845525,Darwin
+Normal-889.png,Normal,Normal,0.98089635,TB Chest X-ray Database
+00003225_person298_bacteria_1409.png,NonTuberculosis,NonTuberculosis,0.9734311,Darwin
+Normal-152.png,Normal,Normal,0.99770796,TB Chest X-ray Database
+Tuberculosis-443.png,Tuberculosis,Tuberculosis,0.9981706,TB Chest X-ray Database
+Normal-671.png,Normal,Normal,0.9202309,TB Chest X-ray Database
+Normal-493.png,Normal,Normal,0.98279876,TB Chest X-ray Database
+Normal-1537.png,Normal,Normal,0.9827984,TB Chest X-ray Database
+Normal-3482.png,Normal,Normal,0.99295044,TB Chest X-ray Database
+Normal-3188.png,Normal,Normal,0.9690598,TB Chest X-ray Database
+Normal-766.png,Normal,Normal,0.9293487,TB Chest X-ray Database
+Normal-3440.png,Normal,Normal,0.9436148,TB Chest X-ray Database
+Normal-2292.png,Normal,Normal,0.8447759,TB Chest X-ray Database
+00000374_person961_virus_1634.png,NonTuberculosis,NonTuberculosis,0.9911054,Darwin
+Tuberculosis-111.png,Tuberculosis,Normal,0.5513534,TB Chest X-ray Database
+00005193_NORMAL2-IM-0391-0001.png,NonTuberculosis,NonTuberculosis,0.813875,Darwin
+Tuberculosis-232.png,Tuberculosis,Tuberculosis,0.99877304,TB Chest X-ray Database
+Tuberculosis-490.png,Tuberculosis,Normal,0.9140026,TB Chest X-ray Database
+Normal-2119.png,Normal,Normal,0.9661502,TB Chest X-ray Database
+Normal-2853.png,Normal,Normal,0.96408194,TB Chest X-ray Database
+Tuberculosis-514.png,Tuberculosis,Tuberculosis,0.99812394,TB Chest X-ray Database
+Normal-3350.png,Normal,Normal,0.82941854,TB Chest X-ray Database
+Normal-870.png,Normal,Normal,0.97342783,TB Chest X-ray Database
+Normal-3112.png,Normal,Normal,0.9786663,TB Chest X-ray Database
+00006500_1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-003-fig4a.png,NonTuberculosis,Normal,0.45500132,Darwin
+Normal-3156.png,Normal,Normal,0.9409754,TB Chest X-ray Database
+Normal-930.png,Normal,Normal,0.979199,TB Chest X-ray Database
+Normal-1026.png,Normal,Normal,0.9817654,TB Chest X-ray Database
+Normal-2542.png,Normal,Normal,0.949568,TB Chest X-ray Database
+Normal-1002.png,Normal,Normal,0.9702525,TB Chest X-ray Database
+00005655_IM-0298-0001.png,NonTuberculosis,NonTuberculosis,0.9855278,Darwin
+Normal-2584.png,Normal,Normal,0.85303515,TB Chest X-ray Database
+CHNCXR_0535_1.png,Tuberculosis,Normal,0.9604651,Shenzhen
+Tuberculosis-211.png,Tuberculosis,Tuberculosis,0.9827796,TB Chest X-ray Database
+Normal-681.png,Normal,Normal,0.9832653,TB Chest X-ray Database
+Tuberculosis-488.png,Tuberculosis,Tuberculosis,0.9313522,TB Chest X-ray Database
+Normal-496.png,Normal,Normal,0.98351926,TB Chest X-ray Database
+MCUCXR_0144_1.png,Tuberculosis,Normal,0.6003881,Montgomery
+Normal-2143.png,Normal,Normal,0.88870215,TB Chest X-ray Database
+CHNCXR_0179_0.png,Normal,Normal,0.8720652,Shenzhen
+Normal-2008.png,Normal,Normal,0.93094873,TB Chest X-ray Database
+Normal-1757.png,Normal,Normal,0.99159133,TB Chest X-ray Database
+CHNCXR_0139_0.png,Normal,Normal,0.78254724,Shenzhen
+CHNCXR_0061_0.png,Normal,Normal,0.53756016,Shenzhen
+CHNCXR_0641_1.png,Tuberculosis,Tuberculosis,0.8952802,Shenzhen
+Normal-572.png,Normal,Normal,0.82869494,TB Chest X-ray Database
+Normal-1357.png,Normal,Normal,0.864128,TB Chest X-ray Database
+00001169_person1488_virus_2589.png,NonTuberculosis,NonTuberculosis,0.94516355,Darwin
+00006211_person136_bacteria_654.png,NonTuberculosis,NonTuberculosis,0.9993511,Darwin
+Normal-2132.png,Normal,Normal,0.9841824,TB Chest X-ray Database
+Normal-3397.png,Normal,Normal,0.8571934,TB Chest X-ray Database
+Tuberculosis-515.png,Tuberculosis,Tuberculosis,0.9940501,TB Chest X-ray Database
+Normal-2080.png,Normal,Normal,0.96087533,TB Chest X-ray Database
+00000810_person427_virus_875.png,NonTuberculosis,NonTuberculosis,0.97987515,Darwin
+Normal-564.png,Normal,Normal,0.98488647,TB Chest X-ray Database
+Tuberculosis-620.png,Tuberculosis,Tuberculosis,0.94139534,TB Chest X-ray Database
+Normal-3476.png,Normal,Normal,0.84974116,TB Chest X-ray Database
+00006928_covid-19-pneumonia-rapidly-progressive-admission.png,NonTuberculosis,NonTuberculosis,0.72541267,Darwin
+Normal-1378.png,Normal,Normal,0.9306574,TB Chest X-ray Database
+Normal-2738.png,Normal,Normal,0.9657309,TB Chest X-ray Database
+Normal-1127.png,Normal,Normal,0.96416813,TB Chest X-ray Database
+00005196_NORMAL2-IM-0394-0001.png,NonTuberculosis,NonTuberculosis,0.9992329,Darwin
+Normal-705.png,Normal,NonTuberculosis,0.5268042,TB Chest X-ray Database
+Tuberculosis-227.png,Tuberculosis,Tuberculosis,0.9901682,TB Chest X-ray Database
+Normal-1223.png,Normal,Tuberculosis,0.92572653,TB Chest X-ray Database
+Normal-2341.png,Normal,Normal,0.97298706,TB Chest X-ray Database
+Tuberculosis-373.png,Tuberculosis,Tuberculosis,0.99610573,TB Chest X-ray Database
+Normal-2257.png,Normal,Normal,0.81691074,TB Chest X-ray Database
+Normal-2477.png,Normal,Normal,0.9791773,TB Chest X-ray Database
+Normal-791.png,Normal,Normal,0.90533435,TB Chest X-ray Database
+Normal-1920.png,Normal,Normal,0.93893075,TB Chest X-ray Database
+Normal-1301.png,Normal,Normal,0.9680447,TB Chest X-ray Database
+00007080_streptococcus-pneumoniae-pneumonia-temporal-evolution-1-day3.png,NonTuberculosis,NonTuberculosis,0.6375914,Darwin
+Normal-985.png,Normal,Normal,0.94900113,TB Chest X-ray Database
+Normal-1272.png,Normal,Normal,0.91413677,TB Chest X-ray Database
+CHNCXR_0582_1.png,Tuberculosis,Tuberculosis,0.7453967,Shenzhen
+Normal-2414.png,Normal,Normal,0.97022015,TB Chest X-ray Database
+Normal-1375.png,Normal,Normal,0.9700205,TB Chest X-ray Database
+Normal-3486.png,Normal,Normal,0.7835594,TB Chest X-ray Database
+CHNCXR_0590_1.png,Tuberculosis,Tuberculosis,0.8581029,Shenzhen
+00006486_1-s2.0-S2214250920300834-gr1_lrg-b.png,NonTuberculosis,Normal,0.68998986,Darwin
+00000380_person967_virus_1640.png,NonTuberculosis,NonTuberculosis,0.992431,Darwin
+00000334_person914_virus_1571.png,NonTuberculosis,NonTuberculosis,0.9803997,Darwin
+Normal-1419.png,Normal,Normal,0.9856996,TB Chest X-ray Database
+CHNCXR_0313_0.png,Normal,Normal,0.72216994,Shenzhen
+Normal-3242.png,Normal,Normal,0.9974164,TB Chest X-ray Database
+Normal-438.png,Normal,Normal,0.971545,TB Chest X-ray Database
+Normal-47.png,Normal,Normal,0.9262027,TB Chest X-ray Database
+Normal-1158.png,Normal,Normal,0.97882366,TB Chest X-ray Database
+Normal-1314.png,Normal,Normal,0.9056848,TB Chest X-ray Database
+Normal-2135.png,Normal,Normal,0.98348,TB Chest X-ray Database
+Normal-3052.png,Normal,Normal,0.9790618,TB Chest X-ray Database
+MCUCXR_0083_0.png,Normal,Normal,0.59697,Montgomery
+00002131_person837_bacteria_2754.png,NonTuberculosis,NonTuberculosis,0.99614954,Darwin
+Tuberculosis-530.png,Tuberculosis,Tuberculosis,0.9996468,TB Chest X-ray Database
+Normal-763.png,Normal,Normal,0.98510474,TB Chest X-ray Database
+CHNCXR_0436_1.png,Tuberculosis,Normal,0.9008088,Shenzhen
+Tuberculosis-141.png,Tuberculosis,Tuberculosis,0.9609349,TB Chest X-ray Database
+Tuberculosis-224.png,Tuberculosis,Tuberculosis,0.99903905,TB Chest X-ray Database
+00003228_person298_bacteria_1412.png,NonTuberculosis,NonTuberculosis,0.97025204,Darwin
+00007008_nejmoa2001191_f1-L.png,NonTuberculosis,NonTuberculosis,0.98349565,Darwin
+Tuberculosis-681.png,Tuberculosis,Tuberculosis,0.97824585,TB Chest X-ray Database
+Normal-1857.png,Normal,Normal,0.98496246,TB Chest X-ray Database
+CHNCXR_0115_0.png,Normal,Tuberculosis,0.59329367,Shenzhen
+Tuberculosis-107.png,Tuberculosis,Tuberculosis,0.764859,TB Chest X-ray Database
+Normal-2420.png,Normal,Normal,0.7872467,TB Chest X-ray Database
+MCUCXR_0006_0.png,Normal,Normal,0.9708759,Montgomery
+Normal-2580.png,Normal,Normal,0.9963141,TB Chest X-ray Database
+Normal-1516.png,Normal,Normal,0.92091024,TB Chest X-ray Database
+Normal-1310.png,Normal,Normal,0.9853903,TB Chest X-ray Database
+Normal-1550.png,Normal,Normal,0.8700093,TB Chest X-ray Database
+Normal-2259.png,Normal,Normal,0.9926918,TB Chest X-ray Database
+00004741_NORMAL2-IM-0983-0001-0002.png,NonTuberculosis,NonTuberculosis,0.9796071,Darwin
+Tuberculosis-84.png,Tuberculosis,Tuberculosis,0.52568793,TB Chest X-ray Database
+00000774_person395_virus_788.png,NonTuberculosis,NonTuberculosis,0.9364398,Darwin
+Tuberculosis-361.png,Tuberculosis,Tuberculosis,0.99954385,TB Chest X-ray Database
+Normal-2723.png,Normal,Normal,0.90294874,TB Chest X-ray Database
+CHNCXR_0089_0.png,Normal,Normal,0.6655508,Shenzhen
+MCUCXR_0182_1.png,Tuberculosis,Normal,0.88190657,Montgomery
+Normal-2393.png,Normal,Normal,0.98774314,TB Chest X-ray Database
+Normal-894.png,Normal,Normal,0.9758257,TB Chest X-ray Database
+Tuberculosis-598.png,Tuberculosis,Tuberculosis,0.8233662,TB Chest X-ray Database
+Normal-2574.png,Normal,Normal,0.9315826,TB Chest X-ray Database
+Normal-863.png,Normal,Normal,0.9547161,TB Chest X-ray Database
+Tuberculosis-664.png,Tuberculosis,Tuberculosis,0.98193353,TB Chest X-ray Database
+00005189_NORMAL2-IM-0386-0001.png,NonTuberculosis,NonTuberculosis,0.99307877,Darwin
+Tuberculosis-296.png,Tuberculosis,Tuberculosis,0.9947876,TB Chest X-ray Database
+CHNCXR_0249_0.png,Normal,Normal,0.88378996,Shenzhen
+Normal-17.png,Normal,Normal,0.84810895,TB Chest X-ray Database
+Normal-3326.png,Normal,Normal,0.9722019,TB Chest X-ray Database
+Normal-1000.png,Normal,Normal,0.8270312,TB Chest X-ray Database
+Normal-2899.png,Normal,Tuberculosis,0.84283525,TB Chest X-ray Database
+Normal-2638.png,Normal,Normal,0.9869695,TB Chest X-ray Database
+Normal-3076.png,Normal,Normal,0.9579247,TB Chest X-ray Database
+Normal-3012.png,Normal,Tuberculosis,0.63304555,TB Chest X-ray Database
+Normal-1418.png,Normal,Normal,0.9252103,TB Chest X-ray Database
+Normal-2205.png,Normal,Normal,0.79422474,TB Chest X-ray Database
+Normal-25.png,Normal,Normal,0.97308457,TB Chest X-ray Database
+00006250_person152_bacteria_721.png,NonTuberculosis,NonTuberculosis,0.9714101,Darwin
+Tuberculosis-680.png,Tuberculosis,Tuberculosis,0.9961234,TB Chest X-ray Database
+00007026_pneumocystis-jiroveci-pneumonia-4-L.png,NonTuberculosis,NonTuberculosis,0.9065544,Darwin
+Normal-2173.png,Normal,Normal,0.9930201,TB Chest X-ray Database
+Normal-1750.png,Normal,Normal,0.97783536,TB Chest X-ray Database
+00006018_NORMAL2-IM-0364-0001.png,NonTuberculosis,NonTuberculosis,0.9995504,Darwin
+Normal-687.png,Normal,Normal,0.9759721,TB Chest X-ray Database
+Normal-1391.png,Normal,Normal,0.99533975,TB Chest X-ray Database
+00006529_3dedeb92.png,NonTuberculosis,NonTuberculosis,0.9348465,Darwin
+Normal-1677.png,Normal,Normal,0.87752753,TB Chest X-ray Database
+Normal-2435.png,Normal,Normal,0.995555,TB Chest X-ray Database
+Normal-23.png,Normal,Normal,0.9919951,TB Chest X-ray Database
+Normal-2836.png,Normal,Normal,0.92650807,TB Chest X-ray Database
+00005665_IM-0308-0001.png,NonTuberculosis,NonTuberculosis,0.9877687,Darwin
+Tuberculosis-102.png,Tuberculosis,Tuberculosis,0.8333679,TB Chest X-ray Database
+00006045_person78_bacteria_385.png,NonTuberculosis,NonTuberculosis,0.9902643,Darwin
+Tuberculosis-633.png,Tuberculosis,Tuberculosis,0.9857048,TB Chest X-ray Database
+Tuberculosis-13.png,Tuberculosis,Tuberculosis,0.9321201,TB Chest X-ray Database
+MCUCXR_0063_0.png,Normal,Normal,0.93916744,Montgomery
+Normal-2326.png,Normal,Normal,0.66732866,TB Chest X-ray Database
+00006204_person134_bacteria_644.png,NonTuberculosis,NonTuberculosis,0.9645107,Darwin
+Normal-1896.png,Normal,Normal,0.99250656,TB Chest X-ray Database
+Normal-2940.png,Normal,Normal,0.6800676,TB Chest X-ray Database
+00000313_person96_virus_179.png,NonTuberculosis,NonTuberculosis,0.85088325,Darwin
+Normal-823.png,Normal,Normal,0.9692467,TB Chest X-ray Database
+Normal-1834.png,Normal,Normal,0.9944084,TB Chest X-ray Database
+00007068_SARS-10.1148rg.242035193-g04mr34g04a-Fig4a-day7.png,NonTuberculosis,Tuberculosis,0.48420224,Darwin
+Normal-30.png,Normal,Normal,0.9722076,TB Chest X-ray Database
+Normal-1859.png,Normal,Normal,0.8995881,TB Chest X-ray Database
+Tuberculosis-19.png,Tuberculosis,Tuberculosis,0.8974096,TB Chest X-ray Database
+Normal-1313.png,Normal,Normal,0.99063,TB Chest X-ray Database
+Normal-3489.png,Normal,Normal,0.9823178,TB Chest X-ray Database
+Normal-2547.png,Normal,Normal,0.9785398,TB Chest X-ray Database
+Normal-1035.png,Normal,Normal,0.9181501,TB Chest X-ray Database
+Tuberculosis-183.png,Tuberculosis,Tuberculosis,0.95813304,TB Chest X-ray Database
+Normal-3047.png,Normal,Normal,0.6085584,TB Chest X-ray Database
+CHNCXR_0085_0.png,Normal,Normal,0.8855537,Shenzhen
+CHNCXR_0379_1.png,Tuberculosis,Tuberculosis,0.843387,Shenzhen
+Normal-266.png,Normal,Normal,0.7767602,TB Chest X-ray Database
+Tuberculosis-139.png,Tuberculosis,Tuberculosis,0.958994,TB Chest X-ray Database
+MCUCXR_0068_0.png,Normal,Tuberculosis,0.72329617,Montgomery
+Normal-913.png,Normal,Normal,0.9910416,TB Chest X-ray Database
+Normal-2107.png,Normal,Normal,0.9728142,TB Chest X-ray Database
+Tuberculosis-366.png,Tuberculosis,Tuberculosis,0.9990902,TB Chest X-ray Database
+Normal-1843.png,Normal,Normal,0.9964893,TB Chest X-ray Database
+Normal-578.png,Normal,Normal,0.87788904,TB Chest X-ray Database
+Normal-825.png,Normal,Normal,0.8587699,TB Chest X-ray Database
+Normal-2620.png,Normal,Normal,0.9974274,TB Chest X-ray Database
+Normal-2473.png,Normal,Normal,0.8612647,TB Chest X-ray Database
+Normal-2673.png,Normal,Normal,0.98641485,TB Chest X-ray Database
+Normal-497.png,Normal,Normal,0.96471167,TB Chest X-ray Database
+00006494_1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-000-fig1a.png,NonTuberculosis,Normal,0.9617021,Darwin
+Normal-2151.png,Normal,Normal,0.99814606,TB Chest X-ray Database
+Normal-1888.png,Normal,Normal,0.83146244,TB Chest X-ray Database
+CHNCXR_0060_0.png,Normal,Normal,0.87442756,Shenzhen
+Tuberculosis-636.png,Tuberculosis,Tuberculosis,0.80605996,TB Chest X-ray Database
+Normal-49.png,Normal,Normal,0.96979326,TB Chest X-ray Database
+Normal-2875.png,Normal,Normal,0.9886875,TB Chest X-ray Database
+Normal-818.png,Normal,Normal,0.9829192,TB Chest X-ray Database
+Normal-641.png,Normal,Normal,0.978096,TB Chest X-ray Database
+Normal-2522.png,Normal,Normal,0.8897087,TB Chest X-ray Database
+CHNCXR_0273_0.png,Normal,Normal,0.58847517,Shenzhen
+Normal-1560.png,Normal,Normal,0.95281696,TB Chest X-ray Database
+Normal-1672.png,Normal,Normal,0.9034341,TB Chest X-ray Database
+Tuberculosis-367.png,Tuberculosis,Tuberculosis,0.99668485,TB Chest X-ray Database
+Normal-3067.png,Normal,Normal,0.9957989,TB Chest X-ray Database
+Normal-868.png,Normal,Normal,0.9302769,TB Chest X-ray Database
+Normal-3333.png,Normal,Normal,0.84731597,TB Chest X-ray Database
+Normal-8.png,Normal,Normal,0.9909826,TB Chest X-ray Database
+Normal-3132.png,Normal,Normal,0.93330574,TB Chest X-ray Database
+Normal-1652.png,Normal,Normal,0.9983405,TB Chest X-ray Database
+Normal-2654.png,Normal,Normal,0.9627923,TB Chest X-ray Database
+Normal-1439.png,Normal,Normal,0.9349149,TB Chest X-ray Database
+CHNCXR_0016_0.png,Normal,Normal,0.9421951,Shenzhen
+Normal-494.png,Normal,Normal,0.9708816,TB Chest X-ray Database
+Normal-1869.png,Normal,Normal,0.96681577,TB Chest X-ray Database
+Normal-3167.png,Normal,Normal,0.989081,TB Chest X-ray Database
+CHNCXR_0283_0.png,Normal,Normal,0.89991975,Shenzhen
+Normal-1534.png,Normal,Normal,0.9143249,TB Chest X-ray Database
+00006021_NORMAL2-IM-0369-0001.png,NonTuberculosis,NonTuberculosis,0.99414,Darwin
+Normal-3034.png,Normal,Normal,0.9684191,TB Chest X-ray Database
+Normal-1566.png,Normal,Normal,0.85767114,TB Chest X-ray Database
+00000321_person895_virus_1547.png,NonTuberculosis,NonTuberculosis,0.7986252,Darwin
+Normal-3244.png,Normal,Normal,0.62599653,TB Chest X-ray Database
+CHNCXR_0026_0.png,Normal,Normal,0.8826576,Shenzhen
+00006030_NORMAL2-IM-0380-0001.png,NonTuberculosis,NonTuberculosis,0.9884731,Darwin
+Normal-2075.png,Normal,Normal,0.98656136,TB Chest X-ray Database
+00000399_person992_virus_1670.png,NonTuberculosis,NonTuberculosis,0.998733,Darwin
+CHNCXR_0053_0.png,Normal,Normal,0.7086991,Shenzhen
+00005649_IM-0291-0001.png,NonTuberculosis,NonTuberculosis,0.99661106,Darwin
+Normal-902.png,Normal,Normal,0.9517777,TB Chest X-ray Database
+00001183_person1501_virus_2611.png,NonTuberculosis,NonTuberculosis,0.98935986,Darwin
+Normal-2714.png,Normal,Normal,0.4667429,TB Chest X-ray Database
+Tuberculosis-121.png,Tuberculosis,Tuberculosis,0.6490308,TB Chest X-ray Database
+Normal-1772.png,Normal,Normal,0.98697156,TB Chest X-ray Database
+CHNCXR_0047_0.png,Normal,Tuberculosis,0.5065421,Shenzhen
+00007045_radiol.2020201160.fig2b.png,NonTuberculosis,NonTuberculosis,0.91128606,Darwin
+Normal-2695.png,Normal,Normal,0.9578391,TB Chest X-ray Database
+Normal-3394.png,Normal,Normal,0.9539718,TB Chest X-ray Database
+Normal-612.png,Normal,Normal,0.8812037,TB Chest X-ray Database
+Normal-1505.png,Normal,Normal,0.9928924,TB Chest X-ray Database
+Normal-253.png,Normal,Normal,0.93061364,TB Chest X-ray Database
+Normal-1564.png,Normal,Normal,0.82160175,TB Chest X-ray Database
+Normal-92.png,Normal,Normal,0.98856145,TB Chest X-ray Database
+Normal-276.png,Normal,Normal,0.91939664,TB Chest X-ray Database
+00000504_person852_virus_1497.png,NonTuberculosis,NonTuberculosis,0.9567199,Darwin
+CHNCXR_0338_1.png,Tuberculosis,Tuberculosis,0.938906,Shenzhen
+Normal-2621.png,Normal,Normal,0.6852932,TB Chest X-ray Database
+Tuberculosis-536.png,Tuberculosis,Tuberculosis,0.72891265,TB Chest X-ray Database
+Normal-1811.png,Normal,Normal,0.95961225,TB Chest X-ray Database
+Normal-2611.png,Normal,Normal,0.95753163,TB Chest X-ray Database
+00005766_IM-0158-0001.png,NonTuberculosis,NonTuberculosis,0.9995136,Darwin
+Tuberculosis-615.png,Tuberculosis,Tuberculosis,0.9115892,TB Chest X-ray Database
+00005201_NORMAL2-IM-0397-0001.png,NonTuberculosis,NonTuberculosis,0.5315134,Darwin
+CHNCXR_0284_0.png,Normal,Normal,0.9338007,Shenzhen
+Normal-3220.png,Normal,Normal,0.9588853,TB Chest X-ray Database
+Normal-1832.png,Normal,Normal,0.8347568,TB Chest X-ray Database
+Normal-426.png,Normal,Normal,0.9916643,TB Chest X-ray Database
+Normal-2424.png,Normal,Normal,0.9915097,TB Chest X-ray Database
+Normal-20.png,Normal,Normal,0.947103,TB Chest X-ray Database
+Normal-3094.png,Normal,Normal,0.9732377,TB Chest X-ray Database
+Tuberculosis-460.png,Tuberculosis,Tuberculosis,0.99777263,TB Chest X-ray Database
+Normal-3415.png,Normal,Normal,0.99657756,TB Chest X-ray Database
+00006507_1F6343EE-AFEC-4B7D-97F5-62797EE18767.png,NonTuberculosis,Normal,0.8653087,Darwin
+00000479_person810_virus_1445.png,NonTuberculosis,NonTuberculosis,0.44456694,Darwin
+Tuberculosis-240.png,Tuberculosis,Tuberculosis,0.84164536,TB Chest X-ray Database
+Normal-1889.png,Normal,Normal,0.98687893,TB Chest X-ray Database
+MCUCXR_0081_0.png,Normal,Normal,0.95548576,Montgomery
+Normal-2347.png,Normal,Normal,0.98898506,TB Chest X-ray Database
+Normal-527.png,Normal,Normal,0.8986663,TB Chest X-ray Database
+Normal-1684.png,Normal,Normal,0.99313474,TB Chest X-ray Database
+Normal-2573.png,Normal,Normal,0.9920161,TB Chest X-ray Database
+Normal-430.png,Normal,Normal,0.9224918,TB Chest X-ray Database
+00005217_IM-0710-0001.png,NonTuberculosis,NonTuberculosis,0.9798396,Darwin
+Normal-2531.png,Normal,Normal,0.99824166,TB Chest X-ray Database
+Normal-1050.png,Normal,Normal,0.9905104,TB Chest X-ray Database
+Normal-367.png,Normal,Normal,0.9856333,TB Chest X-ray Database
+CHNCXR_0475_1.png,Tuberculosis,Tuberculosis,0.87292,Shenzhen
+Tuberculosis-98.png,Tuberculosis,Tuberculosis,0.75775224,TB Chest X-ray Database
+Tuberculosis-3.png,Tuberculosis,Tuberculosis,0.9959884,TB Chest X-ray Database
+Normal-1517.png,Normal,Normal,0.98158115,TB Chest X-ray Database
+Normal-1407.png,Normal,Normal,0.9683507,TB Chest X-ray Database
+CHNCXR_0011_0.png,Normal,Normal,0.73452145,Shenzhen
+Normal-782.png,Normal,Normal,0.9612354,TB Chest X-ray Database
+Normal-338.png,Normal,Normal,0.92558223,TB Chest X-ray Database
+Tuberculosis-4.png,Tuberculosis,Tuberculosis,0.8943736,TB Chest X-ray Database
+Normal-3317.png,Normal,Normal,0.9959164,TB Chest X-ray Database
+Normal-1361.png,Normal,Normal,0.9858701,TB Chest X-ray Database
+Normal-386.png,Normal,Normal,0.9250792,TB Chest X-ray Database
+Normal-76.png,Normal,Normal,0.9689334,TB Chest X-ray Database
+Normal-1923.png,Normal,Normal,0.9670495,TB Chest X-ray Database
+Normal-3146.png,Normal,Normal,0.9860227,TB Chest X-ray Database
+Tuberculosis-117.png,Tuberculosis,Tuberculosis,0.8891038,TB Chest X-ray Database
+Tuberculosis-535.png,Tuberculosis,Tuberculosis,0.7058733,TB Chest X-ray Database
+Normal-362.png,Normal,Normal,0.9960396,TB Chest X-ray Database
+Normal-1118.png,Normal,Normal,0.98720306,TB Chest X-ray Database
+Normal-2880.png,Normal,Normal,0.9903441,TB Chest X-ray Database
+Normal-3475.png,Normal,Normal,0.99680245,TB Chest X-ray Database
+Tuberculosis-11.png,Tuberculosis,Tuberculosis,0.9594193,TB Chest X-ray Database
+Normal-1332.png,Normal,Normal,0.98583245,TB Chest X-ray Database
+Normal-2813.png,Normal,Normal,0.99679583,TB Chest X-ray Database
+Normal-542.png,Normal,Normal,0.9942312,TB Chest X-ray Database
+00001194_person1514_virus_2633.png,NonTuberculosis,NonTuberculosis,0.9898353,Darwin
+Normal-2974.png,Normal,Normal,0.99840945,TB Chest X-ray Database
+CHNCXR_0238_0.png,Normal,Normal,0.84064716,Shenzhen
+Normal-631.png,Normal,Normal,0.99622715,TB Chest X-ray Database
+Normal-1367.png,Normal,Normal,0.95976776,TB Chest X-ray Database
+Normal-2114.png,Normal,Normal,0.941949,TB Chest X-ray Database
+00006387_person1634_virus_2830.png,NonTuberculosis,NonTuberculosis,0.95984066,Darwin
+Normal-723.png,Normal,Normal,0.99740654,TB Chest X-ray Database
+Tuberculosis-449.png,Tuberculosis,Tuberculosis,0.99863976,TB Chest X-ray Database
+Normal-1930.png,Normal,Normal,0.9928758,TB Chest X-ray Database
+CHNCXR_0167_0.png,Normal,Tuberculosis,0.7627156,Shenzhen
+Normal-2472.png,Normal,Normal,0.77257067,TB Chest X-ray Database
+Normal-2560.png,Normal,Normal,0.95861226,TB Chest X-ray Database
+Normal-2227.png,Normal,Normal,0.9534536,TB Chest X-ray Database
+Normal-3087.png,Normal,Tuberculosis,0.5447535,TB Chest X-ray Database
+00005191_NORMAL2-IM-0389-0001.png,NonTuberculosis,NonTuberculosis,0.9723122,Darwin
+00006890_covid-19-pneumonia-35-2.png,NonTuberculosis,Normal,0.8444752,Darwin
+Normal-3049.png,Normal,Normal,0.99160904,TB Chest X-ray Database
+CHNCXR_0604_1.png,Tuberculosis,Normal,0.8949263,Shenzhen
+Normal-2089.png,Normal,Normal,0.9950245,TB Chest X-ray Database
+Normal-1924.png,Normal,Normal,0.962397,TB Chest X-ray Database
+00006865_covid-19-pneumonia-7-PA.png,NonTuberculosis,Tuberculosis,0.4657968,Darwin
+Normal-1631.png,Normal,Normal,0.680612,TB Chest X-ray Database
+CHNCXR_0155_0.png,Normal,Normal,0.87077147,Shenzhen
+Tuberculosis-252.png,Tuberculosis,Tuberculosis,0.8505826,TB Chest X-ray Database
+Normal-2206.png,Normal,Normal,0.9394087,TB Chest X-ray Database
+Normal-3390.png,Normal,Normal,0.90815413,TB Chest X-ray Database
+CHNCXR_0386_1.png,Tuberculosis,Normal,0.8486355,Shenzhen
+Normal-2521.png,Normal,Normal,0.81482464,TB Chest X-ray Database
+Normal-409.png,Normal,Normal,0.9739924,TB Chest X-ray Database
+Tuberculosis-437.png,Tuberculosis,Tuberculosis,0.9898867,TB Chest X-ray Database
+00006391_person1641_virus_2840.png,NonTuberculosis,NonTuberculosis,0.99776125,Darwin
+Tuberculosis-621.png,Tuberculosis,Normal,0.6658685,TB Chest X-ray Database
+Normal-1777.png,Normal,Normal,0.9518108,TB Chest X-ray Database
+Normal-139.png,Normal,Normal,0.99341583,TB Chest X-ray Database
+00006524_2c35005f.png,NonTuberculosis,Normal,0.7269484,Darwin
+Normal-3196.png,Normal,Normal,0.96023375,TB Chest X-ray Database
+Normal-1963.png,Normal,Normal,0.97644025,TB Chest X-ray Database
+Normal-2855.png,Normal,Normal,0.9507381,TB Chest X-ray Database
+Normal-1876.png,Normal,Normal,0.8733715,TB Chest X-ray Database
+Normal-185.png,Normal,Normal,0.7994692,TB Chest X-ray Database
+Normal-2270.png,Normal,Normal,0.60161114,TB Chest X-ray Database
+Normal-452.png,Normal,Normal,0.9175077,TB Chest X-ray Database
+MCUCXR_0390_1.png,Tuberculosis,Tuberculosis,0.7932164,Montgomery
+Normal-95.png,Normal,Normal,0.98437136,TB Chest X-ray Database
+Normal-1653.png,Normal,Normal,0.84899116,TB Chest X-ray Database
+Normal-3014.png,Normal,Normal,0.8644418,TB Chest X-ray Database
+00004417_person1140_bacteria_3083.png,NonTuberculosis,NonTuberculosis,0.9184502,Darwin
+Normal-2645.png,Normal,Normal,0.9947594,TB Chest X-ray Database
+Normal-2960.png,Normal,Normal,0.9981729,TB Chest X-ray Database
+Normal-309.png,Normal,Normal,0.97593725,TB Chest X-ray Database
+Normal-348.png,Normal,Normal,0.6762855,TB Chest X-ray Database
+Normal-3457.png,Normal,Normal,0.97108364,TB Chest X-ray Database
+Normal-3257.png,Normal,Normal,0.9906957,TB Chest X-ray Database
+Normal-1827.png,Normal,Normal,0.8618876,TB Chest X-ray Database
+CHNCXR_0172_0.png,Normal,Normal,0.75576454,Shenzhen
+MCUCXR_0020_0.png,Normal,Normal,0.9437742,Montgomery
+00005660_IM-0303-0001.png,NonTuberculosis,NonTuberculosis,0.992125,Darwin
+00006381_person1628_virus_2821.png,NonTuberculosis,NonTuberculosis,0.9499691,Darwin
+Normal-810.png,Normal,Normal,0.99490064,TB Chest X-ray Database
+Tuberculosis-353.png,Tuberculosis,Tuberculosis,0.5428412,TB Chest X-ray Database
+Normal-848.png,Normal,Normal,0.9938506,TB Chest X-ray Database
+00006855_covid-19-caso-95-1-15.png,NonTuberculosis,Normal,0.9662999,Darwin
+Tuberculosis-206.png,Tuberculosis,Tuberculosis,0.99821067,TB Chest X-ray Database
+00003231_person299_bacteria_1416.png,NonTuberculosis,NonTuberculosis,0.9215737,Darwin
+Normal-2044.png,Normal,Normal,0.96424097,TB Chest X-ray Database
+Normal-3411.png,Normal,Normal,0.9970534,TB Chest X-ray Database
+Normal-946.png,Normal,Normal,0.99675614,TB Chest X-ray Database
+Normal-1552.png,Normal,Normal,0.8735327,TB Chest X-ray Database
+Normal-2830.png,Normal,Normal,0.9391816,TB Chest X-ray Database
+00006396_person1647_virus_2848.png,NonTuberculosis,NonTuberculosis,0.8852888,Darwin
+Normal-2917.png,Normal,Normal,0.96802974,TB Chest X-ray Database
+Tuberculosis-364.png,Tuberculosis,Tuberculosis,0.94050443,TB Chest X-ray Database
+Normal-1498.png,Normal,Normal,0.9883249,TB Chest X-ray Database
+CHNCXR_0144_0.png,Normal,Normal,0.79939044,Shenzhen
+Normal-3217.png,Normal,Normal,0.9227596,TB Chest X-ray Database
+Normal-927.png,Normal,Normal,0.9045072,TB Chest X-ray Database
+Normal-995.png,Normal,Normal,0.9446842,TB Chest X-ray Database
+Normal-3016.png,Normal,Normal,0.99082375,TB Chest X-ray Database
+Normal-385.png,Normal,Normal,0.9407394,TB Chest X-ray Database
+Normal-1114.png,Normal,Normal,0.97502655,TB Chest X-ray Database
+MCUCXR_0100_0.png,Normal,Normal,0.9317868,Montgomery
+00004394_person1108_bacteria_3049.png,NonTuberculosis,NonTuberculosis,0.99660563,Darwin
+Tuberculosis-502.png,Tuberculosis,Normal,0.51124495,TB Chest X-ray Database
+CHNCXR_0602_1.png,Tuberculosis,Tuberculosis,0.8150722,Shenzhen
+MCUCXR_0369_1.png,Tuberculosis,Tuberculosis,0.64860517,Montgomery
+00006220_person139_bacteria_665.png,NonTuberculosis,NonTuberculosis,0.98909235,Darwin
+Normal-1937.png,Normal,Normal,0.8479732,TB Chest X-ray Database
+Normal-174.png,Normal,Normal,0.9753248,TB Chest X-ray Database
+Normal-3439.png,Normal,Normal,0.9437473,TB Chest X-ray Database
+Normal-3278.png,Normal,Normal,0.72978497,TB Chest X-ray Database
+CHNCXR_0448_1.png,Tuberculosis,Tuberculosis,0.9585142,Shenzhen
+Normal-1309.png,Normal,Normal,0.92514753,TB Chest X-ray Database
+Normal-18.png,Normal,Normal,0.99720156,TB Chest X-ray Database
+Normal-600.png,Normal,Normal,0.9729987,TB Chest X-ray Database
+00006376_person1622_virus_2810.png,NonTuberculosis,NonTuberculosis,0.99880624,Darwin
+Normal-2018.png,Normal,Normal,0.948328,TB Chest X-ray Database
+Normal-3364.png,Normal,Normal,0.4976808,TB Chest X-ray Database
+CHNCXR_0609_1.png,Tuberculosis,Tuberculosis,0.7136976,Shenzhen
+Normal-3272.png,Normal,Normal,0.89902854,TB Chest X-ray Database
+CHNCXR_0012_0.png,Normal,Normal,0.7180607,Shenzhen
+Tuberculosis-188.png,Tuberculosis,Tuberculosis,0.9206476,TB Chest X-ray Database
+Tuberculosis-93.png,Tuberculosis,Normal,0.6046634,TB Chest X-ray Database
+00000476_person806_virus_1440.png,NonTuberculosis,NonTuberculosis,0.9390066,Darwin
+Tuberculosis-126.png,Tuberculosis,Tuberculosis,0.98771894,TB Chest X-ray Database
+00002133_person840_bacteria_2758.png,NonTuberculosis,NonTuberculosis,0.99505544,Darwin
+Normal-318.png,Normal,Normal,0.94862056,TB Chest X-ray Database
+Normal-3302.png,Normal,Normal,0.5252727,TB Chest X-ray Database
+CHNCXR_0234_0.png,Normal,Normal,0.9521383,Shenzhen
+CHNCXR_0459_1.png,Tuberculosis,Tuberculosis,0.4865064,Shenzhen
+Normal-2820.png,Normal,Normal,0.99846894,TB Chest X-ray Database
+Normal-728.png,Normal,Normal,0.98659235,TB Chest X-ray Database
+Normal-3116.png,Normal,Normal,0.93355125,TB Chest X-ray Database
+Normal-2534.png,Normal,Normal,0.9782728,TB Chest X-ray Database
+CHNCXR_0440_1.png,Tuberculosis,Normal,0.7523657,Shenzhen
+00001179_person1496_virus_2606.png,NonTuberculosis,NonTuberculosis,0.9820294,Darwin
+Normal-3219.png,Normal,Normal,0.97825205,TB Chest X-ray Database
+Normal-851.png,Normal,Normal,0.9802706,TB Chest X-ray Database
+Normal-3436.png,Normal,Normal,0.9961765,TB Chest X-ray Database
+Normal-1422.png,Normal,Normal,0.97252774,TB Chest X-ray Database
+00001165_person1484_virus_2577.png,NonTuberculosis,NonTuberculosis,0.96834284,Darwin
+Normal-27.png,Normal,Normal,0.99148166,TB Chest X-ray Database
+Normal-3484.png,Normal,Normal,0.8654282,TB Chest X-ray Database
+00004426_person1154_bacteria_3099.png,NonTuberculosis,NonTuberculosis,0.9983798,Darwin
+CHNCXR_0229_0.png,Normal,Normal,0.97649926,Shenzhen
+Tuberculosis-456.png,Tuberculosis,Tuberculosis,0.9967083,TB Chest X-ray Database
+00006168_person122_bacteria_584.png,NonTuberculosis,NonTuberculosis,0.9822202,Darwin
+Normal-1614.png,Normal,Normal,0.87661356,TB Chest X-ray Database
+Normal-208.png,Normal,Normal,0.96242654,TB Chest X-ray Database
+CHNCXR_0385_1.png,Tuberculosis,Tuberculosis,0.7587264,Shenzhen
+CHNCXR_0245_0.png,Normal,Normal,0.68120635,Shenzhen
+Normal-1542.png,Normal,Normal,0.86985666,TB Chest X-ray Database
+Normal-509.png,Normal,Normal,0.999198,TB Chest X-ray Database
+Normal-544.png,Normal,Normal,0.9967153,TB Chest X-ray Database
+Normal-718.png,Normal,Normal,0.70371056,TB Chest X-ray Database
+Tuberculosis-300.png,Tuberculosis,Tuberculosis,0.9941049,TB Chest X-ray Database
+Tuberculosis-637.png,Tuberculosis,Tuberculosis,0.7057119,TB Chest X-ray Database
+MCUCXR_0053_0.png,Normal,Normal,0.75797474,Montgomery
+Tuberculosis-495.png,Tuberculosis,Tuberculosis,0.9994943,TB Chest X-ray Database
+00000414_person88_virus_161.png,NonTuberculosis,NonTuberculosis,0.97852725,Darwin
+Tuberculosis-225.png,Tuberculosis,Tuberculosis,0.9972318,TB Chest X-ray Database
+00006906_covid-19-pneumonia-58-day-9.png,NonTuberculosis,NonTuberculosis,0.6234151,Darwin
+Normal-1463.png,Normal,Normal,0.98597413,TB Chest X-ray Database
+Normal-431.png,Normal,Normal,0.8036383,TB Chest X-ray Database
+Tuberculosis-587.png,Tuberculosis,Tuberculosis,0.9786491,TB Chest X-ray Database
+Normal-2344.png,Normal,Normal,0.9379835,TB Chest X-ray Database
+Normal-1329.png,Normal,Normal,0.99195343,TB Chest X-ray Database
+00001167_person1488_virus_2585.png,NonTuberculosis,NonTuberculosis,0.9904805,Darwin
+Normal-2178.png,Normal,Normal,0.99392974,TB Chest X-ray Database
+Normal-939.png,Normal,Normal,0.9895976,TB Chest X-ray Database
+Normal-2310.png,Normal,Normal,0.9967169,TB Chest X-ray Database
+Normal-1524.png,Normal,Normal,0.82211876,TB Chest X-ray Database
+00006038_person1952_bacteria_4883.png,NonTuberculosis,NonTuberculosis,0.8772244,Darwin
+Tuberculosis-552.png,Tuberculosis,Tuberculosis,0.81484574,TB Chest X-ray Database
+Tuberculosis-115.png,Tuberculosis,Tuberculosis,0.89424497,TB Chest X-ray Database
+Normal-3044.png,Normal,Normal,0.9834099,TB Chest X-ray Database
+Normal-379.png,Normal,Normal,0.99719715,TB Chest X-ray Database
+Normal-1862.png,Normal,Normal,0.9738428,TB Chest X-ray Database
+Normal-437.png,Normal,Normal,0.96050656,TB Chest X-ray Database
+Normal-3082.png,Normal,Normal,0.8989791,TB Chest X-ray Database
+Normal-175.png,Normal,Normal,0.48430824,TB Chest X-ray Database
+00006931_covid-19-rapidly-progressive-acute-respiratory-distress-syndrome-ards-day-2.png,NonTuberculosis,NonTuberculosis,0.8994775,Darwin
+Normal-427.png,Normal,Normal,0.804521,TB Chest X-ray Database
+Tuberculosis-259.png,Tuberculosis,Tuberculosis,0.6145243,TB Chest X-ray Database
+00000405_person80_virus_150.png,NonTuberculosis,NonTuberculosis,0.9805987,Darwin
+Normal-2678.png,Normal,Normal,0.95386225,TB Chest X-ray Database
+00006228_person141_bacteria_681.png,NonTuberculosis,NonTuberculosis,0.9880739,Darwin
+CHNCXR_0044_0.png,Normal,Normal,0.57238007,Shenzhen
+00006011_NORMAL2-IM-0353-0001.png,NonTuberculosis,NonTuberculosis,0.9246994,Darwin
+00006231_person142_bacteria_684.png,NonTuberculosis,NonTuberculosis,0.9963117,Darwin
+CHNCXR_0046_0.png,Normal,Normal,0.788982,Shenzhen
+Tuberculosis-313.png,Tuberculosis,Tuberculosis,0.9648706,TB Chest X-ray Database
+Normal-2505.png,Normal,Normal,0.56755745,TB Chest X-ray Database
+00006499_1.CXRCTThoraximagesofCOVID-19fromSingapore.pdf-002-fig3b.png,NonTuberculosis,Normal,0.5749364,Darwin
+Normal-280.png,Normal,Normal,0.97062624,TB Chest X-ray Database
+Normal-1952.png,Normal,Normal,0.97825086,TB Chest X-ray Database
+Normal-2963.png,Normal,Normal,0.8045761,TB Chest X-ray Database
+Normal-2870.png,Normal,Normal,0.99767643,TB Chest X-ray Database
+Normal-1185.png,Normal,Normal,0.99366343,TB Chest X-ray Database
+Normal-397.png,Normal,Normal,0.78427625,TB Chest X-ray Database
+Normal-2357.png,Normal,Normal,0.9463454,TB Chest X-ray Database
+Normal-2775.png,Normal,Normal,0.7589528,TB Chest X-ray Database
+CHNCXR_0082_0.png,Normal,Normal,0.5132103,Shenzhen
+Normal-1792.png,Normal,Normal,0.8492288,TB Chest X-ray Database
+Normal-1215.png,Normal,Normal,0.993807,TB Chest X-ray Database
+Normal-785.png,Normal,Normal,0.7855561,TB Chest X-ray Database
+Normal-446.png,Normal,Normal,0.99736804,TB Chest X-ray Database
+Tuberculosis-446.png,Tuberculosis,Tuberculosis,0.9992274,TB Chest X-ray Database
+CHNCXR_0378_1.png,Tuberculosis,Tuberculosis,0.84367716,Shenzhen
+CHNCXR_0102_0.png,Normal,Normal,0.79034626,Shenzhen
+00005775_IM-0177-0001.png,NonTuberculosis,NonTuberculosis,0.9926198,Darwin
+Normal-565.png,Normal,Normal,0.9957995,TB Chest X-ray Database
+CHNCXR_0403_1.png,Tuberculosis,Tuberculosis,0.86791945,Shenzhen
+Tuberculosis-196.png,Tuberculosis,Tuberculosis,0.88334304,TB Chest X-ray Database
+00006134_person111_bacteria_534.png,NonTuberculosis,NonTuberculosis,0.98035836,Darwin
+Tuberculosis-559.png,Tuberculosis,Tuberculosis,0.7046806,TB Chest X-ray Database
+Normal-1012.png,Normal,Normal,0.98302543,TB Chest X-ray Database
+Normal-2659.png,Normal,Normal,0.990256,TB Chest X-ray Database
+Normal-1350.png,Normal,Normal,0.9214279,TB Chest X-ray Database
+Normal-3405.png,Normal,Normal,0.94191414,TB Chest X-ray Database
+MCUCXR_0045_0.png,Normal,Normal,0.92978424,Montgomery
+00006898_covid-19-pneumonia-43-day2.png,NonTuberculosis,NonTuberculosis,0.856296,Darwin
+00000808_person425_virus_871.png,NonTuberculosis,NonTuberculosis,0.8177932,Darwin
+Normal-734.png,Normal,Normal,0.99512404,TB Chest X-ray Database
+Normal-3120.png,Normal,Normal,0.8574445,TB Chest X-ray Database
+Tuberculosis-382.png,Tuberculosis,Tuberculosis,0.98812044,TB Chest X-ray Database
+Normal-603.png,Normal,Normal,0.87458044,TB Chest X-ray Database
+Normal-1644.png,Normal,Normal,0.99324,TB Chest X-ray Database
+00006868_covid-19-pneumonia-14-L.png,NonTuberculosis,NonTuberculosis,0.5382031,Darwin
+Normal-3416.png,Normal,Normal,0.98611623,TB Chest X-ray Database
+Normal-41.png,Normal,Normal,0.84342027,TB Chest X-ray Database
+Normal-2633.png,Normal,Normal,0.9717553,TB Chest X-ray Database
+Normal-2520.png,Normal,Normal,0.85930365,TB Chest X-ray Database
+Normal-2938.png,Normal,Normal,0.9815927,TB Chest X-ray Database
+Normal-1101.png,Normal,Normal,0.99845994,TB Chest X-ray Database
+CHNCXR_0383_1.png,Tuberculosis,Tuberculosis,0.5372045,Shenzhen
+Normal-3115.png,Normal,Normal,0.9391633,TB Chest X-ray Database
+Normal-556.png,Normal,Normal,0.9966786,TB Chest X-ray Database
+Normal-1682.png,Normal,Normal,0.7052389,TB Chest X-ray Database
+Normal-844.png,Normal,Normal,0.97741836,TB Chest X-ray Database
+Normal-1415.png,Normal,Normal,0.8672902,TB Chest X-ray Database
+CHNCXR_0651_1.png,Tuberculosis,Normal,0.5143142,Shenzhen
+Normal-1758.png,Normal,Normal,0.9860482,TB Chest X-ray Database
+Normal-419.png,Normal,Normal,0.98331416,TB Chest X-ray Database
+Normal-2970.png,Normal,Normal,0.96104676,TB Chest X-ray Database
+Normal-2528.png,Normal,Normal,0.99596256,TB Chest X-ray Database
+Tuberculosis-5.png,Tuberculosis,Tuberculosis,0.9626733,TB Chest X-ray Database
+Normal-965.png,Normal,Tuberculosis,0.7179156,TB Chest X-ray Database
+Tuberculosis-676.png,Tuberculosis,Tuberculosis,0.96447533,TB Chest X-ray Database
+Normal-2459.png,Normal,Normal,0.91516316,TB Chest X-ray Database
+Normal-3198.png,Normal,Normal,0.834188,TB Chest X-ray Database
+Normal-1408.png,Normal,Normal,0.9662022,TB Chest X-ray Database
