@@ -1,0 +1,122 @@
+{
+  "images_read": {
+    "RSNA": 26684,
+    "TBX11K": 11703,
+    "Kermany": 5856,
+    "TBDB": 4200,
+    "Shenzhen": 662,
+    "TBX_extra": 576,
+    "Montgomery": 138
+  },
+  "unreadable": {},
+  "total_read": 49819,
+  "unique_groups": 44715,
+  "images_in_groups_of_two_or_more": {
+    "RSNA": 4032,
+    "TBDB": 3556,
+    "TBX11K": 1181,
+    "Shenzhen": 662,
+    "TBX_extra": 411,
+    "Montgomery": 138,
+    "Kermany": 71
+  },
+  "images_with_direct_copy": {
+    "Kermany images with a copy in Kermany": 71,
+    "Montgomery images with a copy in Montgomery": 2,
+    "Montgomery images with a copy in TBX11K": 66,
+    "Montgomery images with a copy in TBX_extra": 74,
+    "RSNA images with a copy in RSNA": 532,
+    "RSNA images with a copy in TBDB": 3548,
+    "RSNA images with a copy in TBX11K": 87,
+    "Shenzhen images with a copy in Shenzhen": 2,
+    "Shenzhen images with a copy in TBX11K": 336,
+    "Shenzhen images with a copy in TBX_extra": 328,
+    "TBDB images with a copy in RSNA": 3500,
+    "TBDB images with a copy in TBDB": 83,
+    "TBDB images with a copy in TBX11K": 16,
+    "TBX11K images with a copy in Montgomery": 65,
+    "TBX11K images with a copy in RSNA": 84,
+    "TBX11K images with a copy in Shenzhen": 335,
+    "TBX11K images with a copy in TBDB": 15,
+    "TBX11K images with a copy in TBX11K": 696,
+    "TBX11K images with a copy in TBX_extra": 5,
+    "TBX_extra images with a copy in Montgomery": 73,
+    "TBX_extra images with a copy in Shenzhen": 327,
+    "TBX_extra images with a copy in TBX11K": 5,
+    "TBX_extra images with a copy in TBX_extra": 8
+  },
+  "tbdb_origin": {
+    "Normal 1-406": {
+      "images": 406,
+      "copy_in_RSNA": 406,
+      "copy_in_NLM": 0
+    },
+    "Normal 407-3500": {
+      "images": 3094,
+      "copy_in_RSNA": 3094,
+      "copy_in_NLM": 0
+    },
+    "Tuberculosis": {
+      "images": 700,
+      "copy_in_RSNA": 0,
+      "copy_in_NLM": 0
+    }
+  },
+  "nlm_tbdb_variants": {
+    "unchanged": {
+      "pairs": 4000,
+      "highest": 0.7084,
+      "copies": 0
+    },
+    "mirrored": {
+      "pairs": 4000,
+      "highest": 0.6247,
+      "copies": 0
+    },
+    "inverted": {
+      "pairs": 4000,
+      "highest": 0.5624,
+      "copies": 0
+    },
+    "mirrored and inverted": {
+      "pairs": 4000,
+      "highest": 0.5306,
+      "copies": 0
+    }
+  },
+  "largest_group": 8,
+  "groups_of_three_or_more": 111,
+  "groups_to_review": 47,
+  "pairs_to_review": 82141,
+  "detection_rate_all_sources": {
+    "resize to 128": 1.0,
+    "JPEG quality 20": 1.0,
+    "gamma 2": 0.996,
+    "CLAHE": 1.0,
+    "crop 3% and CLAHE": 0.996,
+    "crop 2% per side": 1.0,
+    "crop 4% per side": 0.996,
+    "crop 6% per side": 0.996,
+    "crop 8% per side": 0.996,
+    "crop 10% per side": 0.75,
+    "bottom 15% removed": 1.0,
+    "left 8% removed": 1.0,
+    "right 8% removed": 1.0,
+    "left and bottom 8% removed": 1.0,
+    "right and bottom 8% removed": 1.0,
+    "left and top 6% removed": 1.0,
+    "right and top 5%, left 3% removed": 0.986,
+    "black border 5%": 1.0,
+    "all": 0.984
+  },
+  "settings": {
+    "TOP_K": 5,
+    "CAND_MIN": 0.35,
+    "CAND_SURE": 0.8,
+    "MAX_CANDIDATES": 15,
+    "FOCUS_TOP": 5,
+    "DUP_MIN": 0.8,
+    "REVIEW_MIN": 0.6,
+    "SEED": 42
+  }
+}
