@@ -1,0 +1,581 @@
+configuration,set,group_kind,group,metric,images,value,low,high
+original_labels,Montgomery,age,under 18,sensitivity TB,4,0.75,0.0,1.0
+original_labels,Montgomery,age,under 18,specificity TB,13,0.6923076923076923,0.4166666666666667,0.9230769230769231
+original_labels,Montgomery,age,18-34,sensitivity TB,15,0.4666666666666667,0.2,0.7272727272727273
+original_labels,Montgomery,age,18-34,specificity TB,29,0.8275862068965517,0.6773956356736243,0.9545454545454546
+original_labels,Montgomery,age,35-49,sensitivity TB,17,0.47058823529411764,0.23076923076923078,0.7142857142857143
+original_labels,Montgomery,age,35-49,specificity TB,22,1.0,0.8513451233948545,1.0
+original_labels,Montgomery,age,50-64,sensitivity TB,10,0.3,0.0,0.6
+original_labels,Montgomery,age,50-64,specificity TB,14,0.9285714285714286,0.7646358543417366,1.0
+original_labels,Montgomery,age,65 and over,sensitivity TB,12,0.5833333333333334,0.2857142857142857,0.8753472222222203
+original_labels,Montgomery,age,65 and over,specificity TB,2,1.0,0.3423802239546494,1.0
+original_labels,Montgomery,age,18 and over,sensitivity TB,54,0.46296296296296297,0.32727272727272727,0.6
+original_labels,Montgomery,age,18 and over,specificity TB,67,0.9104477611940298,0.8382352941176471,0.9701492537313433
+original_labels,Shenzhen,age,under 18,sensitivity TB,7,0.5714285714285714,0.14151785714285722,1.0
+original_labels,Shenzhen,age,under 18,specificity TB,24,0.75,0.5767857142857142,0.9091897233201576
+original_labels,Shenzhen,age,18-34,sensitivity TB,166,0.5421686746987951,0.4629495825305074,0.6172890103217972
+original_labels,Shenzhen,age,18-34,specificity TB,169,0.9230769230769231,0.8786087248107814,0.9595424215385808
+original_labels,Shenzhen,age,35-49,sensitivity TB,99,0.36363636363636365,0.2727272727272727,0.4574468085106383
+original_labels,Shenzhen,age,35-49,specificity TB,91,0.945054945054945,0.8924731182795699,0.9878048780487805
+original_labels,Shenzhen,age,50-64,sensitivity TB,42,0.4523809523809524,0.3,0.6046511627906976
+original_labels,Shenzhen,age,50-64,specificity TB,34,0.9411764705882353,0.8484848484848485,1.0
+original_labels,Shenzhen,age,65 and over,sensitivity TB,22,0.45454545454545453,0.25,0.6541666666666649
+original_labels,Shenzhen,age,65 and over,specificity TB,7,0.5714285714285714,0.2,1.0
+original_labels,Shenzhen,age,18 and over,sensitivity TB,329,0.47112462006079026,0.4174114298347427,0.5226620538296953
+original_labels,Shenzhen,age,18 and over,specificity TB,301,0.9235880398671097,0.8917943809318378,0.9509843839816056
+original_labels,TBDB,age,under 18,specificity TB,170,0.9882352941176471,0.9696969696969697,1.0
+original_labels,TBDB,age,18-34,specificity TB,773,0.9922380336351876,0.98531211750306,0.9975031210986267
+original_labels,TBDB,age,35-49,specificity TB,1043,0.99712368168744,0.9933447328933759,1.0
+original_labels,TBDB,age,50-64,specificity TB,1130,0.9946902654867257,0.9900896988800214,0.9982863138004526
+original_labels,TBDB,age,65 and over,specificity TB,383,0.9895561357702349,0.9784162939918336,0.9975370971060625
+original_labels,TBDB,age,18 and over,specificity TB,3329,0.9942925803544608,0.9915965755861036,0.996675028408677
+original_labels,RSNA,age,18-34,specificity TB,449,0.9688195991091314,0.9519645658669171,0.9840555756885484
+original_labels,RSNA,age,35-49,specificity TB,605,0.9735537190082645,0.9604810996563574,0.985342615396838
+original_labels,RSNA,age,50-64,specificity TB,657,0.9573820395738204,0.9415384615384615,0.9718557110765509
+original_labels,RSNA,age,65 and over,specificity TB,223,0.9506726457399103,0.9212934455391352,0.9769611677165687
+original_labels,RSNA,age,18 and over,specificity TB,1934,0.9643226473629782,0.9560496380558429,0.9720785935884177
+original_labels,Montgomery + Shenzhen,age,under 18,sensitivity TB,11,0.6363636363636364,0.2857142857142857,0.9166666666666666
+original_labels,Montgomery + Shenzhen,age,under 18,specificity TB,37,0.7297297297297297,0.5833333333333334,0.857225913621262
+original_labels,Montgomery + Shenzhen,age,18-34,sensitivity TB,181,0.5359116022099447,0.4585577808471455,0.6073399670243845
+original_labels,Montgomery + Shenzhen,age,18-34,specificity TB,198,0.9090909090909091,0.865979381443299,0.9468648763853367
+original_labels,Montgomery + Shenzhen,age,35-49,sensitivity TB,116,0.3793103448275862,0.29310344827586204,0.4666803278688524
+original_labels,Montgomery + Shenzhen,age,35-49,specificity TB,113,0.9557522123893806,0.9137931034482759,0.9906542056074766
+original_labels,Montgomery + Shenzhen,age,50-64,sensitivity TB,52,0.4230769230769231,0.2857142857142857,0.5581395348837209
+original_labels,Montgomery + Shenzhen,age,50-64,specificity TB,48,0.9375,0.857077922077922,1.0
+original_labels,Montgomery + Shenzhen,age,65 and over,sensitivity TB,34,0.5,0.3402482269503546,0.6666666666666666
+original_labels,Montgomery + Shenzhen,age,65 and over,specificity TB,9,0.6666666666666666,0.3333333333333333,1.0
+original_labels,Montgomery + Shenzhen,age,18 and over,sensitivity TB,383,0.4699738903394256,0.4187727090569062,0.518324607329843
+original_labels,Montgomery + Shenzhen,age,18 and over,specificity TB,368,0.9211956521739131,0.8918918918918919,0.9463831514556508
+original_labels,Montgomery + Shenzhen,finding,cavity,sensitivity TB,19,0.631578947368421,0.41169786096256683,0.8334999999999991
+original_labels,Montgomery + Shenzhen,finding,consolidation or infiltrate,sensitivity TB,23,0.5217391304347826,0.3076086956521739,0.75
+original_labels,Montgomery + Shenzhen,finding,nodule,sensitivity TB,7,0.7142857142857143,0.3333333333333333,1.0
+original_labels,Montgomery + Shenzhen,finding,miliary,sensitivity TB,2,1.0,0.3423802239546494,1.0
+original_labels,Montgomery + Shenzhen,finding,lymphadenopathy,sensitivity TB,1,0.0,0.0,0.7934506882081973
+original_labels,Montgomery + Shenzhen,finding,fibrosis or scar,sensitivity TB,25,0.4,0.21052631578947367,0.6
+original_labels,Montgomery + Shenzhen,finding,pleural effusion or thickening,sensitivity TB,35,0.5428571428571428,0.375,0.7222222222222222
+original_labels,Montgomery + Shenzhen,finding,calcification,sensitivity TB,10,0.3,0.0,0.625
+original_labels,TBX11K,TB type,latent,sensitivity TB,139,0.21151079136690648,0.1486111111111111,0.2773285058704332
+original_labels,TBX11K,TB type,active,sensitivity TB,630,0.2984126984126984,0.2654886910841967,0.33125
+original_labels,TBX11K,TB type,active+latent,sensitivity TB,30,0.4066666666666667,0.25333333333333335,0.5727424242424242
+corrected_labels,Montgomery,age,under 18,sensitivity TB,4,0.75,0.0,1.0
+corrected_labels,Montgomery,age,under 18,specificity TB,13,0.6923076923076923,0.4166666666666667,0.9230769230769231
+corrected_labels,Montgomery,age,18-34,sensitivity TB,15,0.3333333333333333,0.09090909090909091,0.5833333333333334
+corrected_labels,Montgomery,age,18-34,specificity TB,29,0.8620689655172413,0.71875,0.967741935483871
+corrected_labels,Montgomery,age,35-49,sensitivity TB,17,0.4117647058823529,0.1875,0.6666666666666666
+corrected_labels,Montgomery,age,35-49,specificity TB,22,1.0,0.8513451233948545,1.0
+corrected_labels,Montgomery,age,50-64,sensitivity TB,10,0.3,0.0,0.6
+corrected_labels,Montgomery,age,50-64,specificity TB,14,1.0,0.7846891945970195,0.9999999999999999
+corrected_labels,Montgomery,age,65 and over,sensitivity TB,12,0.5,0.21428571428571427,0.8181818181818182
+corrected_labels,Montgomery,age,65 and over,specificity TB,2,1.0,0.3423802239546494,1.0
+corrected_labels,Montgomery,age,18 and over,sensitivity TB,54,0.3888888888888889,0.2641509433962264,0.5283018867924528
+corrected_labels,Montgomery,age,18 and over,specificity TB,67,0.9402985074626866,0.8805970149253731,0.9857142857142858
+corrected_labels,Shenzhen,age,under 18,sensitivity TB,7,0.2857142857142857,0.0,0.6666666666666666
+corrected_labels,Shenzhen,age,under 18,specificity TB,24,0.875,0.72,1.0
+corrected_labels,Shenzhen,age,18-34,sensitivity TB,166,0.42771084337349397,0.3493797558655675,0.49736486486486453
+corrected_labels,Shenzhen,age,18-34,specificity TB,169,0.9408284023668639,0.9017216156426175,0.9715909090909091
+corrected_labels,Shenzhen,age,35-49,sensitivity TB,99,0.3333333333333333,0.2420422149122807,0.42857142857142855
+corrected_labels,Shenzhen,age,35-49,specificity TB,91,0.9120879120879121,0.8484848484848485,0.9662921348314607
+corrected_labels,Shenzhen,age,50-64,sensitivity TB,42,0.42857142857142855,0.275,0.5789898132427842
+corrected_labels,Shenzhen,age,50-64,specificity TB,34,0.9411764705882353,0.8484848484848485,1.0
+corrected_labels,Shenzhen,age,65 and over,sensitivity TB,22,0.45454545454545453,0.25,0.6541666666666649
+corrected_labels,Shenzhen,age,65 and over,specificity TB,7,0.5714285714285714,0.2,1.0
+corrected_labels,Shenzhen,age,18 and over,sensitivity TB,329,0.4012158054711246,0.34650158384297064,0.45231498470948006
+corrected_labels,Shenzhen,age,18 and over,specificity TB,301,0.9235880398671097,0.8918032786885246,0.9506578947368421
+corrected_labels,TBDB,age,under 18,specificity TB,170,0.9882352941176471,0.9696969696969697,1.0
+corrected_labels,TBDB,age,18-34,specificity TB,773,0.9948253557567918,0.9894361539608019,0.9987624144831047
+corrected_labels,TBDB,age,35-49,specificity TB,1043,0.9980824544582934,0.9950591663636755,1.0
+corrected_labels,TBDB,age,50-64,specificity TB,1130,0.9946902654867257,0.9900985635082895,0.9982907075873828
+corrected_labels,TBDB,age,65 and over,specificity TB,383,0.9895561357702349,0.9784162939918336,0.9975370971060625
+corrected_labels,TBDB,age,18 and over,specificity TB,3329,0.9951937518774406,0.9927381654141951,0.9973358000429481
+corrected_labels,RSNA,age,18-34,specificity TB,449,0.9688195991091314,0.9520525512950888,0.9836417477790411
+corrected_labels,RSNA,age,35-49,specificity TB,605,0.9768595041322314,0.9639778695336952,0.9882159833630422
+corrected_labels,RSNA,age,50-64,specificity TB,657,0.9604261796042618,0.9445300462249615,0.9745518492163655
+corrected_labels,RSNA,age,65 and over,specificity TB,223,0.9506726457399103,0.9208301211453744,0.9770668384231913
+corrected_labels,RSNA,age,18 and over,specificity TB,1934,0.9663908996897621,0.9581178903826267,0.973642709410548
+corrected_labels,Montgomery + Shenzhen,age,under 18,sensitivity TB,11,0.45454545454545453,0.09977272727272729,0.7777777777777778
+corrected_labels,Montgomery + Shenzhen,age,under 18,specificity TB,37,0.8108108108108109,0.6666666666666666,0.926829268292683
+corrected_labels,Montgomery + Shenzhen,age,18-34,sensitivity TB,181,0.4198895027624309,0.34444444444444444,0.4880952380952381
+corrected_labels,Montgomery + Shenzhen,age,18-34,specificity TB,198,0.9292929292929293,0.8917494032806866,0.9605959625229402
+corrected_labels,Montgomery + Shenzhen,age,35-49,sensitivity TB,116,0.3448275862068966,0.2608518911276069,0.43443513898788305
+corrected_labels,Montgomery + Shenzhen,age,35-49,specificity TB,113,0.9292035398230089,0.8777672955974842,0.9727272727272728
+corrected_labels,Montgomery + Shenzhen,age,50-64,sensitivity TB,52,0.40384615384615385,0.26919642857142856,0.5384920634920632
+corrected_labels,Montgomery + Shenzhen,age,50-64,specificity TB,48,0.9583333333333334,0.8947088465845465,1.0
+corrected_labels,Montgomery + Shenzhen,age,65 and over,sensitivity TB,34,0.47058823529411764,0.3029545454545455,0.6285714285714286
+corrected_labels,Montgomery + Shenzhen,age,65 and over,specificity TB,9,0.6666666666666666,0.3333333333333333,1.0
+corrected_labels,Montgomery + Shenzhen,age,18 and over,sensitivity TB,383,0.39947780678851175,0.34882340308032156,0.44642973703841854
+corrected_labels,Montgomery + Shenzhen,age,18 and over,specificity TB,368,0.9266304347826086,0.8991764015305235,0.9505494505494505
+corrected_labels,Montgomery + Shenzhen,finding,cavity,sensitivity TB,19,0.5789473684210527,0.35286764705882356,0.8001923076923066
+corrected_labels,Montgomery + Shenzhen,finding,consolidation or infiltrate,sensitivity TB,23,0.43478260869565216,0.22714646464646465,0.6521739130434783
+corrected_labels,Montgomery + Shenzhen,finding,nodule,sensitivity TB,7,0.42857142857142855,0.0,0.8333333333333334
+corrected_labels,Montgomery + Shenzhen,finding,miliary,sensitivity TB,2,0.5,0.0,1.0
+corrected_labels,Montgomery + Shenzhen,finding,lymphadenopathy,sensitivity TB,1,0.0,0.0,0.7934506882081973
+corrected_labels,Montgomery + Shenzhen,finding,fibrosis or scar,sensitivity TB,25,0.28,0.11538461538461539,0.4616071428571425
+corrected_labels,Montgomery + Shenzhen,finding,pleural effusion or thickening,sensitivity TB,35,0.45714285714285713,0.28888888888888886,0.6304633867276886
+corrected_labels,Montgomery + Shenzhen,finding,calcification,sensitivity TB,10,0.2,0.0,0.5
+corrected_labels,TBX11K,TB type,latent,sensitivity TB,139,0.2,0.14,0.2642982897384305
+corrected_labels,TBX11K,TB type,active,sensitivity TB,630,0.2638095238095238,0.233329307568438,0.29480676011391405
+corrected_labels,TBX11K,TB type,active+latent,sensitivity TB,30,0.4,0.24799047619047618,0.560032258064516
+adult_added,Montgomery,age,under 18,sensitivity TB,4,0.75,0.0,1.0
+adult_added,Montgomery,age,under 18,specificity TB,13,0.6923076923076923,0.4166666666666667,0.9230769230769231
+adult_added,Montgomery,age,18-34,sensitivity TB,15,0.4666666666666667,0.2,0.7272727272727273
+adult_added,Montgomery,age,18-34,specificity TB,29,0.8620689655172413,0.71875,0.967741935483871
+adult_added,Montgomery,age,35-49,sensitivity TB,17,0.47058823529411764,0.23076923076923078,0.7142857142857143
+adult_added,Montgomery,age,35-49,specificity TB,22,1.0,0.8513451233948545,1.0
+adult_added,Montgomery,age,50-64,sensitivity TB,10,0.2,0.0,0.5
+adult_added,Montgomery,age,50-64,specificity TB,14,0.9285714285714286,0.75,1.0
+adult_added,Montgomery,age,65 and over,sensitivity TB,12,0.25,0.0,0.5454545454545454
+adult_added,Montgomery,age,65 and over,specificity TB,2,1.0,0.3423802239546494,1.0
+adult_added,Montgomery,age,18 and over,sensitivity TB,54,0.37037037037037035,0.24528301886792453,0.509090909090909
+adult_added,Montgomery,age,18 and over,specificity TB,67,0.9253731343283582,0.8570910973084885,0.9841269841269841
+adult_added,Shenzhen,age,under 18,sensitivity TB,7,0.42857142857142855,0.0,0.8571428571428571
+adult_added,Shenzhen,age,under 18,specificity TB,24,0.8333333333333334,0.6666666666666666,0.9615384615384616
+adult_added,Shenzhen,age,18-34,sensitivity TB,166,0.46987951807228917,0.3935483870967742,0.543046357615894
+adult_added,Shenzhen,age,18-34,specificity TB,169,0.9289940828402367,0.888268156424581,0.9651213200699019
+adult_added,Shenzhen,age,35-49,sensitivity TB,99,0.35353535353535354,0.26136363636363635,0.4479256465517241
+adult_added,Shenzhen,age,35-49,specificity TB,91,0.9340659340659341,0.8780487804878049,0.9782667134174848
+adult_added,Shenzhen,age,50-64,sensitivity TB,42,0.38095238095238093,0.23522571819425445,0.5384615384615384
+adult_added,Shenzhen,age,50-64,specificity TB,34,0.9705882352941176,0.9,1.0
+adult_added,Shenzhen,age,65 and over,sensitivity TB,22,0.5,0.2916666666666667,0.7084821428571421
+adult_added,Shenzhen,age,65 and over,specificity TB,7,0.7142857142857143,0.3333333333333333,1.0
+adult_added,Shenzhen,age,18 and over,sensitivity TB,329,0.425531914893617,0.3730796497080901,0.4801223241590214
+adult_added,Shenzhen,age,18 and over,specificity TB,301,0.9302325581395349,0.8996576792772445,0.9568106312292359
+adult_added,TBDB,age,under 18,specificity TB,170,0.9882352941176471,0.9696969696969697,1.0
+adult_added,TBDB,age,18-34,specificity TB,773,0.9961190168175937,0.9911724830269912,1.0
+adult_added,TBDB,age,35-49,specificity TB,1043,0.9980824544582934,0.9950591663636755,1.0
+adult_added,TBDB,age,50-64,specificity TB,1130,0.995575221238938,0.9913039690955916,0.9990983475618063
+adult_added,TBDB,age,65 and over,specificity TB,383,0.9921671018276762,0.9818652849740933,1.0
+adult_added,TBDB,age,18 and over,specificity TB,3329,0.9960949234004205,0.9939054084462262,0.997920549623462
+adult_added,RSNA,age,18-34,specificity TB,449,0.9844097995545658,0.9720902666399358,0.9954447078755572
+adult_added,RSNA,age,35-49,specificity TB,605,0.9867768595041322,0.9771985542030973,0.995000415282392
+adult_added,RSNA,age,50-64,specificity TB,657,0.9863013698630136,0.97692218798151,0.995138546340012
+adult_added,RSNA,age,65 and over,specificity TB,223,0.9775784753363229,0.9571413243408952,0.9954337899543378
+adult_added,RSNA,age,18 and over,specificity TB,1934,0.9850051706308169,0.9793174767321613,0.9906928645294726
+adult_added,Montgomery + Shenzhen,age,under 18,sensitivity TB,11,0.5454545454545454,0.16666666666666666,0.8571428571428571
+adult_added,Montgomery + Shenzhen,age,under 18,specificity TB,37,0.7837837837837838,0.6388888888888888,0.90625
+adult_added,Montgomery + Shenzhen,age,18-34,sensitivity TB,181,0.4696132596685083,0.39655172413793105,0.5397039897039896
+adult_added,Montgomery + Shenzhen,age,18-34,specificity TB,198,0.9191919191919192,0.8798076923076923,0.9538461538461539
+adult_added,Montgomery + Shenzhen,age,35-49,sensitivity TB,116,0.3706896551724138,0.28700396825396823,0.45948090948090936
+adult_added,Montgomery + Shenzhen,age,35-49,specificity TB,113,0.9469026548672567,0.900990099009901,0.9827586206896551
+adult_added,Montgomery + Shenzhen,age,50-64,sensitivity TB,52,0.34615384615384615,0.21428571428571427,0.4883720930232558
+adult_added,Montgomery + Shenzhen,age,50-64,specificity TB,48,0.9583333333333334,0.8913043478260869,1.0
+adult_added,Montgomery + Shenzhen,age,65 and over,sensitivity TB,34,0.4117647058823529,0.25,0.5789736842105262
+adult_added,Montgomery + Shenzhen,age,65 and over,specificity TB,9,0.7777777777777778,0.45454545454545453,1.0
+adult_added,Montgomery + Shenzhen,age,18 and over,sensitivity TB,383,0.4177545691906005,0.36881404496287,0.46753334503334504
+adult_added,Montgomery + Shenzhen,age,18 and over,specificity TB,368,0.9293478260869565,0.9010695187165776,0.9529150736781057
+adult_added,Montgomery + Shenzhen,finding,cavity,sensitivity TB,19,0.631578947368421,0.41169786096256683,0.8334999999999991
+adult_added,Montgomery + Shenzhen,finding,consolidation or infiltrate,sensitivity TB,23,0.43478260869565216,0.23809523809523808,0.6471323529411761
+adult_added,Montgomery + Shenzhen,finding,nodule,sensitivity TB,7,0.5714285714285714,0.16666666666666666,1.0
+adult_added,Montgomery + Shenzhen,finding,miliary,sensitivity TB,2,0.5,0.0,1.0
+adult_added,Montgomery + Shenzhen,finding,lymphadenopathy,sensitivity TB,1,0.0,0.0,0.7934506882081973
+adult_added,Montgomery + Shenzhen,finding,fibrosis or scar,sensitivity TB,25,0.36,0.17391304347826086,0.5555555555555556
+adult_added,Montgomery + Shenzhen,finding,pleural effusion or thickening,sensitivity TB,35,0.4,0.24129720853858785,0.5676640926640921
+adult_added,Montgomery + Shenzhen,finding,calcification,sensitivity TB,10,0.2,0.0,0.5
+adult_added,TBX11K,TB type,latent,sensitivity TB,139,0.17553956834532375,0.12551724137931033,0.2326171938361718
+adult_added,TBX11K,TB type,active,sensitivity TB,630,0.2507936507936508,0.22165504039453618,0.28018884641641584
+adult_added,TBX11K,TB type,active+latent,sensitivity TB,30,0.36,0.20908102766798417,0.5200263157894736
+fine_tuned,Montgomery,age,under 18,sensitivity TB,4,0.75,0.0,1.0
+fine_tuned,Montgomery,age,under 18,specificity TB,13,1.0,0.7719046248681998,1.0
+fine_tuned,Montgomery,age,18-34,sensitivity TB,15,0.5333333333333333,0.2857142857142857,0.8
+fine_tuned,Montgomery,age,18-34,specificity TB,29,0.9655172413793104,0.8846153846153846,1.0
+fine_tuned,Montgomery,age,35-49,sensitivity TB,17,0.7647058823529411,0.5554166666666667,0.9444444444444444
+fine_tuned,Montgomery,age,35-49,specificity TB,22,1.0,0.8513451233948545,1.0
+fine_tuned,Montgomery,age,50-64,sensitivity TB,10,0.8,0.5,1.0
+fine_tuned,Montgomery,age,50-64,specificity TB,14,0.8571428571428571,0.6428571428571429,1.0
+fine_tuned,Montgomery,age,65 and over,sensitivity TB,12,0.8333333333333334,0.5714285714285714,1.0
+fine_tuned,Montgomery,age,65 and over,specificity TB,2,1.0,0.3423802239546494,1.0
+fine_tuned,Montgomery,age,18 and over,sensitivity TB,54,0.7222222222222222,0.6,0.8363636363636363
+fine_tuned,Montgomery,age,18 and over,specificity TB,67,0.9552238805970149,0.9014084507042254,1.0
+fine_tuned,Shenzhen,age,under 18,sensitivity TB,7,0.8571428571428571,0.5,1.0
+fine_tuned,Shenzhen,age,under 18,specificity TB,24,0.9583333333333334,0.8571428571428571,1.0
+fine_tuned,Shenzhen,age,18-34,sensitivity TB,166,0.8674698795180723,0.8160884281785488,0.9157403044581369
+fine_tuned,Shenzhen,age,18-34,specificity TB,169,0.8816568047337278,0.8315185793731041,0.9263847007036151
+fine_tuned,Shenzhen,age,35-49,sensitivity TB,99,0.797979797979798,0.7142857142857143,0.8738167475728154
+fine_tuned,Shenzhen,age,35-49,specificity TB,91,0.9230769230769231,0.8641945343401654,0.975
+fine_tuned,Shenzhen,age,50-64,sensitivity TB,42,1.0,0.9162012079230888,1.0
+fine_tuned,Shenzhen,age,50-64,specificity TB,34,0.8529411764705882,0.7222222222222222,0.9655172413793104
+fine_tuned,Shenzhen,age,65 and over,sensitivity TB,22,0.8636363636363636,0.7058823529411765,1.0
+fine_tuned,Shenzhen,age,65 and over,specificity TB,7,0.7142857142857143,0.3333333333333333,1.0
+fine_tuned,Shenzhen,age,18 and over,sensitivity TB,329,0.8632218844984803,0.8236947698124398,0.899390243902439
+fine_tuned,Shenzhen,age,18 and over,specificity TB,301,0.8870431893687708,0.8499957337883959,0.9222972972972973
+fine_tuned,TBDB,age,under 18,specificity TB,170,1.0,0.9750297552478355,1.0
+fine_tuned,TBDB,age,18-34,specificity TB,773,0.9961190168175937,0.9908735332464146,1.0
+fine_tuned,TBDB,age,35-49,specificity TB,1043,0.9980824544582934,0.995069033530572,1.0
+fine_tuned,TBDB,age,50-64,specificity TB,1130,0.9982300884955753,0.9954914337240758,1.0
+fine_tuned,TBDB,age,65 and over,specificity TB,383,1.0,0.9887624546950289,1.0
+fine_tuned,TBDB,age,18 and over,specificity TB,3329,0.9978972664463803,0.9961042560916805,0.999393787774513
+fine_tuned,RSNA,age,18-34,specificity TB,449,0.9977728285077951,0.9930228492437795,1.0
+fine_tuned,RSNA,age,35-49,specificity TB,605,1.0,0.9936905432025698,1.0
+fine_tuned,RSNA,age,50-64,specificity TB,657,1.0,0.9941870189443031,0.9999999999999999
+fine_tuned,RSNA,age,65 and over,specificity TB,223,0.9955156950672646,0.9857142857142858,1.0
+fine_tuned,RSNA,age,18 and over,specificity TB,1934,0.9989658738366081,0.9974146845915202,1.0
+fine_tuned,Montgomery + Shenzhen,age,under 18,sensitivity TB,11,0.8181818181818182,0.5553030303030303,1.0
+fine_tuned,Montgomery + Shenzhen,age,under 18,specificity TB,37,0.972972972972973,0.9062127976190476,1.0
+fine_tuned,Montgomery + Shenzhen,age,18-34,sensitivity TB,181,0.8397790055248618,0.7869798234552333,0.8906271345628415
+fine_tuned,Montgomery + Shenzhen,age,18-34,specificity TB,198,0.8939393939393939,0.85,0.9353233830845771
+fine_tuned,Montgomery + Shenzhen,age,35-49,sensitivity TB,116,0.7931034482758621,0.7105263157894737,0.8640858976468652
+fine_tuned,Montgomery + Shenzhen,age,35-49,specificity TB,113,0.9380530973451328,0.8899082568807339,0.9800049504950494
+fine_tuned,Montgomery + Shenzhen,age,50-64,sensitivity TB,52,0.9615384615384616,0.9,1.0
+fine_tuned,Montgomery + Shenzhen,age,50-64,specificity TB,48,0.8541666666666666,0.7446808510638298,0.9508296681327468
+fine_tuned,Montgomery + Shenzhen,age,65 and over,sensitivity TB,34,0.8529411764705882,0.7272727272727273,0.9642857142857143
+fine_tuned,Montgomery + Shenzhen,age,65 and over,specificity TB,9,0.7777777777777778,0.45454545454545453,1.0
+fine_tuned,Montgomery + Shenzhen,age,18 and over,sensitivity TB,383,0.8433420365535248,0.8042314227692817,0.8789473684210526
+fine_tuned,Montgomery + Shenzhen,age,18 and over,specificity TB,368,0.8994565217391305,0.8679245283018868,0.9293478260869565
+fine_tuned,Montgomery + Shenzhen,finding,cavity,sensitivity TB,19,0.8947368421052632,0.7222222222222222,1.0
+fine_tuned,Montgomery + Shenzhen,finding,consolidation or infiltrate,sensitivity TB,23,0.782608695652174,0.6110507246376812,0.9473684210526315
+fine_tuned,Montgomery + Shenzhen,finding,nodule,sensitivity TB,7,0.7142857142857143,0.3333333333333333,1.0
+fine_tuned,Montgomery + Shenzhen,finding,miliary,sensitivity TB,2,0.5,0.0,1.0
+fine_tuned,Montgomery + Shenzhen,finding,lymphadenopathy,sensitivity TB,1,0.0,0.0,0.7934506882081973
+fine_tuned,Montgomery + Shenzhen,finding,fibrosis or scar,sensitivity TB,25,0.72,0.5217391304347826,0.8928571428571429
+fine_tuned,Montgomery + Shenzhen,finding,pleural effusion or thickening,sensitivity TB,35,0.8571428571428571,0.724978448275862,0.9666935483870966
+fine_tuned,Montgomery + Shenzhen,finding,calcification,sensitivity TB,10,0.6,0.2857142857142857,0.9
+fine_tuned,TBX11K,TB type,latent,sensitivity TB,139,0.45611510791366905,0.3907253655718032,0.5269318181818181
+fine_tuned,TBX11K,TB type,active,sensitivity TB,630,0.6079365079365079,0.5745974600563324,0.6430840820604972
+fine_tuned,TBX11K,TB type,active+latent,sensitivity TB,30,0.7533333333333333,0.6199761904761905,0.88
+weighted,Montgomery,age,under 18,sensitivity TB,4,0.75,0.0,1.0
+weighted,Montgomery,age,under 18,specificity TB,13,1.0,0.7719046248681998,1.0
+weighted,Montgomery,age,18-34,sensitivity TB,15,0.8,0.5714285714285714,1.0
+weighted,Montgomery,age,18-34,specificity TB,29,0.8275862068965517,0.68,0.956567028985507
+weighted,Montgomery,age,35-49,sensitivity TB,17,0.7058823529411765,0.4666666666666667,0.9166666666666666
+weighted,Montgomery,age,35-49,specificity TB,22,1.0,0.8513451233948545,1.0
+weighted,Montgomery,age,50-64,sensitivity TB,10,0.8,0.5,1.0
+weighted,Montgomery,age,50-64,specificity TB,14,0.5714285714285714,0.3,0.8333333333333334
+weighted,Montgomery,age,65 and over,sensitivity TB,12,0.9166666666666666,0.7142857142857143,1.0
+weighted,Montgomery,age,65 and over,specificity TB,2,1.0,0.3423802239546494,1.0
+weighted,Montgomery,age,18 and over,sensitivity TB,54,0.7962962962962963,0.6851851851851852,0.8928571428571429
+weighted,Montgomery,age,18 and over,specificity TB,67,0.835820895522388,0.7459620334620335,0.9206349206349206
+weighted,Shenzhen,age,under 18,sensitivity TB,7,1.0,0.6456695613241317,1.0
+weighted,Shenzhen,age,under 18,specificity TB,24,0.9166666666666666,0.782608695652174,1.0
+weighted,Shenzhen,age,18-34,sensitivity TB,166,0.9337349397590361,0.8932584269662921,0.9698840271264699
+weighted,Shenzhen,age,18-34,specificity TB,169,0.6923076923076923,0.6190319548872181,0.7619120209059232
+weighted,Shenzhen,age,35-49,sensitivity TB,99,0.8888888888888888,0.825685406443354,0.946236559139785
+weighted,Shenzhen,age,35-49,specificity TB,91,0.7802197802197802,0.6907036082474227,0.8620961887477312
+weighted,Shenzhen,age,50-64,sensitivity TB,42,1.0,0.9162012079230888,1.0
+weighted,Shenzhen,age,50-64,specificity TB,34,0.7352941176470589,0.5714285714285714,0.8787878787878788
+weighted,Shenzhen,age,65 and over,sensitivity TB,22,0.9090909090909091,0.7777777777777778,1.0
+weighted,Shenzhen,age,65 and over,specificity TB,7,0.42857142857142855,0.0,0.8333333333333334
+weighted,Shenzhen,age,18 and over,sensitivity TB,329,0.9270516717325228,0.896648658165913,0.9541284403669725
+weighted,Shenzhen,age,18 and over,specificity TB,301,0.717607973421927,0.6655031628330981,0.7697368421052632
+weighted,TBDB,age,under 18,specificity TB,170,0.9941176470588236,0.9794485120453472,1.0
+weighted,TBDB,age,18-34,specificity TB,773,0.9961190168175937,0.9910138319181866,1.0
+weighted,TBDB,age,35-49,specificity TB,1043,0.9980824544582934,0.9951919599807136,1.0
+weighted,TBDB,age,50-64,specificity TB,1130,0.9973451327433628,0.9938539878598626,1.0
+weighted,TBDB,age,65 and over,specificity TB,383,1.0,0.9887624546950289,1.0
+weighted,TBDB,age,18 and over,specificity TB,3329,0.9975968759387204,0.9958033573141487,0.9991028775183985
+weighted,RSNA,age,18-34,specificity TB,449,1.0,0.9915169894320497,0.9999999999999998
+weighted,RSNA,age,35-49,specificity TB,605,1.0,0.9936905432025698,1.0
+weighted,RSNA,age,50-64,specificity TB,657,0.9984779299847792,0.9953049803523335,1.0
+weighted,RSNA,age,65 and over,specificity TB,223,0.9910313901345291,0.9774774774774775,1.0
+weighted,RSNA,age,18 and over,specificity TB,1934,0.9984488107549121,0.9968976215098242,1.0
+weighted,Montgomery + Shenzhen,age,under 18,sensitivity TB,11,0.9090909090909091,0.7,1.0
+weighted,Montgomery + Shenzhen,age,under 18,specificity TB,37,0.9459459459459459,0.8611111111111112,1.0
+weighted,Montgomery + Shenzhen,age,18-34,sensitivity TB,181,0.9226519337016574,0.8793919260733196,0.9595375722543352
+weighted,Montgomery + Shenzhen,age,18-34,specificity TB,198,0.7121212121212122,0.6459222551327815,0.7755102040816326
+weighted,Montgomery + Shenzhen,age,35-49,sensitivity TB,116,0.8620689655172413,0.798162932251235,0.9203610057592359
+weighted,Montgomery + Shenzhen,age,35-49,specificity TB,113,0.8230088495575221,0.75,0.8924753399093575
+weighted,Montgomery + Shenzhen,age,50-64,sensitivity TB,52,0.9615384615384616,0.9,1.0
+weighted,Montgomery + Shenzhen,age,50-64,specificity TB,48,0.6875,0.5454545454545454,0.813953488372093
+weighted,Montgomery + Shenzhen,age,65 and over,sensitivity TB,34,0.9117647058823529,0.8076923076923077,1.0
+weighted,Montgomery + Shenzhen,age,65 and over,specificity TB,9,0.5555555555555556,0.2,0.9
+weighted,Montgomery + Shenzhen,age,18 and over,sensitivity TB,383,0.9086161879895561,0.8792650918635171,0.9368421052631579
+weighted,Montgomery + Shenzhen,age,18 and over,specificity TB,368,0.7391304347826086,0.6933233695652175,0.7847462717177932
+weighted,Montgomery + Shenzhen,finding,cavity,sensitivity TB,19,0.9473684210526315,0.8235294117647058,1.0
+weighted,Montgomery + Shenzhen,finding,consolidation or infiltrate,sensitivity TB,23,0.9130434782608695,0.7777777777777778,1.0
+weighted,Montgomery + Shenzhen,finding,nodule,sensitivity TB,7,0.8571428571428571,0.5,1.0
+weighted,Montgomery + Shenzhen,finding,miliary,sensitivity TB,2,1.0,0.3423802239546494,1.0
+weighted,Montgomery + Shenzhen,finding,lymphadenopathy,sensitivity TB,1,0.0,0.0,0.7934506882081973
+weighted,Montgomery + Shenzhen,finding,fibrosis or scar,sensitivity TB,25,0.8,0.631578947368421,0.9545454545454546
+weighted,Montgomery + Shenzhen,finding,pleural effusion or thickening,sensitivity TB,35,0.9428571428571428,0.8518518518518519,1.0
+weighted,Montgomery + Shenzhen,finding,calcification,sensitivity TB,10,0.6,0.2857142857142857,0.9
+weighted,TBX11K,TB type,latent,sensitivity TB,139,0.5035971223021583,0.4373134328358209,0.5708043698941364
+weighted,TBX11K,TB type,active,sensitivity TB,630,0.6244444444444445,0.5933275862068966,0.6583496543778801
+weighted,TBX11K,TB type,active+latent,sensitivity TB,30,0.76,0.6413448275862068,0.875
+adults_only,Montgomery,age,under 18,sensitivity TB,4,1.0,0.43850296436068037,1.0
+adults_only,Montgomery,age,under 18,specificity TB,13,0.5384615384615384,0.26282894736842105,0.8183155080213897
+adults_only,Montgomery,age,18-34,sensitivity TB,15,0.6666666666666666,0.41654411764705884,0.9
+adults_only,Montgomery,age,18-34,specificity TB,29,0.7931034482758621,0.6296031746031746,0.9285714285714286
+adults_only,Montgomery,age,35-49,sensitivity TB,17,0.7647058823529411,0.5384615384615384,0.9444444444444444
+adults_only,Montgomery,age,35-49,specificity TB,22,0.9090909090909091,0.7727272727272727,1.0
+adults_only,Montgomery,age,50-64,sensitivity TB,10,0.9,0.6666666666666666,1.0
+adults_only,Montgomery,age,50-64,specificity TB,14,0.7857142857142857,0.5452797202797203,1.0
+adults_only,Montgomery,age,65 and over,sensitivity TB,12,0.9166666666666666,0.7142857142857143,1.0
+adults_only,Montgomery,age,65 and over,specificity TB,2,0.5,0.0,1.0
+adults_only,Montgomery,age,18 and over,sensitivity TB,54,0.7962962962962963,0.6851851851851852,0.8909090909090909
+adults_only,Montgomery,age,18 and over,specificity TB,67,0.8208955223880597,0.7245986622073579,0.90625
+adults_only,Shenzhen,age,under 18,sensitivity TB,7,1.0,0.6456695613241317,1.0
+adults_only,Shenzhen,age,under 18,specificity TB,24,0.5,0.2757836990595611,0.7058823529411765
+adults_only,Shenzhen,age,18-34,sensitivity TB,166,0.927710843373494,0.8858656832298137,0.9638766832034017
+adults_only,Shenzhen,age,18-34,specificity TB,169,0.7218934911242604,0.6514285714285715,0.7875094696969697
+adults_only,Shenzhen,age,35-49,sensitivity TB,99,0.8585858585858586,0.7870213052858684,0.9222249190938512
+adults_only,Shenzhen,age,35-49,specificity TB,91,0.8241758241758241,0.7435483870967742,0.8979785585120122
+adults_only,Shenzhen,age,50-64,sensitivity TB,42,1.0,0.9162012079230888,1.0
+adults_only,Shenzhen,age,50-64,specificity TB,34,0.7941176470588235,0.6451612903225806,0.9354838709677419
+adults_only,Shenzhen,age,65 and over,sensitivity TB,22,0.8181818181818182,0.6427857142857143,0.9615740740740739
+adults_only,Shenzhen,age,65 and over,specificity TB,7,0.5714285714285714,0.2,1.0
+adults_only,Shenzhen,age,18 and over,sensitivity TB,329,0.9088145896656535,0.8746081217988405,0.9380947406408477
+adults_only,Shenzhen,age,18 and over,specificity TB,301,0.7574750830564784,0.7081967213114754,0.802675585284281
+adults_only,TBDB,age,under 18,specificity TB,170,0.9941176470588236,0.9794485120453472,1.0
+adults_only,TBDB,age,18-34,specificity TB,773,0.9974126778783958,0.9932430146655451,1.0
+adults_only,TBDB,age,35-49,specificity TB,1043,0.9990412272291467,0.9970148510435868,1.0
+adults_only,TBDB,age,50-64,specificity TB,1130,0.9991150442477876,0.9972773667501038,1.0
+adults_only,TBDB,age,65 and over,specificity TB,383,1.0,0.9887624546950289,1.0
+adults_only,TBDB,age,18 and over,specificity TB,3329,0.9987984379693602,0.9975654290931223,0.9997049537354235
+adults_only,RSNA,age,18-34,specificity TB,449,0.9977728285077951,0.9930228492437795,1.0
+adults_only,RSNA,age,35-49,specificity TB,605,0.9983471074380166,0.9947826086956522,1.0
+adults_only,RSNA,age,50-64,specificity TB,657,0.9969558599695586,0.9922357229794345,1.0
+adults_only,RSNA,age,65 and over,specificity TB,223,1.0,0.9830654462361478,1.0
+adults_only,RSNA,age,18 and over,specificity TB,1934,0.9979317476732161,0.9958634953464323,0.999482936918304
+adults_only,Montgomery + Shenzhen,age,under 18,sensitivity TB,11,1.0,0.7224671969739421,0.9999999999999999
+adults_only,Montgomery + Shenzhen,age,under 18,specificity TB,37,0.5135135135135135,0.34480064655172415,0.6739256825075833
+adults_only,Montgomery + Shenzhen,age,18-34,sensitivity TB,181,0.9060773480662984,0.8612709848715324,0.9453576751117735
+adults_only,Montgomery + Shenzhen,age,18-34,specificity TB,198,0.7323232323232324,0.6684197099892588,0.7938183183961042
+adults_only,Montgomery + Shenzhen,age,35-49,sensitivity TB,116,0.8448275862068966,0.7758580406058653,0.9040086956521739
+adults_only,Montgomery + Shenzhen,age,35-49,specificity TB,113,0.8407079646017699,0.7692148760330579,0.9051724137931034
+adults_only,Montgomery + Shenzhen,age,50-64,sensitivity TB,52,0.9807692307692307,0.9354838709677419,1.0
+adults_only,Montgomery + Shenzhen,age,50-64,specificity TB,48,0.7916666666666666,0.6722701149425288,0.9019727403156385
+adults_only,Montgomery + Shenzhen,age,65 and over,sensitivity TB,34,0.8529411764705882,0.720906976744186,0.9677671370967741
+adults_only,Montgomery + Shenzhen,age,65 and over,specificity TB,9,0.5555555555555556,0.2,0.9
+adults_only,Montgomery + Shenzhen,age,18 and over,sensitivity TB,383,0.8929503916449086,0.8616097425942887,0.9216228565380001
+adults_only,Montgomery + Shenzhen,age,18 and over,specificity TB,368,0.7690217391304348,0.7262752425911355,0.8105870009285051
+adults_only,Montgomery + Shenzhen,finding,cavity,sensitivity TB,19,0.8421052631578947,0.6470588235294118,1.0
+adults_only,Montgomery + Shenzhen,finding,consolidation or infiltrate,sensitivity TB,23,0.8260869565217391,0.6666666666666666,0.9583333333333334
+adults_only,Montgomery + Shenzhen,finding,nodule,sensitivity TB,7,0.5714285714285714,0.16666666666666666,1.0
+adults_only,Montgomery + Shenzhen,finding,miliary,sensitivity TB,2,0.5,0.0,1.0
+adults_only,Montgomery + Shenzhen,finding,lymphadenopathy,sensitivity TB,1,0.0,0.0,0.7934506882081973
+adults_only,Montgomery + Shenzhen,finding,fibrosis or scar,sensitivity TB,25,0.8,0.6333333333333333,0.9474342105263154
+adults_only,Montgomery + Shenzhen,finding,pleural effusion or thickening,sensitivity TB,35,0.9428571428571428,0.8484848484848485,1.0
+adults_only,Montgomery + Shenzhen,finding,calcification,sensitivity TB,10,0.7,0.4,1.0
+adults_only,TBX11K,TB type,latent,sensitivity TB,139,0.45755395683453237,0.38823139851967275,0.5313029384084492
+adults_only,TBX11K,TB type,active,sensitivity TB,630,0.5873015873015873,0.5540600821345256,0.6225405783935195
+adults_only,TBX11K,TB type,active+latent,sensitivity TB,30,0.7,0.56,0.84
+weighted_densenet169,Montgomery,age,under 18,sensitivity TB,4,0.75,0.0,1.0
+weighted_densenet169,Montgomery,age,under 18,specificity TB,13,0.9230769230769231,0.75,1.0
+weighted_densenet169,Montgomery,age,18-34,sensitivity TB,15,0.8,0.5833333333333334,1.0
+weighted_densenet169,Montgomery,age,18-34,specificity TB,29,0.9655172413793104,0.8846153846153846,1.0
+weighted_densenet169,Montgomery,age,35-49,sensitivity TB,17,0.7058823529411765,0.4782091097308489,0.9166666666666666
+weighted_densenet169,Montgomery,age,35-49,specificity TB,22,0.9545454545454546,0.8461538461538461,1.0
+weighted_densenet169,Montgomery,age,50-64,sensitivity TB,10,1.0,0.7224671969739421,0.9999999999999999
+weighted_densenet169,Montgomery,age,50-64,specificity TB,14,0.8571428571428571,0.6428571428571429,1.0
+weighted_densenet169,Montgomery,age,65 and over,sensitivity TB,12,1.0,0.7575059904469021,1.0
+weighted_densenet169,Montgomery,age,65 and over,specificity TB,2,0.5,0.0,1.0
+weighted_densenet169,Montgomery,age,18 and over,sensitivity TB,54,0.8518518518518519,0.75,0.9433962264150944
+weighted_densenet169,Montgomery,age,18 and over,specificity TB,67,0.9253731343283582,0.8571428571428571,0.9841269841269841
+weighted_densenet169,Shenzhen,age,under 18,sensitivity TB,7,1.0,0.6456695613241317,1.0
+weighted_densenet169,Shenzhen,age,under 18,specificity TB,24,0.9166666666666666,0.782608695652174,1.0
+weighted_densenet169,Shenzhen,age,18-34,sensitivity TB,166,0.927710843373494,0.8855421686746988,0.963855421686747
+weighted_densenet169,Shenzhen,age,18-34,specificity TB,169,0.7396449704142012,0.6704529583544946,0.8055595238095238
+weighted_densenet169,Shenzhen,age,35-49,sensitivity TB,99,0.8686868686868687,0.7978723404255319,0.9285714285714286
+weighted_densenet169,Shenzhen,age,35-49,specificity TB,91,0.7582417582417582,0.6703267477203647,0.8421052631578947
+weighted_densenet169,Shenzhen,age,50-64,sensitivity TB,42,1.0,0.9162012079230888,1.0
+weighted_densenet169,Shenzhen,age,50-64,specificity TB,34,0.7941176470588235,0.6363636363636364,0.925
+weighted_densenet169,Shenzhen,age,65 and over,sensitivity TB,22,0.9545454545454546,0.8571428571428571,1.0
+weighted_densenet169,Shenzhen,age,65 and over,specificity TB,7,0.8571428571428571,0.5,1.0
+weighted_densenet169,Shenzhen,age,18 and over,sensitivity TB,329,0.9209726443768997,0.8902439024390244,0.9475349002849003
+weighted_densenet169,Shenzhen,age,18 and over,specificity TB,301,0.7541528239202658,0.7058774345858745,0.8006538661976419
+weighted_densenet169,TBDB,age,under 18,specificity TB,170,1.0,0.9750297552478355,1.0
+weighted_densenet169,TBDB,age,18-34,specificity TB,773,0.9974126778783958,0.99330611034743,1.0
+weighted_densenet169,TBDB,age,35-49,specificity TB,1043,0.9961649089165868,0.9921104536489151,0.9990766389658357
+weighted_densenet169,TBDB,age,50-64,specificity TB,1130,0.9991150442477876,0.9972247918593895,1.0
+weighted_densenet169,TBDB,age,65 and over,specificity TB,383,0.9973890339425587,0.9905882352941177,1.0
+weighted_densenet169,TBDB,age,18 and over,specificity TB,3329,0.9975968759387204,0.9957893786241643,0.9990966644314245
+weighted_densenet169,RSNA,age,18-34,specificity TB,449,0.9977728285077951,0.9930228492437795,1.0
+weighted_densenet169,RSNA,age,35-49,specificity TB,605,1.0,0.9936905432025698,1.0
+weighted_densenet169,RSNA,age,50-64,specificity TB,657,0.9984779299847792,0.9951608988412152,1.0
+weighted_densenet169,RSNA,age,65 and over,specificity TB,223,1.0,0.9830654462361478,1.0
+weighted_densenet169,RSNA,age,18 and over,specificity TB,1934,0.9989658738366081,0.9974146845915202,1.0
+weighted_densenet169,Montgomery + Shenzhen,age,under 18,sensitivity TB,11,0.9090909090909091,0.7,1.0
+weighted_densenet169,Montgomery + Shenzhen,age,under 18,specificity TB,37,0.918918918918919,0.8181220095693781,1.0
+weighted_densenet169,Montgomery + Shenzhen,age,18-34,sensitivity TB,181,0.9171270718232044,0.8743169398907104,0.9532201618034724
+weighted_densenet169,Montgomery + Shenzhen,age,18-34,specificity TB,198,0.7727272727272727,0.7119436783473935,0.8298969072164949
+weighted_densenet169,Montgomery + Shenzhen,age,35-49,sensitivity TB,116,0.8448275862068966,0.7761129696345858,0.9065420560747663
+weighted_densenet169,Montgomery + Shenzhen,age,35-49,specificity TB,113,0.7964601769911505,0.7226669615214507,0.8672566371681416
+weighted_densenet169,Montgomery + Shenzhen,age,50-64,sensitivity TB,52,1.0,0.9312077628655455,1.0
+weighted_densenet169,Montgomery + Shenzhen,age,50-64,specificity TB,48,0.8125,0.6976744186046512,0.9184081632653059
+weighted_densenet169,Montgomery + Shenzhen,age,65 and over,sensitivity TB,34,0.9705882352941176,0.90625,1.0
+weighted_densenet169,Montgomery + Shenzhen,age,65 and over,specificity TB,9,0.7777777777777778,0.5,1.0
+weighted_densenet169,Montgomery + Shenzhen,age,18 and over,sensitivity TB,383,0.9112271540469974,0.8815755561584373,0.9371768758629174
+weighted_densenet169,Montgomery + Shenzhen,age,18 and over,specificity TB,368,0.7853260869565217,0.745189472900536,0.825078969273127
+weighted_densenet169,Montgomery + Shenzhen,finding,cavity,sensitivity TB,19,0.9473684210526315,0.8235294117647058,1.0
+weighted_densenet169,Montgomery + Shenzhen,finding,consolidation or infiltrate,sensitivity TB,23,0.9565217391304348,0.8571428571428571,1.0
+weighted_densenet169,Montgomery + Shenzhen,finding,nodule,sensitivity TB,7,0.8571428571428571,0.5,1.0
+weighted_densenet169,Montgomery + Shenzhen,finding,miliary,sensitivity TB,2,1.0,0.3423802239546494,1.0
+weighted_densenet169,Montgomery + Shenzhen,finding,lymphadenopathy,sensitivity TB,1,0.0,0.0,0.7934506882081973
+weighted_densenet169,Montgomery + Shenzhen,finding,fibrosis or scar,sensitivity TB,25,0.84,0.6818181818181818,0.9629629629629629
+weighted_densenet169,Montgomery + Shenzhen,finding,pleural effusion or thickening,sensitivity TB,35,0.9714285714285714,0.90625,1.0
+weighted_densenet169,Montgomery + Shenzhen,finding,calcification,sensitivity TB,10,0.6,0.2857142857142857,0.9
+weighted_densenet169,TBX11K,TB type,latent,sensitivity TB,139,0.5064748201438849,0.44323359073359075,0.5730537613981763
+weighted_densenet169,TBX11K,TB type,active,sensitivity TB,630,0.6390476190476191,0.6100182943246726,0.6700475435816164
+weighted_densenet169,TBX11K,TB type,active+latent,sensitivity TB,30,0.78,0.6594544544544545,0.8923076923076924
+weighted_resnet50,Montgomery,age,under 18,sensitivity TB,4,0.75,0.0,1.0
+weighted_resnet50,Montgomery,age,under 18,specificity TB,13,0.9230769230769231,0.75,1.0
+weighted_resnet50,Montgomery,age,18-34,sensitivity TB,15,0.8666666666666667,0.6666666666666666,1.0
+weighted_resnet50,Montgomery,age,18-34,specificity TB,29,0.8275862068965517,0.6764705882352942,0.9583333333333334
+weighted_resnet50,Montgomery,age,35-49,sensitivity TB,17,0.8235294117647058,0.6153846153846154,1.0
+weighted_resnet50,Montgomery,age,35-49,specificity TB,22,0.9545454545454546,0.8461538461538461,1.0
+weighted_resnet50,Montgomery,age,50-64,sensitivity TB,10,0.8,0.5,1.0
+weighted_resnet50,Montgomery,age,50-64,specificity TB,14,0.7142857142857143,0.4542929292929293,0.9375
+weighted_resnet50,Montgomery,age,65 and over,sensitivity TB,12,0.9166666666666666,0.7331818181818182,1.0
+weighted_resnet50,Montgomery,age,65 and over,specificity TB,2,0.5,0.0,1.0
+weighted_resnet50,Montgomery,age,18 and over,sensitivity TB,54,0.8518518518518519,0.7592592592592593,0.9433962264150944
+weighted_resnet50,Montgomery,age,18 and over,specificity TB,67,0.835820895522388,0.7424242424242424,0.9206349206349206
+weighted_resnet50,Shenzhen,age,under 18,sensitivity TB,7,0.8571428571428571,0.5,1.0
+weighted_resnet50,Shenzhen,age,under 18,specificity TB,24,0.9166666666666666,0.782608695652174,1.0
+weighted_resnet50,Shenzhen,age,18-34,sensitivity TB,166,0.9156626506024096,0.8719438828746576,0.9537619790082141
+weighted_resnet50,Shenzhen,age,18-34,specificity TB,169,0.7751479289940828,0.7088590207261093,0.8343558282208589
+weighted_resnet50,Shenzhen,age,35-49,sensitivity TB,99,0.8787878787878788,0.8124845297029702,0.9400119047619047
+weighted_resnet50,Shenzhen,age,35-49,specificity TB,91,0.8461538461538461,0.7721518987341772,0.9157894736842105
+weighted_resnet50,Shenzhen,age,50-64,sensitivity TB,42,0.9761904761904762,0.9166666666666666,1.0
+weighted_resnet50,Shenzhen,age,50-64,specificity TB,34,0.7941176470588235,0.6388888888888888,0.9259259259259259
+weighted_resnet50,Shenzhen,age,65 and over,sensitivity TB,22,0.9545454545454546,0.8571428571428571,1.0
+weighted_resnet50,Shenzhen,age,65 and over,specificity TB,7,0.8571428571428571,0.5,1.0
+weighted_resnet50,Shenzhen,age,18 and over,sensitivity TB,329,0.9148936170212766,0.883430531574887,0.9425981873111783
+weighted_resnet50,Shenzhen,age,18 and over,specificity TB,301,0.8006644518272426,0.7549668874172185,0.8448903223655698
+weighted_resnet50,TBDB,age,under 18,specificity TB,170,1.0,0.9750297552478355,1.0
+weighted_resnet50,TBDB,age,18-34,specificity TB,773,0.9974126778783958,0.9932705248990579,1.0
+weighted_resnet50,TBDB,age,35-49,specificity TB,1043,0.99712368168744,0.9936116684141899,1.0
+weighted_resnet50,TBDB,age,50-64,specificity TB,1130,0.9991150442477876,0.9972247918593895,1.0
+weighted_resnet50,TBDB,age,65 and over,specificity TB,383,1.0,0.9887624546950289,1.0
+weighted_resnet50,TBDB,age,18 and over,specificity TB,3329,0.9981976569540403,0.9966777157711957,0.9994054961417276
+weighted_resnet50,RSNA,age,18-34,specificity TB,449,0.9933184855233853,0.9849744677087504,1.0
+weighted_resnet50,RSNA,age,35-49,specificity TB,605,1.0,0.9936905432025698,1.0
+weighted_resnet50,RSNA,age,50-64,specificity TB,657,1.0,0.9941870189443031,0.9999999999999999
+weighted_resnet50,RSNA,age,65 and over,specificity TB,223,1.0,0.9830654462361478,1.0
+weighted_resnet50,RSNA,age,18 and over,specificity TB,1934,0.9984488107549121,0.9963805584281282,1.0
+weighted_resnet50,Montgomery + Shenzhen,age,under 18,sensitivity TB,11,0.8181818181818182,0.5384615384615384,1.0
+weighted_resnet50,Montgomery + Shenzhen,age,under 18,specificity TB,37,0.918918918918919,0.8181818181818182,1.0
+weighted_resnet50,Montgomery + Shenzhen,age,18-34,sensitivity TB,181,0.9116022099447514,0.8677248677248677,0.9497206703910615
+weighted_resnet50,Montgomery + Shenzhen,age,18-34,specificity TB,198,0.7828282828282829,0.7230769230769231,0.8351831501831501
+weighted_resnet50,Montgomery + Shenzhen,age,35-49,sensitivity TB,116,0.8706896551724138,0.8064516129032258,0.9292035398230089
+weighted_resnet50,Montgomery + Shenzhen,age,35-49,specificity TB,113,0.8672566371681416,0.8055437853107345,0.9259335154826958
+weighted_resnet50,Montgomery + Shenzhen,age,50-64,sensitivity TB,52,0.9423076923076923,0.8723404255319149,1.0
+weighted_resnet50,Montgomery + Shenzhen,age,50-64,specificity TB,48,0.7708333333333334,0.6346153846153846,0.8909189723320157
+weighted_resnet50,Montgomery + Shenzhen,age,65 and over,sensitivity TB,34,0.9411764705882353,0.8571428571428571,1.0
+weighted_resnet50,Montgomery + Shenzhen,age,65 and over,specificity TB,9,0.7777777777777778,0.5,1.0
+weighted_resnet50,Montgomery + Shenzhen,age,18 and over,sensitivity TB,383,0.9060052219321149,0.8763157894736842,0.9342105263157895
+weighted_resnet50,Montgomery + Shenzhen,age,18 and over,specificity TB,368,0.8070652173913043,0.7664790372670808,0.8459511434511434
+weighted_resnet50,Montgomery + Shenzhen,finding,cavity,sensitivity TB,19,0.9473684210526315,0.8235294117647058,1.0
+weighted_resnet50,Montgomery + Shenzhen,finding,consolidation or infiltrate,sensitivity TB,23,1.0,0.8568833796149266,1.0
+weighted_resnet50,Montgomery + Shenzhen,finding,nodule,sensitivity TB,7,0.7142857142857143,0.3333333333333333,1.0
+weighted_resnet50,Montgomery + Shenzhen,finding,miliary,sensitivity TB,2,1.0,0.3423802239546494,1.0
+weighted_resnet50,Montgomery + Shenzhen,finding,lymphadenopathy,sensitivity TB,1,0.0,0.0,0.7934506882081973
+weighted_resnet50,Montgomery + Shenzhen,finding,fibrosis or scar,sensitivity TB,25,0.8,0.6296296296296297,0.9545454545454546
+weighted_resnet50,Montgomery + Shenzhen,finding,pleural effusion or thickening,sensitivity TB,35,0.9142857142857143,0.8108108108108109,1.0
+weighted_resnet50,Montgomery + Shenzhen,finding,calcification,sensitivity TB,10,0.5,0.2,0.8333333333333334
+weighted_resnet50,TBX11K,TB type,latent,sensitivity TB,139,0.5294964028776978,0.46236985074626863,0.5970289094830097
+weighted_resnet50,TBX11K,TB type,active,sensitivity TB,630,0.6149206349206349,0.5829275516169728,0.6463870410552162
+weighted_resnet50,TBX11K,TB type,active+latent,sensitivity TB,30,0.7466666666666667,0.6142733990147784,0.8727511961722486
+weighted_mobilenetv2,Montgomery,age,under 18,sensitivity TB,4,0.75,0.0,1.0
+weighted_mobilenetv2,Montgomery,age,under 18,specificity TB,13,0.6923076923076923,0.4166666666666667,0.9285714285714286
+weighted_mobilenetv2,Montgomery,age,18-34,sensitivity TB,15,0.7333333333333333,0.5,0.9375
+weighted_mobilenetv2,Montgomery,age,18-34,specificity TB,29,0.8275862068965517,0.6666666666666666,0.96
+weighted_mobilenetv2,Montgomery,age,35-49,sensitivity TB,17,0.6470588235294118,0.4117647058823529,0.8666666666666667
+weighted_mobilenetv2,Montgomery,age,35-49,specificity TB,22,1.0,0.8513451233948545,1.0
+weighted_mobilenetv2,Montgomery,age,50-64,sensitivity TB,10,0.7,0.375,1.0
+weighted_mobilenetv2,Montgomery,age,50-64,specificity TB,14,0.7142857142857143,0.46153846153846156,0.9333333333333333
+weighted_mobilenetv2,Montgomery,age,65 and over,sensitivity TB,12,0.8333333333333334,0.5833333333333334,1.0
+weighted_mobilenetv2,Montgomery,age,65 and over,specificity TB,2,0.5,0.0,1.0
+weighted_mobilenetv2,Montgomery,age,18 and over,sensitivity TB,54,0.7222222222222222,0.6037735849056604,0.8333333333333334
+weighted_mobilenetv2,Montgomery,age,18 and over,specificity TB,67,0.8507462686567164,0.7611940298507462,0.9275621118012422
+weighted_mobilenetv2,Shenzhen,age,under 18,sensitivity TB,7,0.8571428571428571,0.5,1.0
+weighted_mobilenetv2,Shenzhen,age,under 18,specificity TB,24,0.9166666666666666,0.782608695652174,1.0
+weighted_mobilenetv2,Shenzhen,age,18-34,sensitivity TB,166,0.8855421686746988,0.8390661811951167,0.9325936852677169
+weighted_mobilenetv2,Shenzhen,age,18-34,specificity TB,169,0.6863905325443787,0.6144558626663517,0.7590417224453369
+weighted_mobilenetv2,Shenzhen,age,35-49,sensitivity TB,99,0.8585858585858586,0.7849462365591398,0.9230769230769231
+weighted_mobilenetv2,Shenzhen,age,35-49,specificity TB,91,0.6923076923076923,0.5975570161545771,0.785734349919743
+weighted_mobilenetv2,Shenzhen,age,50-64,sensitivity TB,42,0.9761904761904762,0.9166666666666666,1.0
+weighted_mobilenetv2,Shenzhen,age,50-64,specificity TB,34,0.8235294117647058,0.6817727272727272,0.9473684210526315
+weighted_mobilenetv2,Shenzhen,age,65 and over,sensitivity TB,22,0.9545454545454546,0.8571428571428571,1.0
+weighted_mobilenetv2,Shenzhen,age,65 and over,specificity TB,7,0.7142857142857143,0.3333333333333333,1.0
+weighted_mobilenetv2,Shenzhen,age,18 and over,sensitivity TB,329,0.8936170212765957,0.8601717139891764,0.9235474006116208
+weighted_mobilenetv2,Shenzhen,age,18 and over,specificity TB,301,0.7043189368770764,0.6503267973856209,0.7551169979392407
+weighted_mobilenetv2,TBDB,age,under 18,specificity TB,170,1.0,0.9750297552478355,1.0
+weighted_mobilenetv2,TBDB,age,18-34,specificity TB,773,0.9974126778783958,0.9933772638642472,1.0
+weighted_mobilenetv2,TBDB,age,35-49,specificity TB,1043,1.0,0.9958508459040734,1.0
+weighted_mobilenetv2,TBDB,age,50-64,specificity TB,1130,0.9982300884955753,0.9953744387640936,1.0
+weighted_mobilenetv2,TBDB,age,65 and over,specificity TB,383,1.0,0.9887624546950289,1.0
+weighted_mobilenetv2,TBDB,age,18 and over,specificity TB,3329,0.9987984379693602,0.9975616632007199,0.9997037936620321
+weighted_mobilenetv2,RSNA,age,18-34,specificity TB,449,0.9955456570155902,0.9883714154062991,1.0
+weighted_mobilenetv2,RSNA,age,35-49,specificity TB,605,0.9983471074380166,0.9949238578680203,1.0
+weighted_mobilenetv2,RSNA,age,50-64,specificity TB,657,0.9984779299847792,0.9951608988412152,1.0
+weighted_mobilenetv2,RSNA,age,65 and over,specificity TB,223,1.0,0.9830654462361478,1.0
+weighted_mobilenetv2,RSNA,age,18 and over,specificity TB,1934,0.9979317476732161,0.9958634953464323,0.999482936918304
+weighted_mobilenetv2,Montgomery + Shenzhen,age,under 18,sensitivity TB,11,0.8181818181818182,0.5384615384615384,1.0
+weighted_mobilenetv2,Montgomery + Shenzhen,age,under 18,specificity TB,37,0.8378378378378378,0.7072812051649928,0.9459459459459459
+weighted_mobilenetv2,Montgomery + Shenzhen,age,18-34,sensitivity TB,181,0.8729281767955801,0.8265827502281715,0.920907671721677
+weighted_mobilenetv2,Montgomery + Shenzhen,age,18-34,specificity TB,198,0.7070707070707071,0.6417910447761194,0.7735962445573294
+weighted_mobilenetv2,Montgomery + Shenzhen,age,35-49,sensitivity TB,116,0.8275862068965517,0.7567567567567568,0.8907563025210085
+weighted_mobilenetv2,Montgomery + Shenzhen,age,35-49,specificity TB,113,0.7522123893805309,0.6696390738498789,0.8306711114659852
+weighted_mobilenetv2,Montgomery + Shenzhen,age,50-64,sensitivity TB,52,0.9230769230769231,0.8444444444444444,0.9830508474576272
+weighted_mobilenetv2,Montgomery + Shenzhen,age,50-64,specificity TB,48,0.7916666666666666,0.6725757575757576,0.9038461538461539
+weighted_mobilenetv2,Montgomery + Shenzhen,age,65 and over,sensitivity TB,34,0.9117647058823529,0.8095238095238095,1.0
+weighted_mobilenetv2,Montgomery + Shenzhen,age,65 and over,specificity TB,9,0.6666666666666666,0.3333333333333333,1.0
+weighted_mobilenetv2,Montgomery + Shenzhen,age,18 and over,sensitivity TB,383,0.8694516971279374,0.8363540163540163,0.9010423629679144
+weighted_mobilenetv2,Montgomery + Shenzhen,age,18 and over,specificity TB,368,0.7309782608695652,0.6849241221430418,0.7762803234501348
+weighted_mobilenetv2,Montgomery + Shenzhen,finding,cavity,sensitivity TB,19,0.8421052631578947,0.65375,1.0
+weighted_mobilenetv2,Montgomery + Shenzhen,finding,consolidation or infiltrate,sensitivity TB,23,0.8260869565217391,0.6538461538461539,0.96
+weighted_mobilenetv2,Montgomery + Shenzhen,finding,nodule,sensitivity TB,7,0.7142857142857143,0.3333333333333333,1.0
+weighted_mobilenetv2,Montgomery + Shenzhen,finding,miliary,sensitivity TB,2,0.5,0.0,1.0
+weighted_mobilenetv2,Montgomery + Shenzhen,finding,lymphadenopathy,sensitivity TB,1,0.0,0.0,0.7934506882081973
+weighted_mobilenetv2,Montgomery + Shenzhen,finding,fibrosis or scar,sensitivity TB,25,0.72,0.5416666666666666,0.8846153846153846
+weighted_mobilenetv2,Montgomery + Shenzhen,finding,pleural effusion or thickening,sensitivity TB,35,0.8857142857142857,0.7666666666666667,0.9743589743589743
+weighted_mobilenetv2,Montgomery + Shenzhen,finding,calcification,sensitivity TB,10,0.5,0.18181818181818182,0.8125
+weighted_mobilenetv2,TBX11K,TB type,latent,sensitivity TB,139,0.3640287769784173,0.30339910798756586,0.42686970552642195
+weighted_mobilenetv2,TBX11K,TB type,active,sensitivity TB,630,0.5101587301587301,0.4795462577450155,0.5431340872374798
+weighted_mobilenetv2,TBX11K,TB type,active+latent,sensitivity TB,30,0.5466666666666666,0.4068669950738916,0.696
+weighted_448,Montgomery,age,under 18,sensitivity TB,4,1.0,0.43850296436068037,1.0
+weighted_448,Montgomery,age,under 18,specificity TB,13,0.8461538461538461,0.6153846153846154,1.0
+weighted_448,Montgomery,age,18-34,sensitivity TB,15,0.8,0.5833333333333334,1.0
+weighted_448,Montgomery,age,18-34,specificity TB,29,0.8620689655172413,0.7096774193548387,0.967741935483871
+weighted_448,Montgomery,age,35-49,sensitivity TB,17,0.7058823529411765,0.4782091097308489,0.9166666666666666
+weighted_448,Montgomery,age,35-49,specificity TB,22,0.8636363636363636,0.7,1.0
+weighted_448,Montgomery,age,50-64,sensitivity TB,10,0.9,0.6666666666666666,1.0
+weighted_448,Montgomery,age,50-64,specificity TB,14,0.6428571428571429,0.375,0.9
+weighted_448,Montgomery,age,65 and over,sensitivity TB,12,1.0,0.7575059904469021,1.0
+weighted_448,Montgomery,age,65 and over,specificity TB,2,0.5,0.0,1.0
+weighted_448,Montgomery,age,18 and over,sensitivity TB,54,0.8333333333333334,0.7358490566037735,0.9259259259259259
+weighted_448,Montgomery,age,18 and over,specificity TB,67,0.8059701492537313,0.7030841884328358,0.8955481214616571
+weighted_448,Shenzhen,age,under 18,sensitivity TB,7,1.0,0.6456695613241317,1.0
+weighted_448,Shenzhen,age,under 18,specificity TB,24,0.875,0.7307692307692307,1.0
+weighted_448,Shenzhen,age,18-34,sensitivity TB,166,0.9457831325301205,0.9080459770114943,0.9767441860465116
+weighted_448,Shenzhen,age,18-34,specificity TB,169,0.7514792899408284,0.6841956586381207,0.8159575526446691
+weighted_448,Shenzhen,age,35-49,sensitivity TB,99,0.8585858585858586,0.7882263814616756,0.9230769230769231
+weighted_448,Shenzhen,age,35-49,specificity TB,91,0.8021978021978022,0.71875,0.8817204301075269
+weighted_448,Shenzhen,age,50-64,sensitivity TB,42,1.0,0.9162012079230888,1.0
+weighted_448,Shenzhen,age,50-64,specificity TB,34,0.6470588235294118,0.4721813725490196,0.8085359675785205
+weighted_448,Shenzhen,age,65 and over,sensitivity TB,22,0.9545454545454546,0.8571428571428571,1.0
+weighted_448,Shenzhen,age,65 and over,specificity TB,7,0.8571428571428571,0.5,1.0
+weighted_448,Shenzhen,age,18 and over,sensitivity TB,329,0.9270516717325228,0.8990825688073395,0.9539877300613497
+weighted_448,Shenzhen,age,18 and over,specificity TB,301,0.7574750830564784,0.7074768394199785,0.8066666666666666
+weighted_448,TBDB,age,under 18,specificity TB,170,1.0,0.9750297552478355,1.0
+weighted_448,TBDB,age,18-34,specificity TB,773,0.9974126778783958,0.9932705248990579,1.0
+weighted_448,TBDB,age,35-49,specificity TB,1043,0.99712368168744,0.9935288379060805,1.0
+weighted_448,TBDB,age,50-64,specificity TB,1130,0.9982300884955753,0.9954995499549955,1.0
+weighted_448,TBDB,age,65 and over,specificity TB,383,0.9973890339425587,0.9915480987910466,1.0
+weighted_448,TBDB,age,18 and over,specificity TB,3329,0.9975968759387204,0.9957983193277311,0.99910047671582
+weighted_448,RSNA,age,18-34,specificity TB,449,1.0,0.9915169894320497,0.9999999999999998
+weighted_448,RSNA,age,35-49,specificity TB,605,0.9950413223140496,0.9884292731651251,1.0
+weighted_448,RSNA,age,50-64,specificity TB,657,1.0,0.9941870189443031,0.9999999999999999
+weighted_448,RSNA,age,65 and over,specificity TB,223,1.0,0.9830654462361478,1.0
+weighted_448,RSNA,age,18 and over,specificity TB,1934,0.9984488107549121,0.9963805584281282,1.0
+weighted_448,Montgomery + Shenzhen,age,under 18,sensitivity TB,11,1.0,0.7224671969739421,0.9999999999999999
+weighted_448,Montgomery + Shenzhen,age,under 18,specificity TB,37,0.8648648648648649,0.7419354838709677,0.967741935483871
+weighted_448,Montgomery + Shenzhen,age,18-34,sensitivity TB,181,0.9337016574585635,0.8947368421052632,0.9672175694939414
+weighted_448,Montgomery + Shenzhen,age,18-34,specificity TB,198,0.7676767676767676,0.7074401963089221,0.8272297818056182
+weighted_448,Montgomery + Shenzhen,age,35-49,sensitivity TB,116,0.8362068965517241,0.7663494874886946,0.8991806722689075
+weighted_448,Montgomery + Shenzhen,age,35-49,specificity TB,113,0.8141592920353983,0.7419215795328142,0.882814259572072
+weighted_448,Montgomery + Shenzhen,age,50-64,sensitivity TB,52,0.9807692307692307,0.9354838709677419,1.0
+weighted_448,Montgomery + Shenzhen,age,50-64,specificity TB,48,0.6458333333333334,0.5,0.7843137254901961
+weighted_448,Montgomery + Shenzhen,age,65 and over,sensitivity TB,34,0.9705882352941176,0.90625,1.0
+weighted_448,Montgomery + Shenzhen,age,65 and over,specificity TB,9,0.7777777777777778,0.45454545454545453,1.0
+weighted_448,Montgomery + Shenzhen,age,18 and over,sensitivity TB,383,0.9138381201044387,0.8862375606546591,0.9401041666666666
+weighted_448,Montgomery + Shenzhen,age,18 and over,specificity TB,368,0.7663043478260869,0.7223682240191674,0.8091428979520083
+weighted_448,Montgomery + Shenzhen,finding,cavity,sensitivity TB,19,0.9473684210526315,0.8235294117647058,1.0
+weighted_448,Montgomery + Shenzhen,finding,consolidation or infiltrate,sensitivity TB,23,0.9130434782608695,0.7777777777777778,1.0
+weighted_448,Montgomery + Shenzhen,finding,nodule,sensitivity TB,7,0.8571428571428571,0.5,1.0
+weighted_448,Montgomery + Shenzhen,finding,miliary,sensitivity TB,2,1.0,0.3423802239546494,1.0
+weighted_448,Montgomery + Shenzhen,finding,lymphadenopathy,sensitivity TB,1,0.0,0.0,0.7934506882081973
+weighted_448,Montgomery + Shenzhen,finding,fibrosis or scar,sensitivity TB,25,0.84,0.6818181818181818,0.9629629629629629
+weighted_448,Montgomery + Shenzhen,finding,pleural effusion or thickening,sensitivity TB,35,0.9714285714285714,0.90625,1.0
+weighted_448,Montgomery + Shenzhen,finding,calcification,sensitivity TB,10,0.7,0.4,1.0
+weighted_448,TBX11K,TB type,latent,sensitivity TB,139,0.3424460431654676,0.2833302919708029,0.40476480836236933
+weighted_448,TBX11K,TB type,active,sensitivity TB,630,0.4606349206349206,0.42917208427876824,0.4933354735152488
+weighted_448,TBX11K,TB type,active+latent,sensitivity TB,30,0.5666666666666667,0.4171309523809524,0.7187812499999998

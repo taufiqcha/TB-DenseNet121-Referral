@@ -1,0 +1,57 @@
+{
+ "repeated": {
+  "P1": [
+   "MCUCXR_0113_1.png",
+   "MCUCXR_0117_1.png"
+  ],
+  "P2": [
+   "MCUCXR_0162_1.png",
+   "MCUCXR_0166_1.png",
+   "MCUCXR_0170_1.png"
+  ]
+ },
+ "folds": {
+  "MCUCXR_0113_1.png": 4,
+  "MCUCXR_0117_1.png": 0,
+  "MCUCXR_0162_1.png": 3,
+  "MCUCXR_0166_1.png": 4,
+  "MCUCXR_0170_1.png": 0
+ },
+ "units_recorded": 6740,
+ "units_corrected": 6737,
+ "montgomery_patients_corrected": 135,
+ "all": {
+  "Montgomery": {
+   "detected": 49,
+   "images": 58,
+   "sensitivity": 0.8448275862068966
+  },
+  "Montgomery + Shenzhen": {
+   "detected": 359,
+   "images": 394,
+   "sensitivity": 0.9111675126903553
+  },
+  "internal": {
+   "detected": 1034,
+   "images": 1080,
+   "sensitivity": 0.9574074074074074
+  }
+ },
+ "without_repeated": {
+  "Montgomery": {
+   "detected": 44,
+   "images": 53,
+   "sensitivity": 0.8301886792452831
+  },
+  "Montgomery + Shenzhen": {
+   "detected": 354,
+   "images": 389,
+   "sensitivity": 0.910025706940874
+  },
+  "internal": {
+   "detected": 1029,
+   "images": 1075,
+   "sensitivity": 0.9572093023255814
+  }
+ }
+}

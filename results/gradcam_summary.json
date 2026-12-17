@@ -1,0 +1,54 @@
+{
+ "chosen": "weighted_densenet169",
+ "size": 224,
+ "groups": {
+  "all": {
+   "maps": 3995,
+   "empty maps": 19,
+   "hit rate": 0.25704225352112675,
+   "share in boxes": 0.19602051377296448,
+   "box share of image": 0.09795829069659778,
+   "share over box share": 2.0659763842758805
+  },
+  "detected": {
+   "maps": 2482,
+   "empty maps": 0,
+   "hit rate": 0.29492344883158744,
+   "share in boxes": 0.2240009903907776,
+   "box share of image": 0.11296088694467513,
+   "share over box share": 2.101432213887905
+  },
+  "missed": {
+   "maps": 1513,
+   "empty maps": 19,
+   "hit rate": 0.19410977242302543,
+   "share in boxes": 0.14953625202178955,
+   "box share of image": 0.07334729010986418,
+   "share over box share": 2.007073192109184
+  },
+  "type active": {
+   "maps": 3150,
+   "empty maps": 16,
+   "hit rate": 0.27409061901723036,
+   "share in boxes": 0.20442679524421692,
+   "box share of image": 0.10065094676263361,
+   "share over box share": 2.1268085276893918
+  },
+  "type active+latent": {
+   "maps": 150,
+   "empty maps": 0,
+   "hit rate": 0.3333333333333333,
+   "share in boxes": 0.24228128790855408,
+   "box share of image": 0.12748392325680272,
+   "share over box share": 1.9269911682130156
+  },
+  "type latent": {
+   "maps": 695,
+   "empty maps": 3,
+   "hit rate": 0.16329479768786126,
+   "share in boxes": 0.14792168140411377,
+   "box share of image": 0.07938172739869329,
+   "share over box share": 1.8206004376739793
+  }
+ }
+}

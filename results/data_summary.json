@@ -1,0 +1,95 @@
+{
+  "images": [
+    {
+      "source": "Kermany",
+      "role": "paediatric",
+      "label": "Non-TB",
+      "n": 707
+    },
+    {
+      "source": "Kermany",
+      "role": "paediatric",
+      "label": "Normal",
+      "n": 289
+    },
+    {
+      "source": "Montgomery",
+      "role": "base",
+      "label": "Normal",
+      "n": 80
+    },
+    {
+      "source": "Montgomery",
+      "role": "base",
+      "label": "TB",
+      "n": 58
+    },
+    {
+      "source": "RSNA",
+      "role": "adult",
+      "label": "Non-TB",
+      "n": 1934
+    },
+    {
+      "source": "Shenzhen",
+      "role": "base",
+      "label": "Normal",
+      "n": 326
+    },
+    {
+      "source": "Shenzhen",
+      "role": "base",
+      "label": "TB",
+      "n": 336
+    },
+    {
+      "source": "TBDB",
+      "role": "base",
+      "label": "Normal",
+      "n": 3500
+    },
+    {
+      "source": "TBDB",
+      "role": "base",
+      "label": "TB",
+      "n": 686
+    },
+    {
+      "source": "TBX11K",
+      "role": "external",
+      "label": "Non-TB",
+      "n": 3575
+    },
+    {
+      "source": "TBX11K",
+      "role": "external",
+      "label": "Normal",
+      "n": 3798
+    },
+    {
+      "source": "TBX11K",
+      "role": "external",
+      "label": "TB",
+      "n": 800
+    }
+  ],
+  "patients_or_units_internal": 6740,
+  "old_label_changed": 289,
+  "removed_repeats_internal": 16,
+  "grey_level_difference_to_rsna_median": 0.539,
+  "settings": {
+    "SEED": 42,
+    "SIZE": 512,
+    "FOLDS": 5,
+    "SAME_IMAGE": 0.95,
+    "N_KERMANY": 1000,
+    "N_ADULT": 1000,
+    "AGE_BINS": [
+      18,
+      35,
+      50,
+      65,
+      101
+    ]
+  }
+}

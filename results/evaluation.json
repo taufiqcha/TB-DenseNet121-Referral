@@ -1,0 +1,8 @@
+{
+ "chosen": "weighted_densenet169",
+ "replicates": 2000,
+ "seed": 42,
+ "missed_tb_internal": 46,
+ "images_internal": 7916,
+ "images_external": 8173
+}

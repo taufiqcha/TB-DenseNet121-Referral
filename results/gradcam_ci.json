@@ -1,0 +1,213 @@
+{
+ "seed": 42,
+ "replicates": 2000,
+ "unit": "image",
+ "models per image": 5,
+ "matches summary": true,
+ "groups": {
+  "all": {
+   "maps": 3995,
+   "images": 799,
+   "hit rate": {
+    "value": 0.25704225352112675,
+    "low": 0.23508240165888358,
+    "high": 0.27888977142492505,
+    "method": "percentile bootstrap over images"
+   },
+   "share in boxes": {
+    "value": 0.1960205202701966,
+    "low": 0.18601002527025567,
+    "high": 0.2063870072308783,
+    "method": "percentile bootstrap over images"
+   },
+   "box share of image": {
+    "value": 0.09795829069659785,
+    "low": 0.09273470088667138,
+    "high": 0.10352612433770067,
+    "method": "percentile bootstrap over images"
+   },
+   "share over box share": {
+    "value": 2.065976384275881,
+    "low": 2.002277447811161,
+    "high": 2.1265028818009006,
+    "method": "percentile bootstrap over images"
+   },
+   "empty map share": {
+    "value": 0.004755944931163955,
+    "low": 0.002753441802252816,
+    "high": 0.007259073842302879,
+    "method": "percentile bootstrap over images"
+   }
+  },
+  "detected": {
+   "maps": 2482,
+   "images": 671,
+   "hit rate": {
+    "value": 0.29492344883158744,
+    "low": 0.26647473518465503,
+    "high": 0.32438422895577657,
+    "method": "percentile bootstrap over images"
+   },
+   "share in boxes": {
+    "value": 0.22400098479167613,
+    "low": 0.21291057866046478,
+    "high": 0.2357126709134672,
+    "method": "percentile bootstrap over images"
+   },
+   "box share of image": {
+    "value": 0.11296088694467529,
+    "low": 0.10668006430597653,
+    "high": 0.11988388475383296,
+    "method": "percentile bootstrap over images"
+   },
+   "share over box share": {
+    "value": 2.1014322138879047,
+    "low": 2.051694303380869,
+    "high": 2.153491438379803,
+    "method": "percentile bootstrap over images"
+   },
+   "empty map share": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0056923871088287795,
+    "method": "Wilson over images"
+   }
+  },
+  "missed": {
+   "maps": 1513,
+   "images": 481,
+   "hit rate": {
+    "value": 0.19410977242302543,
+    "low": 0.16534041501976285,
+    "high": 0.22400638098893197,
+    "method": "percentile bootstrap over images"
+   },
+   "share in boxes": {
+    "value": 0.1495362411923434,
+    "low": 0.13487780250487172,
+    "high": 0.16492467225144627,
+    "method": "percentile bootstrap over images"
+   },
+   "box share of image": {
+    "value": 0.07334729010986421,
+    "low": 0.06694532731744633,
+    "high": 0.08025011401281688,
+    "method": "percentile bootstrap over images"
+   },
+   "share over box share": {
+    "value": 2.007073192109184,
+    "low": 1.8836732662602633,
+    "high": 2.137362042568883,
+    "method": "percentile bootstrap over images"
+   },
+   "empty map share": {
+    "value": 0.01255783212161269,
+    "low": 0.007030513640407671,
+    "high": 0.018584043305839223,
+    "method": "percentile bootstrap over images"
+   }
+  },
+  "type active": {
+   "maps": 3150,
+   "images": 630,
+   "hit rate": {
+    "value": 0.27409061901723036,
+    "low": 0.2480905001061214,
+    "high": 0.30029281553891396,
+    "method": "percentile bootstrap over images"
+   },
+   "share in boxes": {
+    "value": 0.2044268024535961,
+    "low": 0.19285614761134764,
+    "high": 0.21631408544464134,
+    "method": "percentile bootstrap over images"
+   },
+   "box share of image": {
+    "value": 0.10065094676263364,
+    "low": 0.09466324723276255,
+    "high": 0.10747722191494882,
+    "method": "percentile bootstrap over images"
+   },
+   "share over box share": {
+    "value": 2.1268085276893904,
+    "low": 2.057032074917465,
+    "high": 2.1957324770765276,
+    "method": "percentile bootstrap over images"
+   },
+   "empty map share": {
+    "value": 0.005079365079365079,
+    "low": 0.0025679106046697675,
+    "high": 0.008026004758635992,
+    "method": "percentile bootstrap over images"
+   }
+  },
+  "type active+latent": {
+   "maps": 150,
+   "images": 30,
+   "hit rate": {
+    "value": 0.3333333333333333,
+    "low": 0.19374495967741936,
+    "high": 0.48,
+    "method": "percentile bootstrap over images"
+   },
+   "share in boxes": {
+    "value": 0.24228127908666663,
+    "low": 0.1981792944824411,
+    "high": 0.2884101017823671,
+    "method": "percentile bootstrap over images"
+   },
+   "box share of image": {
+    "value": 0.12748392325680266,
+    "low": 0.10611416075781904,
+    "high": 0.15101039341517852,
+    "method": "percentile bootstrap over images"
+   },
+   "share over box share": {
+    "value": 1.9269911682130154,
+    "low": 1.727695950446114,
+    "high": 2.120245046098903,
+    "method": "percentile bootstrap over images"
+   },
+   "empty map share": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.1135133931739688,
+    "method": "Wilson over images"
+   }
+  },
+  "type latent": {
+   "maps": 695,
+   "images": 139,
+   "hit rate": {
+    "value": 0.16329479768786126,
+    "low": 0.11654485823106221,
+    "high": 0.2118355577226909,
+    "method": "percentile bootstrap over images"
+   },
+   "share in boxes": {
+    "value": 0.14792167318169144,
+    "low": 0.12701521340331418,
+    "high": 0.17007454730705573,
+    "method": "percentile bootstrap over images"
+   },
+   "box share of image": {
+    "value": 0.07938172739869324,
+    "low": 0.06849677877496843,
+    "high": 0.09060178103901326,
+    "method": "percentile bootstrap over images"
+   },
+   "share over box share": {
+    "value": 1.8206004376739808,
+    "low": 1.6732918454106396,
+    "high": 1.9608469521702074,
+    "method": "percentile bootstrap over images"
+   },
+   "empty map share": {
+    "value": 0.004316546762589928,
+    "low": 0.0,
+    "high": 0.01,
+    "method": "percentile bootstrap over images"
+   }
+  }
+ }
+}

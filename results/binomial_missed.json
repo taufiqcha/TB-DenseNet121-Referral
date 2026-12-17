@@ -1,0 +1,65 @@
+{
+ "chosen": "weighted_densenet169",
+ "null share to Normal": 0.5,
+ "internal by source": {
+  "Montgomery": {
+   "images": 9,
+   "units": 9,
+   "to Normal": 8,
+   "to Non-TB": 1,
+   "confusion to Normal": 8,
+   "confusion to Non-TB": 1
+  },
+  "Shenzhen": {
+   "images": 26,
+   "units": 26,
+   "to Normal": 26,
+   "to Non-TB": 0,
+   "confusion to Normal": 26,
+   "confusion to Non-TB": 0
+  },
+  "TBDB": {
+   "images": 11,
+   "units": 11,
+   "to Normal": 3,
+   "to Non-TB": 8,
+   "confusion to Normal": 3,
+   "confusion to Non-TB": 8
+  }
+ },
+ "internal matches confusion": true,
+ "Holm family": [
+  "internal",
+  "Montgomery + Shenzhen"
+ ],
+ "internal": {
+  "to Normal": 37,
+  "to Non-TB": 9,
+  "missed": 46,
+  "share to Normal": 0.8043478260869565,
+  "exact 95% CI low": 0.6608524004890001,
+  "exact 95% CI high": 0.9064242655785876,
+  "p two-sided": 4.0560361327379724e-05,
+  "p Holm": 4.0560361327379724e-05
+ },
+ "Montgomery + Shenzhen": {
+  "to Normal": 34,
+  "to Non-TB": 1,
+  "missed": 35,
+  "share to Normal": 0.9714285714285714,
+  "exact 95% CI low": 0.8508279203435682,
+  "exact 95% CI high": 0.9992768956236334,
+  "p two-sided": 2.0954757928848267e-09,
+  "p Holm": 4.190951585769653e-09
+ },
+ "TBX11K pooled over models": {
+  "models": 5,
+  "to Normal": 956,
+  "to Non-TB": 561,
+  "detected": 2483,
+  "share to Normal": 0.6301911667765326,
+  "mean to Normal per model": 191.2,
+  "mean to Non-TB per model": 112.2,
+  "test": null
+ }
+}
