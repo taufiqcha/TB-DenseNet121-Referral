@@ -1,7 +1,11 @@
 numpy==1.26.4
+pandas==2.1.4
 scipy==1.11.4
 scikit-learn==1.2.2
-pillow==12.3.0
+statsmodels==0.14.0
 matplotlib==3.8.0
+opencv-python==4.11.0.86
+pydicom==3.0.2
 tensorflow==2.19.0
-gradio
+keras==3.13.2
+gradio==6.33.0
