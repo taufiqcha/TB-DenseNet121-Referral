@@ -1,0 +1,12 @@
+correction,filename,column,value
+1,CHNCXR_0391_1.png,consolidation or infiltrate,True
+2,CHNCXR_0638_1.png,consolidation or infiltrate,True
+3,CHNCXR_0361_1.png,pleural effusion or thickening,True
+4,CHNCXR_0555_1.png,miliary,True
+5,CHNCXR_0600_1.png,miliary,True
+6,CHNCXR_0639_1.png,miliary,True
+7,CHNCXR_0644_1.png,nodule,True
+8,MCUCXR_0372_1.png,consolidation or infiltrate,True
+9,MCUCXR_0140_1.png,lymphadenopathy,False
+10,MCUCXR_0352_1.png,calcification,False
+11,MCUCXR_0313_1.png,cavity,False
